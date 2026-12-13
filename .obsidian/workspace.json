@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "b508fe4b5fb1d007",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf32b9fefa7c523d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "902c7bd7eab61499",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vue graphique"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a15a416c73921517",
+    "type": "split",
+    "children": [
+      {
+        "id": "e980c6b933eafaab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ded46852aaa06a65",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "e6fbd9dc361f76f9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "carte",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "7f8c67ffe285ad72",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 425.5
+  },
+  "right": {
+    "id": "3ea51f98dc055b18",
+    "type": "split",
+    "children": [
+      {
+        "id": "650d7c702e0fb770",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e21c59048a7f9dd0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Bienvenue.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétroliens"
+            }
+          },
+          {
+            "id": "84a55673dd14a20e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Bienvenue.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants"
+            }
+          },
+          {
+            "id": "a4ba4d77d1e1c92f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "824877c53010118c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "f6705f59f92b1550",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Bienvenue.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer un nouveau canvas": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "902c7bd7eab61499",
+  "lastOpenFiles": [
+    "Personnages/PNJ/Claire.md",
+    "Lore/Ælfwyn.md",
+    "Lore/Religions/Panthéon nordien — Les Aesgrir.md",
+    "Lore/Religions/Ascendants — Identités et panthéons.md",
+    "Lore/Religions",
+    "Lore/Cosmologie/Création du monde — Vérité oubliée.md",
+    "Lore/Cosmologie",
+    "Lore/Ealdwyn.md",
+    "Lore/Wyrda.md",
+    "LegendKeeper - Récent/Exports originaux/Wiki.md",
+    "Campagne/Suivi de la migration du wiki joueur.md",
+    "Campagne/Séances/Séance 18.md",
+    "LegendKeeper - Ancien/Fiches/L'Héritage d'A'Anun _FR_/Lore/Gala'Ar/Religions/Primordiale/Histoire primordiale/Huyedah — LK ancien.md",
+    "Lore/Magie/Huyedah.md",
+    "LegendKeeper - Récent/Fiches/A classer/Califat de Mirbed/Qasrat-al-Nafs — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Califat de Mirbed/Arshīf al-Ziläl — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Intro - Brigadiers en Herbe/Brigadiers en Herbe - Structure — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Ælfwyn — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/al-Jismiyya — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Al-Hakim Idris ibn-Mahfir al-Qaramati — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/al-Nafsiyya — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Crépusculaires — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Diwan al-Sihr — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Garenne de l’Est — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Guerre des Arcanes — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Incident de Calybe — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Ihsan Marruq — LK récent.md",
+    "LegendKeeper - Récent/Fiches/A classer/Intro - Brigadiers en Herbe — LK récent.md",
+    "Sources et archives/Extraits du wiki joueur/People/NPCs",
+    "Sources et archives/Extraits du wiki joueur/People",
+    "Sources et archives/Extraits du wiki joueur/Places",
+    "Sources et archives/Extraits du wiki joueur/Lore/History",
+    "Sources et archives/Extraits du wiki joueur/Lore",
+    "Sources et archives/Extraits du wiki joueur",
+    "Sources et archives/Extraits du wiki joueur/Places/Alençon",
+    "Sources et archives/Extraits du wiki joueur/Handouts/Magical Institutions/translations",
+    "Pièces jointes/Cartes/Gala’Ar.webp",
+    "Sans titre 1.canvas",
+    "Sans titre.canvas"
+  ]
+}

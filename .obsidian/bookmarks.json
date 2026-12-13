@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1794438823574,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1794438851093,
+          "path": "Personnages/PJ - Template.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1794438856497,
+          "path": "Personnages/PNJ - Template.md"
+        }
+      ],
+      "title": "Template"
+    }
+  ]
+}

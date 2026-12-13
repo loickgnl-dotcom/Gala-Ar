@@ -1,0 +1,33 @@
+---
+type: pnj
+aliases: []
+statut_canon: partiellement_valide
+visibilite: mj
+langue: fr
+---
+# L’apprenti du médecin
+
+> Titre de travail : nom à définir. Éléments établis par le MJ, distincts d’une évolution possible de l’intrigue.
+
+## Situation — canon MJ
+Apprenti du [[Personnages/PNJ/Le médecin des Lucioles|médecin des Lucioles]]. Il connaît l’injustice faite à son maître : une faute médicale sur un enfant noble lui a été faussement attribuée. L’enfant a survécu.
+
+## Motivation — canon MJ
+Il nourrit du ressentiment envers la Haute Ville à cause de cette injustice. Son maître a accepté sa déchéance ; l’apprenti conserve, lui, ce ressentiment.
+
+## Possibilité d’intrigue — fuite des échantillons
+**Si les échantillons de Torvald doivent parvenir à la branche activiste des [[Factions/Les Lucioles|Lucioles]], la fuite passerait par lui.** Ce rôle potentiel est défini par le MJ ; la fuite n’a pas encore eu lieu dans le canon établi.
+
+Son accès réel aux échantillons, ses contacts, les circonstances, ses intentions précises et les conséquences restent à décider. Ni une appartenance formelle à la branche activiste ni une volonté d’utiliser les échantillons comme arme ne sont établies.
+
+## Ce que les PJ savent
+La connaissance par les PJ de son existence, de ses motivations ou de ce rôle possible n’est pas établie.
+
+## À reconstruire
+- Nom, âge, origine et compétences médicales.
+- Comment il a connu son maître et appris l’injustice.
+- Nature de leurs échanges sur la Haute Ville et les Lucioles.
+- Accès éventuel aux prélèvements et relations avec les activistes.
+
+## Sources
+Précisions du MJ dans ce chat, le 12 novembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].

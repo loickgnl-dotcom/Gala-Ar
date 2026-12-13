@@ -1,0 +1,70 @@
+🔒 PLAYER-PRIVATE — OOC LORE SESSION. Not a played session. A ~56-minute voice call between Dan (saboo) and the DM (arquilius) on 10 December 2026, recorded so they didn't have to type. It reworks the history of the [[Warforged]], the [[Vigil Pact]], [[AL-RU'YA Project|AL-RU'YĀ]] and [[Whisperframe 23-B|23-B]]'s arrival in [[Alençon]]. Status of what's here: points marked Agreed had both of them on board in the call and are treated as canon in the wiki. Anything else is a pitch or a to-do for the DM. Neither the squad nor 23-B knows any of this in-fiction. Quotes are paraphrased from a local transcript unless in quotation marks.
+- Agreed: [[Caliphate of Mirbed|Mirbed]] rediscovered Builder technology; it did not invent it. Warforged are rare: on the order of ~100, with perhaps ~40 lost in the war. The DM had pictured "a shitload" of them but preferred the scarcity: "it's a limited resource given the power of a warforged."
+- Agreed: the technology is highly secret even inside Mirbed, and the ability to hijack a Warforged would be a great opportunity for Mirbed's enemies.
+- Mirbed is at war with the [[Temorian Empire|Empire]] to the north. Warforged let it field few but very dangerous forces.
+- On the battlefield (Dan): a Whisperframe at full strength is a nightmare, something like 50 ft movement and two actions a turn; "run, or bring 30 people." Fighting one is like fighting a Winter Soldier made of steel. The DM: they "must be terrifying" and have a great impact on the war. (Compare the DM's 2026-08-31 view on [[Warforged]] that their real edge is logistics.)
+- Experiments are a serious investment, so AL-RU'YĀ would have had one to three Warforged at most.
+- Agreed: the [[Vigil Pact]] works like magic jar. A Mirbedan mage projects their soul into the Warforged and must stay within about 100 ft of their own body.
+- If the mage's body dies, the soul is stuck in an unsuitable vessel. It goes mad and dies within roughly 24–48 hours. Hook: meeting a mad Warforged whose pilot is dead.
+- The cost is huge. It needs a mage able to cast a 6th-level spell, who is out of action for the duration. A typical piloted Warforged might be a level 10–12 fighter equivalent.
+- The pact took years of research, and the vulnerability is still unsolved. Mirbed is still working on it.
+- AL-RU'YĀ's aim was an autonomous Warforged that obeys orders. It relied on a limited stock of Builder technology, enough for a handful at most.
+- Dan's concept: one "smart" Warforged per squad acts as the command-and-control node for the others, without putting a pilot's soul at risk. The DM: "without having to endanger the souls."
+- Agreed: [[Dr. Ihsan Marruq|Marruq]] bypassed his orders to finish the experiment, and it succeeded: "23b was a sentient being at the end."
+- The DM: 23-B "emerged… as a child and not as a veteran." Its inexperience is a result of how it was made. Physically it's the same chassis, so "the potential is there."
+- Agreed: the real sin was what was done to the twelve donors. Dan compared it to the silver guillotine in The Golden Compass: a child might survive the separation, an adult would not, and the donors may have been a mix of both.
+- Dan: after the accident, 23-B was awake and sentient for a brief period, frightened and hiding like a newborn (Chappie). The Mirbedan scientists installed the directives before getting rid of it.
+- The DM: first they tried to reduce 23-B to a simple Warforged, to salvage something so valuable. When that didn't work, they decided to deactivate or destroy it.
+- Agreed: this was not the Mirbedan government. "Mirbed would just never give up a Warforged." It was someone off the books, perhaps the project sponsor or another lead, covering themselves against an inquest or execution. "The human factor of it is the most believable part." Who exactly is for the DM to decide.
+- The official version (DM): the lab was attacked, there was an explosion, nobody survived, and the Warforged disappeared and is presumed stolen.
+- Among the people who know where it is, some want 23-B dead and some want it retrieved.
+Order of events as discussed:
+1. 23-B arrives inactive. Agreed: keep the existing explanation. The weakened seals collapse, or someone opens the crate, and 23-B activates.
+2. Dan: someone attacked it, and before it was damaged it killed several people in self-defence, possibly Praetorians. Hook: Praetorians with dead friends and a grudge.
+3. It then sat waiting for orders, rejecting anyone without valid authority, possibly for months.
+4. The Praetorians learned that a tuning fork was needed. The DM's question was how, given the technology is secret. Options: a former Mirbedan mage among the Praetorians (DM), or a captured and tortured Mirbedan (Dan; hook: possibly still in a dungeon somewhere and worth breaking out).
+5. They offered a bounty for Builder relics and scoured antique shops, then built their own fork from one. It took months to a year of tinkering.
+6. Agreed: the fork was imprecise, and 23-B was never built to take one. When it was struck, it damaged 23-B: a unit that could have been a level-12-class "monster" was knocked down to its current state. The fork blew up or melted, and the mage using it may have lost fingers. Hook: a noble Praetorian mage with a maimed hand and "a chip on their shoulder."
+7. Agreed: 23-B has no memory of any of this.
+Dan noted the mirror: experimenting on a Warforged, an accident, investigators coming, a panicked cover-up. "The exact same thing has happened in Alençon."
+- Agreed: the three core directives can't be removed or rewritten. After weeks of work by skilled mages, the Praetorians managed only two things:
+  - changing [[Whisperframe 23-B#Core Directives|Directive 3]]'s object from Mirbedan operatives to Brigade operatives
+  - installing command words for authentication: the Praetorians' own set, and the set the captain and Aldan use
+- Agreed: further protocols (4, 5, 6…) can be added, but they're flagged as temporary, and anyone with authority can delete them. That's what [[Aldan]]'s Session 16 reset did, whether or not he meant to.
+- The DM: "I was afraid that the tuning fork was going to break 23b backstory, but… how you present it works well."
+- The [[Burned Note]] words are the captain/Aldan set. The Praetorians could still come and command 23-B, and "it's probably just going to do what it's told."
+- Future hook (Dan): in a Builder ruin, 23-B automatically activates to defend or communicate with a Builder construct.
+- Resisting orders (Dan): as 23-B becomes sentient, it can resist an order it doesn't want to follow with a (blind) Wisdom save. At first it won't question orders. The DM: this comes from 23-B having been a sentient being, not from the fork. (Mechanic proposed; DM didn't set a DC.)
+- Dan: Aldan could tell the squad that the Praetorians outrank him in 23-B's command chain, acknowledge they've probably worked out the command words ("you're capable, you're competent"), and offer to fill some gaps.
+- Concern: handing over the words would undercut James's work on the cipher.
+- Aldan's Praetorian contact ([[Severin]]?) might know a relic was used to install the command words, without knowing what it is or how it works.
+- It's damaged and no longer works as a fork. It's kept under lock and key in a safe in the upper city. It's still Builder material, so [[Kethren]] can melt it down and repurpose it for 23-B's modules (see [[Whisperframe 23-B Arcane Integration]]).
+- There may be experiment notes recording the months of work.
+- It's kept secret: if the [[Ordo Arcæ]] learned of it, it would ask how Alençon knows Mirbedan technology.
+- Dan: perhaps a special hammer, or striking the fork against the Warforged. Normally that would pass the pilot's soul across. The Praetorian mage didn't try to put his soul into 23-B, "because there was no space for a soul."
+- In terms of the three components of any working (see [[Corpus Arcanum]]): the source is the mage, plus a structuring will, and the fork is the stabilising form.
+- Builder technology might build stabilising forms out of sound in the air, with no circles or patterns, which is why nobody understands it. The DM: bardic magic shows music is a valid medium. A tuning fork is "the poor man's attempt"; the Builders would never use anything so crude.
+- A fork for 23-B must be Builder metal, not steel. Its frequency may be beyond human hearing, with nosebleeds for anyone nearby. "This is dark, fucked-up soul magic."
+- What a standard Mirbedan Vigil fork would do to 23-B is undecided: psychic damage, nothing, or full control.
+- Forks are unlikely to turn up in the Republic outside a Mirbedan invasion. The Caliphate is more likely.
+- The DM wanted to know whether a fork used in a fight could affect 23-B. Dan: this fork is destroyed, and any other would need to be Builder metal.
+- Warforged once housed souls and were essentially people, until a catastrophe burned the souls out and left frames that don't rust, which Mirbed later dug up and thought, "they're soulless, so what if we project our soul into them."
+- They let the dead visit the living. The DM: a crystal holding a dead person's soul is placed in the Warforged so relatives can talk to them.
+- Servants.
+Dan: these work best as in-world theories that characters argue about. Mirbed and the Praetorians don't know either.
+- The Praetorian Guard answers to the Council of Alençon (mostly traders), and its ranks are largely nobles' sons and daughters. The DM's question: why would the Council take such risks over a Warforged at the docks?
+- Dan: maybe it didn't. It could be a rogue Praetorian officer running an off-the-books project with a few sympathisers, possibly planning a coup: "if we've got a Warforged we can just roll straight through the council's security." The mage's strange hand injury in hospital drew attention from the Ordo and the Council. Then: hide 23-B in the Brigade and lock the fork scrap in a safe.
+- Placing it with the Brigade was a compromise. If it goes wrong, the people who die are brigadiers, not nobles.
+- The DM: the Ordo Arcæ knew 23-B was in Alençon and discussed it with the Council (the jurisdiction dispute under the [[Foedus Sanctum]]; Alençon won). The tampering gives the Ordo leverage: "if you don't know what you're dealing with, give it back to us."
+- The DM plans to bring in PC backstories over roughly the next 10 sessions, one at a time, starting with a little of Lewis's last session.
+- Dan: 23-B has no quest line. It works through breadcrumbs, and the journey is becoming a person, "a he rather than an it."
+1. Define how a tuning fork works within the magic system.
+2. Decide who ran the Mirbed cover-up (the sponsor or another lead).
+3. Decide who in Alençon ran the fork project (the Council, or a rogue Praetorian faction) and why.
+4. Decide what a standard Mirbedan Vigil fork would do to 23-B.
+- When 23-B's memory starts. Its first record (S16) is ACTIVATION at the docks warehouse during an inspection. In the call, Dan said that as far as 23-B is concerned, it activated when the fork was completed. Working reading: entry one is the crate activation, and the killings, the months of waiting and the fork are not retained ("SUPPORTING MEMORY: NOT RETAINED"). Unconfirmed.
+- The original Directive 3 is now "Mirbedan operatives", replacing the earlier "bonded Vigil" pitch.
+- Who sealed it. This supersedes the "Diwan's verdict" framing in [[Whisperframe 23-B Origins]] §VI: it was an individual's cover-up.
+- Which module the fork becomes. In the call Dan said the fork could become the spellbook / Repository. The design page has the Builder relic as the source of the Thaumaturgic Matrix. To settle.
+- [[00 Sources#S18.5|S18.5]] — Session 18.5 (lore session)
+See [[00 Sources]] for the full citation key reference.
