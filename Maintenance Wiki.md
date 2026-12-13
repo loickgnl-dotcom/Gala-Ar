@@ -4,3 +4,7 @@ TO do List
 - Créer players wiki
 - Math bullet point list
 
+Revoir encore système magique, l'ame est la ressource ou bien ce qui structure? 
+
+
+
