@@ -27,7 +27,7 @@ Ne pas convertir les variantes de récit en dates précises ni en identités com
 ## Sources
 - Council of Arios (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Détails conservés des sources contrôlées
 Le programme attribué à Aurelius Varrus comprend dissolution du Synode, autorité placée sous tutelle impériale, proscription absolue de la Vitae et des recherches sur l’âme. Certaines Maisons y voient un salut, d’autres un abandon de l’indépendance ; le vote institutionnel n’efface pas leur refus politique.

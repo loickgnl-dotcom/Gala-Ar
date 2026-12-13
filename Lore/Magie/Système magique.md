@@ -54,7 +54,7 @@ Voir [[Lore/Magie/Classes et trois piliers|Classes et trois piliers]] : l’occu
 Le groupe mélange les règles D&D 5e de 2014 et 2024. Les composantes, coûts, actions, concentrations, récupérations et interactions sont ceux de la version effectivement retenue pour chaque capacité. Le lore ne supprime pas automatiquement une exigence et n’en ajoute pas à une capacité qui ne la prévoit pas. La stabilisation jusqu’à la manifestation n’impose pas de chanter pendant toute la durée de tous les sorts.
 
 ## Points encore ouverts
-Seuils et conséquences des dépassements ; limites, portée et récupération des prélèvements de Vitae selon leur source ; modalités précises de fabrication des supports ; accès aux parchemins selon leur puissance ; classement du moine et de certaines sous-classes ; rôle réel des divinités. Voir [[À confirmer avec le MJ|les points à confirmer]].
+Seuils et conséquences des dépassements ; limites, portée et récupération des prélèvements de Vitae selon leur source ; modalités précises de fabrication des supports ; accès aux parchemins selon leur puissance ; classement du moine et de certaines sous-classes ; rôle réel des divinités. Voir [[Campagne/À confirmer avec le MJ|les points à confirmer]].
 
 ## Présenter aux joueurs
 [[Campagne/La magie — explication aux joueurs|Une explication prête à présenter]] est séparée des secrets de campagne. Elle ne vaut pas attribution automatique de toutes ces connaissances aux PJ.

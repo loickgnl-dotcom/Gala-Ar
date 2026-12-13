@@ -31,10 +31,10 @@ Les cases « — » sont non renseignées et ne prouvent pas l'absence de culte.
 | Yagoniel | — | — | Doloria | Zahrat al-Huzn |
 
 ## Fiches existantes et graphies
-- [[Lore/Wyrda|Wyrda]] remplace Wyrna ; elle correspond à Sodiel, Veritacis et Nür al-Samt.
-- [[Lore/Ealdwyn|Ealdwyn]] remplace Eldwyn ; il correspond à Rahamiel, Calaín, Clementia et Al-Rahma.
-- [[Lore/Ælfwyn|Ælfwyn]] correspond à Chazoniel, Tamaíth, Prodigalis et Al-ʿAjab.
-- [[Lore/Veritacis|Veritacis]] conserve sa fiche de représentation impériale et ses mentions jouées ; il ne constitue pas un Ascendant différent de Wyrda.
+- [[Lore/Religions/Divinités/Wyrda|Wyrda]] remplace Wyrna ; elle correspond à Sodiel, Veritacis et Nür al-Samt.
+- [[Lore/Religions/Divinités/Ealdwyn|Ealdwyn]] remplace Eldwyn ; il correspond à Rahamiel, Calaín, Clementia et Al-Rahma.
+- [[Lore/Religions/Divinités/Ælfwyn|Ælfwyn]] correspond à Chazoniel, Tamaíth, Prodigalis et Al-ʿAjab.
+- [[Lore/Religions/Divinités/Veritacis|Veritacis]] conserve sa fiche de représentation impériale et ses mentions jouées ; il ne constitue pas un Ascendant différent de Wyrda.
 
 Les noms des autres panthéons sont regroupés ici plutôt qu'ajoutés comme alias des fiches de représentation nordienne : cela conserve leurs différences culturelles et leurs niveaux de connaissance.
 

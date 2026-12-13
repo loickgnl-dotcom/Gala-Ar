@@ -32,7 +32,7 @@ Ne pas convertir les variantes de récit en dates précises ni en identités com
 ## Sources
 - Arcane War (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Détails conservés des sources contrôlées
 Les dissidents cherchent à soutenir directement des âmes nouvelles par les courants et à obtenir un afflux exceptionnel par la Garenne orientale. L’ouverture incontrôlée est la [[Lore/Histoire magique/Déchirure du Voile|Déchirure]] ; le récit décrit leur retranchement sur le site puis la mobilisation impériale et la bataille finale du Voile.

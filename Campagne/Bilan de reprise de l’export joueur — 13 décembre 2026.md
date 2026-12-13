@@ -21,7 +21,7 @@ La [[Campagne/Séances/Séance 18|séance 18]], reçue après l’export, est d�
 Le coffre séparé du joueur n’est donc plus requis pour conserver **cet export**, dont le ZIP et les sources sont présents ici. Ce constat ne couvre pas d’éventuels changements du joueur non fournis et **aucun fichier ou ancien coffre n’a été supprimé** pendant ce contrôle.
 
 ## Limites qui restent des choix de campagne
-Les points non décidés restent dans [[À confirmer avec le MJ|les questions MJ]] : règles exactes de contamination, connaissances de certains PNJ, contenus privés absents, inventaires actuels et version mécanique réellement utilisée. Le PDF historique ne remplace pas une nouvelle fiche actuelle. Le journal garde l’entrée mémoire des docks, même si d’autres récits évoquent la caserne ; aucune conciliation inventée.
+Les points non décidés restent dans [[Campagne/À confirmer avec le MJ|les questions MJ]] : règles exactes de contamination, connaissances de certains PNJ, contenus privés absents, inventaires actuels et version mécanique réellement utilisée. Le PDF historique ne remplace pas une nouvelle fiche actuelle. Le journal garde l’entrée mémoire des docks, même si d’autres récits évoquent la caserne ; aucune conciliation inventée.
 
 Les propos personnels de Monty joué par le MJ, les confessions fondées sur les croyances de Kyron et les hypothèses des PJ restent qualifiés. Le corps de Makel, le prisonnier, les échantillons des Lucioles et les réactions futures ne sont pas déclarés résolus par une migration. Les étapes privées de Kyron ne sont pas reconstituées.
 

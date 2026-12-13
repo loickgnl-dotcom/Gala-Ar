@@ -36,6 +36,6 @@ Les 16 copies de référence ont le même contenu que le ZIP après normalisatio
 Les hypothèses anciennes restent dans les sources comme trace de la perspective du joueur. Ce contrôle ne valide pas tout le lore anglais et ne permet pas de vérifier les enregistrements absents.
 
 ## Questions restantes
-Voir [[À confirmer avec le MJ|À confirmer avec le MJ]]. Priorités : état et répartition des trois comparses, règles de contamination, réception et étude des prélèvements chez les Lucioles. Restent aussi le calendrier « 19 M », le devenir de la lettre Valmy–Cathegus et la graphie du nom du capitaine.
+Voir [[Campagne/À confirmer avec le MJ|À confirmer avec le MJ]]. Priorités : état et répartition des trois comparses, règles de contamination, réception et étude des prélèvements chez les Lucioles. Restent aussi le calendrier « 19 M », le devenir de la lettre Valmy–Cathegus et la graphie du nom du capitaine.
 
 La réception des prélèvements par le médecin, la fuite par l’apprenti, de nouveaux foyers, le reconfinement de l’artefact et les connaissances exactes de chaque personnage n’ont pas été inventés pour combler ces blancs.

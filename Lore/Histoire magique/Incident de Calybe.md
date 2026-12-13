@@ -27,7 +27,7 @@ Ne pas convertir les variantes de récit en dates précises ni en identités com
 ## Sources
 - Calybe Incident (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Détails conservés des sources contrôlées
 Le récit distingue des extractions sur les défunts de la transgression utilisant un fragment complet d’un donneur vivant, qui mène à la [[Lore/Histoire magique/Réaffirmation du donneur unique|Réaffirmation]]. Les notices nomment Thamior, Kharon et Elyra comme les trois Maisons impliquées ; cela ne fixe pas chaque chercheur ou responsabilité individuelle.

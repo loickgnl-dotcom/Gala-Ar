@@ -36,8 +36,8 @@ Comparaison du 8 décembre 2026 : 93 sources, regroupées par destination. Les v
 | [[Factions/Institutions magiques/Synode des Arcanes\|Synode des Arcanes]] | 3 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Factions/La Ruche\|La Ruche]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Factions/Les Lucioles\|Les Lucioles]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
-| [[Lore/Ealdwyn\|Ealdwyn]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
-| [[Lore/Fragments résonants\|Fragments résonants]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
+| [[Lore/Religions/Divinités/Ealdwyn\|Ealdwyn]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
+| [[Objets/Fragments résonants\|Fragments résonants]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Lore/Histoire magique/Concile de l’Arios\|Concile de l’Arios]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Lore/Histoire magique/Crépusculaires\|Crépusculaires]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Lore/Histoire magique/Déchirure du Voile\|Déchirure du Voile]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
@@ -58,7 +58,7 @@ Comparaison du 8 décembre 2026 : 93 sources, regroupées par destination. Les v
 | [[Lore/Magie/Tradition naturaliste\|Tradition naturaliste]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Lore/Magie/Tradition scellée\|Tradition scellée]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Lore/Magie/Âme — structure arcanique\|Âme — structure arcanique]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
-| [[Lore/Wyrda\|Wyrda]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
+| [[Lore/Religions/Divinités/Wyrda\|Wyrda]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Objets/Cinabre\|Cinabre]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 | [[Personnages/PNJ/Ihsan Marruq\|Ihsan Marruq]] | 1 | Détails et décisions MJ conservés ; références dans la fiche. |
 

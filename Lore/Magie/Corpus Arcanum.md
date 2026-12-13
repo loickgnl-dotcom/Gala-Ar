@@ -24,7 +24,7 @@ L’archive ne contient pas le Corpus intégral. Les citations d’ouvrages et d
 - Corpus Arcanum (source joueur retirée du coffre)
 - Synode des Arcanes (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Références, droit et connaissance en campagne
 La *Doctrine des flux fondamentaux* et une section réservée d’interdits métaphysiques sont citées dans les synthèses, sans texte intégral disponible. Le test d’enregistrement et le sceau lumineux sont présentés comme une application impériale de ce cadre ; la source qualifie la magie non enregistrée d’infraction capitale. La portée des procédures et peines locales reste à préciser dans l’Ordo.

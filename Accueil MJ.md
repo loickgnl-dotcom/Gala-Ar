@@ -4,8 +4,8 @@
 - [[Campagne/Journal des séances|Journal des séances 1 à 18]]
 - [[Campagne/Suivi de la migration du wiki joueur|Suivi de la migration du wiki joueur]]
 - [[Prochaine séance|Prochaine séance]]
-- [[Intrigues actives|Intrigues actives]]
-- [[À confirmer avec le MJ|À confirmer avec le MJ]]
+- [[Campagne/Intrigues actives|Intrigues actives]]
+- [[Campagne/À confirmer avec le MJ|À confirmer avec le MJ]]
 - [[Conventions du coffre|Conventions du coffre]]
 - [[Glossaire français-anglais|Glossaire français-anglais]]
 
@@ -14,7 +14,7 @@ La **séance 18 est le dernier apport joué fourni par le MJ**, reçu le 13 déc
 
 À la clôture de [[Campagne/Séances/Séance 18|S18]], le groupe est réuni aux Petits Doigts, Aldan absent. [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|Fagon]] a donné Janira comme contact des Lucioles, mais la phrase n’a pas encore été utilisée. 23-B porte les pierres des cendres et les trois fioles remises par Monty ; Kyron a récupéré son armure. Les confidences des PJ et le projet de modules sont repris sans révéler leurs secrets MJ.
 
-Voir [[Intrigues actives|Intrigues actives]] pour les questions de préparation. La préparation distingue les faits déjà fixés des suites encore à décider.
+Voir [[Campagne/Intrigues actives|Intrigues actives]] pour les questions de préparation. La préparation distingue les faits déjà fixés des suites encore à décider.
 
 ## Références
 - [[Campagne/Bilan de cohérence du coffre|Bilan de cohérence du coffre]]
@@ -49,7 +49,7 @@ Les dossiers Personnages, Lieux, Factions, Lore et Objets accueillent les fiches
 - [[Factions/Les Porteurs de Vérité|Les Porteurs de Vérité]]
 
 ## Lore de fond en cours de reprise
-- [[Lore/Magie et institutions|Magie et institutions]] — première tranche documentée, théories et institutions à valider avec le MJ.
+- [[Campagne/Magie et institutions|Magie et institutions]] — première tranche documentée, théories et institutions à valider avec le MJ.
 
 
 ## PJ reconstruits
@@ -102,3 +102,7 @@ Les lieux portent un titre français ; leur nom anglais reste dans les propriét
 
 ## Reprise documentaire de l’export achevée
 [[Campagne/Bilan de reprise de l’export joueur — 13 décembre 2026|Bilan final des 289 fichiers initiaux]] : recaps S1–S17, journal télépathique et PDF historique contrôlés ; deux sources supplémentaires S18 déjà reprises. Questions de canon et comparaison thématique LegendKeeper restent distinctes.
+
+## Organisation et modèles
+- [[Campagne/Administration/Guide des fiches|Guide des fiches et modèles disponibles]].
+- [[Campagne/Administration/Maintenance du wiki|Travaux de maintenance du wiki]].

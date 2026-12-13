@@ -22,7 +22,7 @@ Distinguer ce qu’un PNJ croit, ce qu’un praticien sait et ce que le MJ confi
 ## Sources
 - Common knowledge of magic (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Les sept dictons et leurs nuances
 | Dicton rendu en français | Portée rapportée |

@@ -19,7 +19,7 @@ Variante de [[Lore/Magie/Magia Elementia|Magia Elementia]], à distinguer d’un
 ## Sources
 - Naturalist tradition (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Milieux et transmission décrits
 La source rattache à cette pratique druides, sorcières et praticiens des espaces sauvages. Elle emprunte une structure biologique présente plutôt que d’imposer une géométrie abstraite ; les forêts anciennes, bosquets préservés et nœuds telluriques lui sont favorables, les milieux industriels ou magiquement altérés moins favorables.

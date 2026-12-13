@@ -15,7 +15,7 @@ Le MJ confirme le 13 décembre 2026 que l’Huyedah est réellement le chant de 
 ## Sources
 - Texte français de Solenne (source joueur retirée du coffre).
 - Synthèse anglaise Huyedah (source joueur retirée du coffre).
-- Voir [[Lore/Magie et institutions|Magie et institutions]].
+- Voir [[Campagne/Magie et institutions|Magie et institutions]].
 
 ## Versions contrôlées — 8 décembre 2026
 - Lore/Huyedah.md (source joueur retirée du coffre).

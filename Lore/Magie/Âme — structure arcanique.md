@@ -34,7 +34,7 @@ L’origine de sa puissance dans la création de l’Être Originel est confirm�
 ## Sources
 - Soul (arcane structure) (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Recomposition et phénomènes distincts
 La possibilité théorique d’isoler des composants ne garantit pas une recomposition sans danger. La [[Lore/Histoire magique/Réaffirmation du donneur unique|Réaffirmation du donneur unique]] et la [[Lore/Histoire magique/Convergence mortelle|convergence mortelle]] décrivent deux échecs différents, l’un lié à l’identité d’un donneur, l’autre à l’attraction de fragments incomplets par une âme vivante complète.

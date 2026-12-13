@@ -35,7 +35,7 @@ Ne pas assimiler automatiquement toute guérison, nécrose, transformation ou ma
 ## Sources
 - Magia Vitae (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Risque et origine de l’interdit
 Des utilisateurs ont poussé la pratique trop loin ; les conséquences de ces excès ont conduit à son interdiction générale. La Vitae a notamment permis l’ouverture de la [[Lieux/Garenne orientale|Garenne de l’Est]], dont l’échec a provoqué la [[Lore/Histoire magique/Déchirure du Voile|Déchirure du Voile]]. La puissance utilisée pour ouvrir la Garenne est à distinguer de l’afflux de courants recherché ensuite.

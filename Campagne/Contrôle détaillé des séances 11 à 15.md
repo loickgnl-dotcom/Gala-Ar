@@ -26,7 +26,7 @@ Contrôle du **13 décembre 2026** : lecture intégrale des cinq recaps, y compr
 - Les lettres entre BC et A of V ne donnent ni identités civiles ni preuve du chantage sur le capitaine. Les soupçons Montferrand ne remplacent pas la responsabilité des Porteurs dans la mort de Balar.
 
 ## Éléments désormais accessibles
-[[Lore/Veritacis|Veritacis]] reçoit une fiche de mention, sans panthéon complet inventé. Les détails matériels et chiffres sont conservés aux dates des séances : caisse de Makel, clés, monnaies anciennes, indemnité de porte, repas, butin de l’embuscade et bourse de logement non chiffrée. Aucun solde contemporain n’est recalculé.
+[[Lore/Religions/Divinités/Veritacis|Veritacis]] reçoit une fiche de mention, sans panthéon complet inventé. Les détails matériels et chiffres sont conservés aux dates des séances : caisse de Makel, clés, monnaies anciennes, indemnité de porte, repas, butin de l’embuscade et bourse de logement non chiffrée. Aucun solde contemporain n’est recalculé.
 
 L’état de contrôle de 23-B est historique ; ses protocoles effacés en S16 ne sont pas rétablis. Les descriptions de transformation, sorts et actions de combat ne remplacent pas les fiches des joueurs. Le contenu de la seringue, les victimes éventuelles du feu, le devenir de l’employée, la découverte du cadavre de Makel et les identités des observateurs ne sont pas inventés.
 

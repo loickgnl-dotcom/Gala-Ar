@@ -33,7 +33,7 @@ Les synthèses la présentent comme la magie reconnue dans la sphère du [[Lore/
 ## Sources
 - Magia Elementia (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Composantes, enregistrement et auteurs cités
 La densité locale du flux participe à ce qui est disponible ; paroles, gestes et objets peuvent maintenir la forme de l’effet. Les propriétés locales quantitatives restent à définir. Les exceptions de très grands praticiens ne donnent pas cette capacité à tous les personnages expérimentés.

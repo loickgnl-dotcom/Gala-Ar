@@ -3,24 +3,25 @@ type: institution
 statut_canon: partiellement_valide
 visibilite: mj
 langue: fr
+categorie: faction
+modele: faction
 ---
 # Diwan al-Sihr
 
-> Synthèse du wiki complétée par une confirmation MJ : les Maisons à l’origine du Diwan abandonnent leur ancienne identité institutionnelle. Sa doctrine de recherche est également confirmée ci-dessous ; les autres détails restent à consolider.
+## En bref
 
-## Position rapportée
+### Position rapportée
+
 Autorité magique suprême du Califat de Mirbed, née de l’exil des dissidents après la guerre et rivale autonome de l’Ordo. Elle défend la liberté de recherche et considère la Vitae comme un domaine d’étude légitime.
 
-## Doctrine de recherche — canon MJ
-**Aucun interdit dès lors que l’objectif est la maîtrise de la magie et le savoir magique.**
+## Identité et implantation
 
-Le Diwan ne proscrit donc pas un domaine de recherche en lui-même si cette finalité est poursuivie. La légitimité de l’étude de la Magia Vitae s’inscrit dans ce principe général ; elle n’est pas une simple dérogation à un ensemble d’interdits comparables à ceux de l’Ordo.
+*Non renseigné.*
 
-Cette doctrine concerne la recherche et la poursuite du savoir. Elle ne détermine pas à elle seule la gouvernance, les obligations entre membres ou les relations avec les autorités du Califat ; la composition du Conseil est précisée séparément ci-dessous. La liberté des sujets de recherche s’accompagne de comités de validation et de surveillance des projets, dans un monde encore marqué par Calybe (précision du MJ, 20 novembre 2026).
+## Organisation et membres
 
-Confirmation du MJ dans ce chat, 17 novembre 2026.
+### Conseil des Savants — gouvernance validée par le MJ
 
-## Conseil des Savants — gouvernance validée par le MJ
 Le Diwan est dirigé par un Conseil des Savants composé de **cinq sièges au total**.
 
 | Sièges | Attribution | Durée |
@@ -36,20 +37,40 @@ La division secrète de recherche est le **[[Factions/Institutions magiques/Majl
 
 Confirmation du MJ, 18 novembre 2026.
 
-## Validation et surveillance des projets
+### Compléments du contrôle documentaire
+
+La source appelle les mages-gouverneurs *hukamā’ al-rūḥ*, sages de l’âme, et leur attribue parfois davantage d’autorité qu’aux émirs. Leurs personnes et compétences exactes restent à définir. Les [[Lieux/Archives des Ombres|Archives des Ombres]] conservent les textes sensibles dans le récit, sans accès automatiquement partagé entre conseillers, chef du Majlis et petit groupe d’AL-RU’YĀ.
+
+## Objectifs et moyens
+
+### Doctrine de recherche — canon MJ
+
+**Aucun interdit dès lors que l’objectif est la maîtrise de la magie et le savoir magique.**
+
+Le Diwan ne proscrit donc pas un domaine de recherche en lui-même si cette finalité est poursuivie. La légitimité de l’étude de la Magia Vitae s’inscrit dans ce principe général ; elle n’est pas une simple dérogation à un ensemble d’interdits comparables à ceux de l’Ordo.
+
+Cette doctrine concerne la recherche et la poursuite du savoir. Elle ne détermine pas à elle seule la gouvernance, les obligations entre membres ou les relations avec les autorités du Califat ; la composition du Conseil est précisée séparément ci-dessous. La liberté des sujets de recherche s’accompagne de comités de validation et de surveillance des projets, dans un monde encore marqué par Calybe (précision du MJ, 20 novembre 2026).
+
+Confirmation du MJ dans ce chat, 17 novembre 2026.
+
+### Validation et surveillance des projets
+
 Le souvenir de Calybe pèse sur les pratiques de recherche. Des comités assurent la validation et la surveillance des projets ; leur organisation et leurs pouvoirs précis restent à développer.
 
 L’équipe d’[[Lore/Magie/Projet AL-RU’YĀ|AL-RU’YĀ]] choisit la clandestinité pour éviter les délais que ces comités pourraient imposer et poursuivre son exploration de l’inconnu. Elle dissimule ainsi son projet au chef du Majlis. Cette règle de fonctionnement complète la doctrine de liberté des recherches.
 
 Confirmation du MJ, 20 novembre 2026.
 
-## Politique et transmission
+## Relations et influence
+
+### Politique et transmission
+
 La synthèse décrit un soutien aux campagnes du Califat en échange d’une autonomie arcanique, ainsi qu’un poids important des mages dans le gouvernement. Des textes de Calybe auraient été préservés dans l’Arshīf al-Ẓilāl, bibliothèque nomade cachée parmi les caravanes.
 
-## Secrets et publics distincts
-Le rôle institutionnel du Majlis est confirmé. Ses recherches sur l’âme et ses liens avec le projet AL-RU’YĀ et 23-B sont rapportés dans les références et la [[Factions/Institutions magiques/Majlis al-Rūḥ|fiche du Majlis]]. AL-RU’YĀ est désormais confirmé comme un secret limité à une poignée de personnes du Majlis, ignoré de son chef ; les détails techniques et historiques issus du wiki restent à consolider.
+## Histoire et rôle en campagne
 
-## Fondation et identité — canon MJ
+### Fondation et identité — canon MJ
+
 Les Maisons exilées à l’origine du Diwan **abandonnent leur ancienne identité au profit du Diwan al-Sihr**. Elles ne constituent donc pas des Maisons autonomes conservant leur ancienne structure au sein d’une fédération.
 
 Leur savoir et la poursuite de leurs recherches forment un héritage du Diwan ; cela ne rétablit pas les anciennes identités institutionnelles. L’organisation des départements, courants ou cellules du Diwan reste à définir et ne doit pas être calquée automatiquement sur les Maisons.
@@ -58,7 +79,8 @@ Les quatre héritages fondateurs sont précisés ci-dessous. Le parcours individ
 
 Confirmation du MJ dans ce chat. Cette précision remplace la lecture antérieure qui laissait entendre une fédération possible de Maisons restées autonomes.
 
-## Quatre héritages fondateurs — canon MJ
+### Quatre héritages fondateurs — canon MJ
+
 Des exilés issus de **quatre Maisons** réunissent archives et compétences pour former le noyau fondateur du Diwan :
 
 | Ancienne Maison | Domaine transmis | Apport |
@@ -72,20 +94,30 @@ Ces exilés abandonnent leurs appartenances institutionnelles pour le Diwan. Les
 
 La contribution de Dravenn, proposée à partir des créations ultérieures du Diwan, est désormais validée par le MJ, au même titre que les trois autres héritages. Confirmation dans ce chat, 17 novembre 2026.
 
-## À confirmer
-Chronologie ; détails de fonctionnement du Conseil au-delà de sa composition ; organisation de la division secrète ; vérités sur ses archives ; personnes informées et portée de son autonomie.
+## Secrets et informations des PJ
 
-## Sources
-- Diwan al-Sihr (source joueur retirée du coffre)
+### Secrets et publics distincts
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
-
-## Compléments du contrôle documentaire
-La source appelle les mages-gouverneurs *hukamā’ al-rūḥ*, sages de l’âme, et leur attribue parfois davantage d’autorité qu’aux émirs. Leurs personnes et compétences exactes restent à définir. Les [[Lieux/Archives des Ombres|Archives des Ombres]] conservent les textes sensibles dans le récit, sans accès automatiquement partagé entre conseillers, chef du Majlis et petit groupe d’AL-RU’YĀ.
+Le rôle institutionnel du Majlis est confirmé. Ses recherches sur l’âme et ses liens avec le projet AL-RU’YĀ et 23-B sont rapportés dans les références et la [[Factions/Institutions magiques/Majlis al-Rūḥ|fiche du Majlis]]. AL-RU’YĀ est désormais confirmé comme un secret limité à une poignée de personnes du Majlis, ignoré de son chef ; les détails techniques et historiques issus du wiki restent à consolider.
 
 Les créations de type Soulforged et les Warforged militaires restent distinguées. Les formules anglaises parlant d’AL-RU’YĀ comme division indépendante, d’un Majlis entièrement informé ou d’une décision générale du Diwan d’enfouir le projet ne remplacent pas le cadre MJ : projet clandestin interne, cercle restreint et chef ignorant. La provenance du châssis de 23-B demeure celle des origines révisées, et non une fabrication intégrale déduite de l’expression « création du Diwan ».
 
-## Versions contrôlées — 8 décembre 2026
+## À compléter
+
+### À confirmer
+
+Chronologie ; détails de fonctionnement du Conseil au-delà de sa composition ; organisation de la division secrète ; vérités sur ses archives ; personnes informées et portée de son autonomie.
+
+## Sources
+
+> Synthèse du wiki complétée par une confirmation MJ : les Maisons à l’origine du Diwan abandonnent leur ancienne identité institutionnelle. Sa doctrine de recherche est également confirmée ci-dessous ; les autres détails restent à consolider.
+
+- Diwan al-Sihr (source joueur retirée du coffre)
+
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+
+### Versions contrôlées — 8 décembre 2026
+
 - Organizations/Diwan al-Sihr.md (source joueur retirée du coffre).
 
 La comparaison conserve les décisions MJ déjà présentes ; reprendre une source ne valide pas ses variantes contradictoires.

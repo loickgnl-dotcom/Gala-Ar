@@ -31,7 +31,7 @@ Les synthèses restituent les événements et les interprétations rapportés pa
 ## Repères pour préparer la suite
 - [[Campagne/Chronologie secrète des cristaux|Chronologie secrète des cristaux]] : vérité MJ sur le navire, Valmy, le messager et les loups.
 - [[Campagne/Chronologie secrète du meurtre de Balar|Chronologie secrète du meurtre de Balar]] : faits réels et fausses pistes de l’enquête.
-- [[Intrigues actives|Intrigues actives]] et [[À confirmer avec le MJ|À confirmer avec le MJ]] : état de préparation et questions ouvertes.
+- [[Campagne/Intrigues actives|Intrigues actives]] et [[Campagne/À confirmer avec le MJ|À confirmer avec le MJ]] : état de préparation et questions ouvertes.
 - [[Campagne/Suivi de la migration du wiki joueur|Suivi de la migration]] : état de chaque source et contenus qui attendent encore une reprise française.
 
 ## Points transversaux à conserver

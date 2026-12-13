@@ -40,7 +40,7 @@ Le capitaine connaît les compétences d’Aldan mais pas la Main Noire. Le savo
 La connaissance du chantage par le Praefectus, l’enquête de la Garde sur les cristaux et les renseignements de Severin sont présentés par des acteurs. Ne pas les traiter comme une connaissance omnisciente et partagée par toutes les institutions.
 
 ## Sources et suivi
-Les fiches liées citent leurs sources originales. Voir [[Lieux/Alençon|la ville]], [[Lieux/République d’Alençon|la République]], [[À confirmer avec le MJ|les questions ouvertes]] et [[Campagne/Suivi de la migration du wiki joueur|le suivi de migration]].
+Les fiches liées citent leurs sources originales. Voir [[Lieux/Alençon|la ville]], [[Lieux/République d’Alençon|la République]], [[Campagne/À confirmer avec le MJ|les questions ouvertes]] et [[Campagne/Suivi de la migration du wiki joueur|le suivi de migration]].
 
 ## Familles de Haute Ville
 [[Campagne/Maisons de Haute Ville|Maisons de Haute Ville]] : cinq familles, leurs intérêts connus, commandes, moyens de pression et pistes encore ouvertes.

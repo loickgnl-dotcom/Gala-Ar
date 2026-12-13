@@ -5,12 +5,31 @@ visibilite: mj
 langue: fr
 aliases:
   - Messenger's Letter
+categorie: document
+modele: document
 ---
 # Lettre de Valmy à Cathegus
 
+## En bref
+
 Lettre scellée accompagnant les échantillons expédiés par le Magister Edras Valmy. Destinataire : [[Personnages/PNJ/Cathegus|Cathegus]], qui **n’a reçu ni les cristaux ni cette livraison**, dans le canon MJ. Le texte ci-dessous est une traduction française du document en jeu conservé dans le wiki.
 
-## Texte français
+
+## Nature et circulation
+
+### Découverte et détenteurs
+
+En S2, la lettre est récupérée parmi les affaires du messager chez Aron. Thomas en lit une grande partie à voix haute devant le chasseur. Les sources attribuent la récupération du sac à Kyron et la découverte du courrier à Thomas ; elles ne nécessitent pas deux lettres distinctes.
+
+**Rectification à la table en S16 : Bousquet conserve ensuite l’original, qui se trouve sur lui à sa mort dans la mine.** L’ancienne mention d’une destruction de ce courrier par Kyron en S5 est dépassée. Kyron a détruit d’autres lettres qu’il détenait, dont celle du bureau de la mine.
+
+Le sort de l’original après la mort de Bousquet n’est pas établi : effets récupérés, intervention d’Aldan ou perte sont des possibilités, pas des faits. Ne pas le mettre automatiquement dans l’inventaire d’Aldan ou de Thomas.
+
+
+## Texte du document
+
+### Texte français
+
 À l’attention de Maître Cathegus,
 
 Je vous écris sans préambule : le temps presse et la discrétion est impérative.
@@ -35,21 +54,28 @@ Puisse le Voile demeurer intact.
 
 P.-S. : Le messager n’a reçu aucune information sur la nature du contenu. J’ai jugé cette précaution nécessaire. Si cette lettre devait vous parvenir sans lui, considérez cela comme un très mauvais présage.
 
-## Découverte et détenteurs
-En S2, la lettre est récupérée parmi les affaires du messager chez Aron. Thomas en lit une grande partie à voix haute devant le chasseur. Les sources attribuent la récupération du sac à Kyron et la découverte du courrier à Thomas ; elles ne nécessitent pas deux lettres distinctes.
 
-**Rectification à la table en S16 : Bousquet conserve ensuite l’original, qui se trouve sur lui à sa mort dans la mine.** L’ancienne mention d’une destruction de ce courrier par Kyron en S5 est dépassée. Kyron a détruit d’autres lettres qu’il détenait, dont celle du bureau de la mine.
+## Lecture et interprétations
 
-Le sort de l’original après la mort de Bousquet n’est pas établi : effets récupérés, intervention d’Aldan ou perte sont des possibilités, pas des faits. Ne pas le mettre automatiquement dans l’inventaire d’Aldan ou de Thomas.
+### Portée de la lettre
 
-## Portée de la lettre
 Elle atteste ce que Valmy écrit et demande : confidentialité, précautions de confinement, ignorance du messager et appel au savoir de Cathegus. L’intention prêtée aux fragments demeure son impression ; ni conscience des cristaux ni signification cosmologique du Voile ne sont établies par ces formulations.
 
 « Maître » est une formule d’adresse, pas le rétablissement du titre de Magister perdu par Cathegus. Les variantes Cathagus/Cathégus du wiki renvoient ici au personnage identifié par le MJ ; aucune identité commune avec Vocatius n’est déduite. Les familles et cercles visés ne sont pas nommés.
 
 En S14, les PJ ne disent pas à Aldan qu’ils connaissent déjà le nom de Valmy grâce à ce courrier. La lettre, son souvenir et sa possession matérielle sont trois informations distinctes.
 
+
+## Secrets et informations des PJ
+
+*Non renseigné.*
+
+## À compléter
+
+*Non renseigné.*
+
 ## Sources
+
 - Texte original et rectification de possession en S16 (source joueur retirée du coffre).
 - Rappel à la table en S16 (source joueur retirée du coffre).
 - [[Campagne/Chronologie secrète des cristaux|Chronologie MJ des échantillons]] et [[Personnages/PNJ/Edras Valmy|Valmy]].

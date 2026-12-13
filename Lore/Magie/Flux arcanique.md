@@ -34,7 +34,7 @@ Les trois piliers et la maîtrise nécessaire du praticien sont confirmés. Les 
 ## Sources
 - Arcane flux (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Versions contrôlées — 8 décembre 2026
 - Lore/Arcane flux.md (source joueur retirée du coffre).

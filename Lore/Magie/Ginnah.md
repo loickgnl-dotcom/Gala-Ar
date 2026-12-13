@@ -20,7 +20,7 @@ La source ne décrit ni géographie, ni peuples, ni modalités de voyage. Aucune
 ## Sources
 - Ginnah (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Versions contrôlées — 8 décembre 2026
 - Lore/Ginnah.md (source joueur retirée du coffre).

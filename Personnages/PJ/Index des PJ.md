@@ -15,8 +15,8 @@ Les cinq PJ ont une fiche française jusqu’au point documentaire S18. Les fich
 
 ## Pour préparer la suite
 - [[Campagne/Journal des séances|Journal des séances]] : fiches de S1 à S18, avec l’interlude 15.5.
-- [[Intrigues actives]] : vérités MJ et informations rapportées séparées.
-- [[À confirmer avec le MJ]] : questions à conserver sans inventer de réponses.
+- [[Campagne/Intrigues actives]] : vérités MJ et informations rapportées séparées.
+- [[Campagne/À confirmer avec le MJ]] : questions à conserver sans inventer de réponses.
 - [[Campagne/Suivi de la migration du wiki joueur|Suivi de migration]] : sources encore à reprendre ou à contrôler.
 
 ## Confidences S18

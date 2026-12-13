@@ -4,25 +4,57 @@ aliases: []
 statut_canon: partiellement_valide
 visibilite: mj
 langue: fr
+categorie: faction
+modele: faction
 ---
 # La Main Noire
 
-## Canon MJ établi
+## En bref
+
+### Canon MJ établi
+
 Service d’opérations spéciales de l’**Empire Témorien**, chargé des missions les plus dangereuses et secrètes.
 
 **On ne quitte la Main Noire qu’en mourant.** Le fonctionnement exact de cette règle, son application et les moyens de surveillance du service restent à définir.
 
-## Aldan — secret MJ
+## Identité et implantation
+
+*Non renseigné.*
+
+## Organisation et membres
+
+*Non renseigné.*
+
+## Objectifs et moyens
+
+*Non renseigné.*
+
+## Relations et influence
+
+*Non renseigné.*
+
+## Histoire et rôle en campagne
+
+*Non renseigné.*
+
+## Secrets et informations des PJ
+
+### Aldan — secret MJ
+
 [[Personnages/PNJ/Aldan|Aldan]] y a été chef d’unité. Son expérience explique son habitude de compartimenter l’information.
 
 Souhaitant partir, il a simulé sa mort et s’est fait porter disparu. Il a fui l’Empire Témorien pour Alençon, où il a intégré la Brigade civile.
 
 Son statut exact dans les dossiers de la Main Noire et ce que l’organisation sait aujourd’hui de sa survie ne sont pas établis. Aucun dispositif de recherche actif n’est fixé à ce stade.
 
-## Secret MJ — connaissance de Renault
+### Secret MJ — connaissance de Renault
+
 Le capitaine Gauthier Renault connaît les compétences d’[[Personnages/PNJ/Aldan|Aldan]], mais ignore son passé dans la Main Noire. Confirmation du MJ, 13 novembre 2026.
 
-## À reconstruire
+## À compléter
+
+### À reconstruire
+
 - Hiérarchie, organisation et chaîne de commandement impériale.
 - Recrutement, méthodes, ressources et portée des opérations.
 - Ancienne unité d’Aldan et ses missions.
@@ -30,4 +62,5 @@ Le capitaine Gauthier Renault connaît les compétences d’[[Personnages/PNJ/Al
 - Connaissance de la Main Noire et du passé d’Aldan par les PJ et ses autres contacts ; l’ignorance de Renault est établie.
 
 ## Sources
+
 Précisions du MJ dans ce chat, 13 novembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].

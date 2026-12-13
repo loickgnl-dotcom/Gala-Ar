@@ -17,3 +17,6 @@ Les clés S1 à S17 et les clés GM du wiki doivent être préservées lors de l
 
 ## Partage
 Ce coffre est destiné au MJ. Un dossier ou une propriété « MJ » ne bloque pas l’accès technique. Préparer une copie distincte et sélectionnée pour tout partage aux joueurs.
+
+## Fiches standardisées
+Les lieux, PJ, PNJ, factions, objets, documents en jeu et divinités utilisent les modèles de [[Campagne/Administration/Guide des fiches|ce guide]]. Le classement et les rubriques ne changent pas le niveau de validation des informations. Chaque fiche personnage possède une section **Description physique**, laissée vide si elle n’est pas encore renseignée. Les récits, événements, concepts et documents de préparation gardent une structure libre.

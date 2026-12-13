@@ -19,7 +19,7 @@ Variante de [[Lore/Magie/Magia Elementia|Magia Elementia]], à distinguer d’un
 ## Sources
 - Sealed tradition (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Équipement et contrôle décrits
 La préparation peut dater de plusieurs heures ou jours. À l’activation, le flux extérieur rencontre une structure déjà codée. Un praticien avancé peut entretenir des inscriptions distribuées dans son armure, ses outils et objets portés : l’absence d’un focaliseur isolé visible n’implique pas l’absence de support matériel.

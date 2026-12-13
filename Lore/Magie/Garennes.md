@@ -26,7 +26,7 @@ La protection des Garennes faisait partie des missions du [[Factions/Institution
 - Warrens (source joueur retirée du coffre)
 - Maison Aurix (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Repère historique et altérations rapportées
 La [[Lieux/Garenne orientale|Garenne orientale]] et la [[Lore/Histoire magique/Déchirure du Voile|Déchirure]] relient l’ouverture incontrôlée à la guerre ; leur position n’est pas fixée sur la carte mondiale. Les sources décrivent aussi des poches de pourriture spirituelle et des courants corrompus lorsque ces canaux sont altérés. Cela ne localise pas un foyer dans un lieu actuel de la campagne et ne prouve pas l’origine des cristaux.

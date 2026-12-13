@@ -19,7 +19,7 @@ Variante de [[Lore/Magie/Magia Elementia|Magia Elementia]], à distinguer d’un
 ## Sources
 - Devotional tradition (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Transmission et pratique décrites
 La liturgie mémorisée peut produire un effet fiable sans formation théorique approfondie : doctrine et rite prennent en charge la structure que le mage construit autrement. Cette accessibilité ne garantit pas qu’une prière quelconque fonctionne ni que tout fidèle soit lanceur de sorts.

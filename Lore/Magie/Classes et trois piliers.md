@@ -47,4 +47,4 @@ Les secrets de 23-B, les altérations de Kyron et l’affection de Thomas ne son
 En multiclassage, l’association narrative d’une méthode à la capacité utilisée est une piste à vérifier ; elle ne crée pas de réserves supplémentaires ni de séparation nouvelle des emplacements.
 
 ## Décisions et suite
-Voir [[Campagne/Décisions de canon|les décisions du MJ]] et [[À confirmer avec le MJ|les applications encore ouvertes]]. Les confirmations sur le patron, la discipline et le stabilisateur sont conservées ; les autres justifications restent des propositions jusqu’à leur examen particulier.
+Voir [[Campagne/Décisions de canon|les décisions du MJ]] et [[Campagne/À confirmer avec le MJ|les applications encore ouvertes]]. Les confirmations sur le patron, la discipline et le stabilisateur sont conservées ; les autres justifications restent des propositions jusqu’à leur examen particulier.

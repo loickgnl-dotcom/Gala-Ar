@@ -6,7 +6,7 @@
 1. [[Factions/Les Porteurs de Vérité|Les Porteurs de Vérité]] préparent secrètement un sacrifice de masse à Alençon. Ils ont besoin de faire entrer un [[Objets/Artefact du sacrifice|Artefact du sacrifice]] dont la signature magique impose un confinement magique hermétique.
 2. Ils ont aidé Vaurenne et Valmy à découvrir le potentiel des cristaux du navire, sans parler de leur dangerosité. Vaurenne, qui ignore leur but ultime, apprend leur besoin de transport et les oriente vers [[Personnages/PNJ/Makel|Makel]] et [[Personnages/PNJ/Balar|Balar]], utilisateurs d’un [[Objets/Reliquaire de Balar|reliquaire hermétique]].
 3. Via un intermédiaire préservant leur anonymat, les Porteurs commandent à Makel la récupération de l’artefact hors d’Alençon et son retour par Balar.
-4. Balar rentre à Alençon avec l’artefact dans son reliquaire. Il fait des rêves terribles. Ancien prêtre de [[Lore/Wyrda|Wyrda]], il effectue trois tirages d’osselets, consignés au verso de la carte de Makel. Ils lui font comprendre qu’il transporte quelque chose de terrible et mortel.
+4. Balar rentre à Alençon avec l’artefact dans son reliquaire. Il fait des rêves terribles. Ancien prêtre de [[Lore/Religions/Divinités/Wyrda|Wyrda]], il effectue trois tirages d’osselets, consignés au verso de la carte de Makel. Ils lui font comprendre qu’il transporte quelque chose de terrible et mortel.
 5. Il refuse la livraison et recommande à Makel de rompre avec ces clients. Il ne parle pas de ses visions : Makel est athée et, selon Balar, ne comprendrait pas.
 6. Makel annonce un retard aux clients via l’intermédiaire, attribué aux états d’âme du livreur. Il indique où Balar réside, pensant discuter avec lui. Les Porteurs répondent qu’ils s’en chargeront eux-mêmes.
 

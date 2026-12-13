@@ -27,7 +27,7 @@ Ne pas convertir les variantes de récit en dates précises ni en identités com
 ## Sources
 - Dusk Years (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Détails conservés des sources contrôlées
 Les expériences visent des âmes indépendantes de la chair, et la crise est associée à des effondrements de trame, des corruptions de flux, des fractures de Garennes et des poches de pourriture spirituelle. Les expressions anglaises *Crepuscular era* et *Crepuscular science* désignent cette période et ses recherches, sans événement supplémentaire.

@@ -12,8 +12,8 @@ Les dieux du panthéon nordien sont appelés les **Aesgrir**. Le terme désigne 
 **Wyrda** et **Ealdwyn** remplacent les graphies Wyrna et Eldwyn, conservées comme alias.
 
 ### Distinction confirmée : Ælfwyn et Wyrda
-- [[Lore/Ælfwyn|Ælfwyn]] : révélation, découverte et compréhension ; « Qu'est-ce que je ne vois pas ? ». Son culte relève des découvertes et des prises de conscience, sans songes prophétiques.
-- [[Lore/Wyrda|Wyrda]] : divination, passé et avenirs possibles ; « Où cette décision peut-elle conduire ? ». Les prophéties relèvent de Wyrda ; une vision ne garantit ni son interprétation ni la possibilité d'éviter l'événement.
+- [[Lore/Religions/Divinités/Ælfwyn|Ælfwyn]] : révélation, découverte et compréhension ; « Qu'est-ce que je ne vois pas ? ». Son culte relève des découvertes et des prises de conscience, sans songes prophétiques.
+- [[Lore/Religions/Divinités/Wyrda|Wyrda]] : divination, passé et avenirs possibles ; « Où cette décision peut-elle conduire ? ». Les prophéties relèvent de Wyrda ; une vision ne garantit ni son interprétation ni la possibilité d'éviter l'événement.
 
 Les osselets, la lecture du passé et de l'avenir et la liturgie de Balar sont conservés. Les runes et le fil coupé du document préparatoire ne les remplacent pas.
 
@@ -47,7 +47,7 @@ Le MJ valide les dix autres mythes proposés en plus de celui d'Ælfwyn déjà a
 ### Ælfwyn — La lumière dans la pierre
 *Révélation, découverte, compréhension*
 
-Voir [[Lore/Ælfwyn#Mythe nordien accepté — La lumière dans la pierre|le récit complet accepté]]. Une bâtisseuse comprend l'origine des effondrements en reconnaissant dans une pierre la fissure de la falaise d'où provient son matériau. Ce récit remplace définitivement le premier mythe des songes prophétiques.
+Voir [[Lore/Religions/Divinités/Ælfwyn#Mythe nordien accepté — La lumière dans la pierre|le récit complet accepté]]. Une bâtisseuse comprend l'origine des effondrements en reconnaissant dans une pierre la fissure de la falaise d'où provient son matériau. Ce récit remplace définitivement le premier mythe des songes prophétiques.
 
 ### Bryndis — Le serment des deux visages
 *Loyauté, justice*
@@ -122,9 +122,9 @@ Les prêtres de Wyrda interrogent les osselets sur le passé et les chemins poss
 ## Portée de la validation et suite
 Les onze mythes sont validés en tant que récits religieux, avec les usages qu'ils décrivent. Cela ne fixe pas la localisation de temples précis, la hiérarchie des clergés, une organisation commune aux trois États ou des bénéfices mécaniques pour les PJ. Les autres rites du tableau préparatoire et l'élargissement systématique des listes de fidèles restent à travailler.
 
-La cosmogonie propre au panthéon nordien reste à construire, en la distinguant de la [[Lore/Cosmologie/Création du monde — Vérité oubliée|vérité oubliée]].
+La cosmogonie nordienne est désormais fixée dans [[Lore/Religions/Mythes nordiens/Le Filet des premières eaux|Le Filet des premières eaux]], récit religieux validé, distinct de la [[Lore/Cosmologie/Création du monde — Vérité oubliée|vérité oubliée]].
 
-## Orientation du récit d’origine — travail en cours
-Le MJ accepte d’explorer un récit dans lequel les Aesgrir obtiennent pour l’humanité une place durable face à d’anciennes puissances. Ils y apparaîtraient déjà comme des dieux : leur véritable origine humaine demeure oubliée.
+## Création du monde et libération des humains
+Le récit de création [[Lore/Religions/Mythes nordiens/Le Filet des premières eaux|Le Filet des premières eaux]] présente les anciens maîtres comme les créateurs du monde, qui considèrent les humains comme leurs serviteurs. Le récit de libération raconte ensuite comment les Aesgrir leur obtiennent une place durable. Les Aesgrir y apparaissent déjà comme des dieux : leur véritable origine humaine demeure oubliée.
 
-Cette piste part de la mémoire transformée des relations humaines avec les Tsowphiym. Les [[Lore/Cosmologie/Primordiaux|Primordiaux]] n’ont pas été les interlocuteurs des humains. Les propositions antérieures reprenant l’Arbre, le premier feu, le Premier Serment ou le corps de Kal’Ah ne sont pas retenues comme récit nordien validé. La rédaction du nouveau récit et les détails de cette conquête restent à discuter.
+Cette piste part de la mémoire transformée des relations humaines avec les Tsowphiym. Les [[Lore/Cosmologie/Primordiaux|Primordiaux]] n’ont pas été les interlocuteurs des humains. Les propositions antérieures reprenant l’Arbre, le premier feu, le Premier Serment ou le corps de Kal’Ah ne sont pas retenues comme récit nordien validé. Le récit de libération [[Lore/Religions/Mythes nordiens/La nuit où les portes tinrent|La nuit où les portes tinrent]] est désormais retenu par le MJ ; sa rédaction doit être reprise dans un style plus mystique et liturgique. Il ne constitue pas l’histoire de la création du monde. Il vient après le récit de création désormais validé, Le Filet des premières eaux.

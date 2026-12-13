@@ -29,7 +29,7 @@ La fiche anglaise de Torvald est également conservée sous `Extraits du wiki jo
 
 La fiche source `Master Cathagus.md` est conservée ; la fiche française [[Personnages/PNJ/Cathegus|Cathegus]] emploie l’orthographe confirmée par le MJ et distingue son ancien titre de son nom.
 
-Les fiches Messenger, The mine et Resonant fragments sont conservées comme références. Les synthèses [[Personnages/PNJ/Le messager|Le messager]], [[Lieux/Mine de Corcéfine|Mine de Corcéfine]] et [[Lore/Fragments résonants|Fragments résonants]] distinguent les interprétations du joueur du récit confirmé par le MJ. Une erreur de notre synthèse concernant la récupération du colis a été corrigée : la source ne dit pas que les PJ ont pris le colis sur le corps. Les références sont laissées intactes.
+Les fiches Messenger, The mine et Resonant fragments sont conservées comme références. Les synthèses [[Personnages/PNJ/Le messager|Le messager]], [[Lieux/Mine de Corcéfine|Mine de Corcéfine]] et [[Objets/Fragments résonants|Fragments résonants]] distinguent les interprétations du joueur du récit confirmé par le MJ. Une erreur de notre synthèse concernant la récupération du colis a été corrigée : la source ne dit pas que les PJ ont pris le colis sur le corps. Les références sont laissées intactes.
 
 ## Récit MJ du 17 novembre 2026
 Texte original conservé sous `Précisions MJ/2026-11-17 - Meurtre de Balar.txt`. Les nouvelles fiches identifient les secrets validés et les interprétations du wiki corrigées. Voir [[Campagne/Chronologie secrète du meurtre de Balar|Chronologie secrète du meurtre de Balar]].
@@ -37,7 +37,7 @@ Texte original conservé sous `Précisions MJ/2026-11-17 - Meurtre de Balar.txt`
 Le texte et les interprétations de `Documents/Letter to Makel.md` sont conservés parmi les extraits. La [[Documents en jeu/Lettre des Porteurs à Makel|Lettre des Porteurs à Makel]] distingue le contenu trompeur du document, sa fonction dans la mise en scène et les déductions des joueurs, conformément aux précisions MJ du 17 novembre 2026.
 
 ## Lot magie et institutions — 17 novembre 2026
-Voir [[Lore/Magie et institutions|dossier de lecture]]. Vingt textes français, les synthèses anglaises de magie et d’institutions, quatre récits historiques et le registre `00 Sources` sont conservés sous leurs chemins d’origine. Les sources anglaises citent des documents savants MJ non fournis comme textes complets. Les nouvelles fiches sont marquées à valider.
+Voir [[Campagne/Magie et institutions|dossier de lecture]]. Vingt textes français, les synthèses anglaises de magie et d’institutions, quatre récits historiques et le registre `00 Sources` sont conservés sous leurs chemins d’origine. Les sources anglaises citent des documents savants MJ non fournis comme textes complets. Les nouvelles fiches sont marquées à valider.
 
 Après le lot magie, les extraits comprennent 63 notes archivées (dont 20 textes français d’institutions). Les seize références contrôlées lors du bilan précédent restent intactes. La notice Huyedah sert de référence doctrinale. Le pitch GALA’AR a ensuite été exclu des sources par le MJ ; sa conservation ne vaut pas validation.
 

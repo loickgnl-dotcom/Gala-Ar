@@ -32,7 +32,7 @@ Ces appellations françaises sont validées. Les descriptions issues du wiki jou
 Correction du MJ, 13 novembre 2026 : **La Butte aux Morts** est l’appellation française de Dead Man’s Rise. Elle remplace la forme erronée « La Butte des Morts » précédemment utilisée.
 
 ## Correspondances de travail — lot magie, à valider
-Flux arcanique / Arcane flux ; Garennes / Warrens (français déjà présent dans les documents) ; âme — structure arcanique / Soul (arcane structure) ; tradition dévotionnelle / Devotional tradition ; tradition naturaliste / Naturalist tradition ; tradition de résonance / Resonance tradition ; tradition scellée / Sealed tradition. Le dossier [[Lore/Magie et institutions|Magie et institutions]] distingue traduction et validation du lore.
+Flux arcanique / Arcane flux ; Garennes / Warrens (français déjà présent dans les documents) ; âme — structure arcanique / Soul (arcane structure) ; tradition dévotionnelle / Devotional tradition ; tradition naturaliste / Naturalist tradition ; tradition de résonance / Resonance tradition ; tradition scellée / Sealed tradition. Le dossier [[Campagne/Magie et institutions|Magie et institutions]] distingue traduction et validation du lore.
 
 ## Titres — canon MJ du 17 novembre 2026
 - **Custos Arcanorum** : titre du dirigeant de l’[[Factions/Institutions magiques/Ordo Arcae|Ordo Arcae]], remplaçant « Magister » dans l’ancien organigramme.

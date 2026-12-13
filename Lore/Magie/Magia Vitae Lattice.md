@@ -17,7 +17,7 @@ La théorie de l’[[Lore/Magie/Âme — structure arcanique|âme]] distingue Su
 
 Le châssis ancien est récupéré des Bâtisseurs puis adapté par le Diwan ; les mentions d’un corps entièrement fabriqué par le Diwan sont corrigées selon cette version révisée. Les alliages, le verre psionique d’al-Samir et les os purifiés relèvent des matériaux cités pour l’adaptation.
 
-Le mot « résonance » partagé avec les [[Lore/Fragments résonants|cristaux]] constitue une piste du joueur, pas la preuve d’une identité de matériau. Aucun usage des cristaux pour alimenter ou réparer le Nexus n’est établi.
+Le mot « résonance » partagé avec les [[Objets/Fragments résonants|cristaux]] constitue une piste du joueur, pas la preuve d’une identité de matériau. Aucun usage des cristaux pour alimenter ou réparer le Nexus n’est établi.
 
 ## Sources
 - Fiche structurelle anglaise (source joueur retirée du coffre).

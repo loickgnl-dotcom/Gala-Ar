@@ -1,3 +1,12 @@
+---
+type: maintenance_du_coffre
+visibilite: mj
+langue: fr
+aliases:
+  - Maintenance Wiki
+---
+# Maintenance du wiki
+
 TO do List
 - Restructurer les fiches (Personnages/ lieux, etc....)
 - Restructurer wiki

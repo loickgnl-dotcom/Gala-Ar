@@ -20,7 +20,7 @@ Signataires exacts, clauses, juridiction et exceptions. Aucun texte intégral du
 ## Sources
 - Foedus Sanctum (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Contrôle de la notice géographique
 La source de S6 présente le pacte entre la République, l’Empire et d’autres signataires comme le cadre d’une souveraineté magique partielle et d’un droit d’observation de l’Ordo. Le cas de 23-B illustre la revendication de garde locale face à une demande de transfert impérial, sans supprimer tout pouvoir de l’Ordo.

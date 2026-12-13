@@ -9,8 +9,8 @@ langue: fr
 Repères pour distinguer croyances religieuses, théorie magique, histoire et institutions, sans donner aux PNJ les secrets d’AL-RU’YĀ. Une reprise française complète d’une source ne transforme pas toutes ses interprétations en canon MJ.
 
 ## Cultes et textes en jeu
-- [[Lore/Wyrda|Wyrda]] : visions, osselets et passé de Balar ; [[Documents en jeu/Livre de prières de Balar|ses cinq prières]].
-- [[Lore/Ealdwyn|Ealdwyn]] : dieu des marchands du panthéon nordique. Makel est athée dans le canon MJ.
+- [[Lore/Religions/Divinités/Wyrda|Wyrda]] : visions, osselets et passé de Balar ; [[Documents en jeu/Livre de prières de Balar|ses cinq prières]].
+- [[Lore/Religions/Divinités/Ealdwyn|Ealdwyn]] : dieu des marchands du panthéon nordique. Makel est athée dans le canon MJ.
 - [[Lore/Religions/Panthéon nordien — Les Aesgrir|Panthéon nordien — Les Aesgrir]] : culte suivi dans la République d’Alençon, le Duché d’Aubragnac et la Confédération de Mauban ; onze mythes religieux validés, autres développements distingués du canon.
 - **Tradition celtique** : pratique maternelle de Kyron et repères du nord-ouest ; Tameth reste une transcription incertaine, pas une nouvelle divinité développée.
 - **Panthéon impérial** : Veritacis, dieu de la connaissance, est associé par Thomas au reliquaire ancien de Montferrand ; cette lecture ne définit pas tout un clergé ou panthéon.
@@ -45,12 +45,15 @@ La [[Lore/Histoire magique/Réaffirmation du donneur unique|Réaffirmation]] et 
 - [[Lieux/Archives des Ombres|Archives des Ombres]] : savoirs conservés, accès et personnes informées à préciser.
 
 ## Sources et suivi
-Les notices liées citent leurs originaux et leurs arbitrages. Voir [[Campagne/Suivi de la migration du wiki joueur|le suivi de migration]] et [[À confirmer avec le MJ|les points ouverts]]. Les doublons anglais et français ne représentent pas des institutions supplémentaires.
+Les notices liées citent leurs originaux et leurs arbitrages. Voir [[Campagne/Suivi de la migration du wiki joueur|le suivi de migration]] et [[Campagne/À confirmer avec le MJ|les points ouverts]]. Les doublons anglais et français ne représentent pas des institutions supplémentaires.
 
 ## Veritacis — mention reprise en S15
-[[Lore/Veritacis|Veritacis]] est présenté comme un dieu impérial de la connaissance lors de l’examen du reliquaire d’ossements acheté pour Montferrand. La fiche conserve cette mention et l’association iconographique, sans doctrine, clergé, domaine mécanique ou lien avec l’idole nécromantique inventés. Le contenant n’est pas le reliquaire de Balar. Voir [[Campagne/Séances/Séance 15|le détail de S15]], contrôlé le 13 décembre 2026.
+[[Lore/Religions/Divinités/Veritacis|Veritacis]] est présenté comme un dieu impérial de la connaissance lors de l’examen du reliquaire d’ossements acheté pour Montferrand. La fiche conserve cette mention et l’association iconographique, sans doctrine, clergé, domaine mécanique ou lien avec l’idole nécromantique inventés. Le contenant n’est pas le reliquaire de Balar. Voir [[Campagne/Séances/Séance 15|le détail de S15]], contrôlé le 13 décembre 2026.
 
 ## Cosmogonie et panthéons — consolidation du 13 décembre 2026
 - [[Lore/Cosmologie/Création du monde — Vérité oubliée|Cosmogonie réelle, oubliée]] : Yehovah, Kal’Ah, Da’At et les Garennes.
 - [[Lore/Religions/Ascendants — Identités et panthéons|Seize identités d’Ascendants et leurs noms culturels]].
-- [[Lore/Religions/Panthéon nordien — Les Aesgrir|Aesgrir]] : nom des dieux nordiens ; [[Lore/Ælfwyn|Ælfwyn]] et [[Lore/Wyrda|Wyrda]] ont des fonctions distinctes.
+- [[Lore/Religions/Panthéon nordien — Les Aesgrir|Aesgrir]] : nom des dieux nordiens ; [[Lore/Religions/Divinités/Ælfwyn|Ælfwyn]] et [[Lore/Religions/Divinités/Wyrda|Wyrda]] ont des fonctions distinctes.
+
+## Création nordienne — récit validé
+[[Lore/Religions/Mythes nordiens/Le Filet des premières eaux|Le Filet des premières eaux]] raconte la création du monde par les anciens maîtres et précède la libération des humains par les Aesgrir. Il est validé comme cosmogonie religieuse, avec la correction du MJ sur le grand feu ; la véritable création et le statut des Primordiaux restent distincts.

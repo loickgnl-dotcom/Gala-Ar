@@ -19,7 +19,7 @@ Variante de [[Lore/Magie/Magia Elementia|Magia Elementia]], à distinguer d’un
 ## Sources
 - Resonance tradition (source joueur retirée du coffre)
 
-Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Lore/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
+Les documents cités par ces sources peuvent ne pas être présents dans l’archive. Voir [[Campagne/Magie et institutions|Magie et institutions]] pour les limites et les arbitrages.
 
 ## Mise en forme décrite
 Bardes, chantres et traditions musicales sont donnés comme exemples. La vibration, la répétition et la variation structurée donnent forme à un flux dynamique ; la concentration est décrite comme rythmique, et pas seulement comme visualisation mentale. Aldric Sorn parle d’une géométrie dans le temps.

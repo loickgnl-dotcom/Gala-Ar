@@ -7,7 +7,7 @@ langue: fr
 
 Navigation française issue du contrôle des huit anciens index du wiki joueur, le **13 décembre 2026**. Les liens conduisent aux fiches reconstruites ; les notes de version ci-dessous corrigent les anciens résumés sans les présenter comme du nouveau canon. **La présence d’un lien ne certifie pas la reprise détaillée de toutes les séances ni la connaissance de l’information par les PJ.** Les deux branches LegendKeeper restent séparées et ne sont pas reliées à cet index.
 
-Accès principaux : [[Accueil MJ|Accueil MJ]] · [[Campagne/Suivi de la migration du wiki joueur|Suivi de migration]] · [[Intrigues actives|Intrigues actives]] · [[À confirmer avec le MJ|Points à confirmer]].
+Accès principaux : [[Accueil MJ|Accueil MJ]] · [[Campagne/Suivi de la migration du wiki joueur|Suivi de migration]] · [[Campagne/Intrigues actives|Intrigues actives]] · [[Campagne/À confirmer avec le MJ|Points à confirmer]].
 
 ## Accueil et dossiers de campagne
 
@@ -42,14 +42,14 @@ L’ancien accueil annonce tantôt quatorze séances, tantôt S14. La référenc
 - [[Personnages/PNJ/Edras Valmy|Edras Valmy]]
 - [[Personnages/PNJ/Cathegus|Cathegus]]
 - [[Factions/Maison Vaurenne|Maison Vaurenne]]
-- [[Lore/Fragments résonants|Fragments résonants]]
+- [[Objets/Fragments résonants|Fragments résonants]]
 - [[Personnages/PNJ/Aldan|Aldan]]
 - [[Personnages/PNJ/Le capitaine Gauthier Renault|Le capitaine Gauthier Renault]]
 - [[Personnages/PNJ/Le Praefectus|Le Praefectus]]
 - [[Factions/Garde Prétorienne|Garde Prétorienne]]
 - [[Lieux/Les Ateliers fétides|Les Ateliers fétides]]
 
-Les pistes de cet accueil ancien sont à consulter dans [[Intrigues actives|Intrigues actives]] et les dossiers actuels : elles ne sont pas rouvertes ou marquées résolues par cette navigation.
+Les pistes de cet accueil ancien sont à consulter dans [[Campagne/Intrigues actives|Intrigues actives]] et les dossiers actuels : elles ne sont pas rouvertes ou marquées résolues par cette navigation.
 
 ## Documents en jeu
 
@@ -60,7 +60,7 @@ Les textes en jeu restent séparés de la préparation privée. La lettre à Mak
 - [[Personnages/PNJ/Edras Valmy|Edras Valmy]]
 - [[Personnages/PNJ/Cathegus|Cathegus]]
 - [[Personnages/PNJ/Le messager|Le messager]]
-- [[Lore/Fragments résonants|Fragments résonants]]
+- [[Objets/Fragments résonants|Fragments résonants]]
 - [[Personnages/PJ/Kyron|Kyron]]
 - [[Lieux/Alençon|Alençon]]
 - [[Lieux/Mine de Corcéfine|Mine de Corcéfine]]
@@ -73,7 +73,7 @@ Les textes en jeu restent séparés de la préparation privée. La lettre à Mak
 - [[Personnages/PNJ/Balar|Balar]]
 - [[Lieux/Le Paon rouge|Le Paon rouge]]
 - [[Documents en jeu/Livre de prières de Balar|Livre de prières de Balar]]
-- [[Lore/Wyrda|Wyrda]]
+- [[Lore/Religions/Divinités/Wyrda|Wyrda]]
 - [[Documents en jeu/Fausses lettres de G|Fausses lettres de G]]
 - [[Documents en jeu/Carte de Makel et ses trois tirages|Carte de Makel et ses trois tirages]]
 - [[Lieux/Makel et Fils|Makel et Fils]]
@@ -153,11 +153,11 @@ Le système actuel est Source — Élan — Forme, avec maîtrise préalable des
 - [[Lieux/Royaumes du Nord|Royaumes du Nord]]
 - [[Lore/Magie/Tatouage de la Brigade|Tatouage de la Brigade]]
 - [[Lore/Magie/Commandes et protocoles de 23-B|Commandes et protocoles de 23-B]]
-- [[Lore/Fragments résonants|Fragments résonants]]
+- [[Objets/Fragments résonants|Fragments résonants]]
 - [[Lore/Magie/Magia Vitae Lattice|Magia Vitae Lattice]]
-- [[Lore/Ealdwyn|Ealdwyn]]
+- [[Lore/Religions/Divinités/Ealdwyn|Ealdwyn]]
 - [[Personnages/PNJ/Makel|Makel]]
-- [[Lore/Wyrda|Wyrda]]
+- [[Lore/Religions/Divinités/Wyrda|Wyrda]]
 - [[Personnages/PNJ/Balar|Balar]]
 - [[Objets/Cinabre|Cinabre]]
 - [[Lieux/Corcéfine|Corcéfine]]
@@ -236,7 +236,7 @@ Les hiérarchies et compétences suivent les dossiers français. Le chef de l’
 - [[Personnages/PJ/Whisperframe 23-B|Whisperframe 23-B]]
 - [[Factions/Institutions magiques/Majlis al-Rūḥ|Majlis al-Rūḥ]]
 - [[Factions/La Ruche|La Ruche]]
-- [[Lore/Fragments résonants|Fragments résonants]]
+- [[Objets/Fragments résonants|Fragments résonants]]
 - [[Personnages/PNJ/Le marchand de la Ruche|Le marchand de la Ruche]]
 - [[Personnages/PNJ/Balar|Balar]]
 - [[Factions/Les Lucioles|Les Lucioles]]
@@ -307,8 +307,8 @@ Les cinq PJ ont leur index actuel ; le niveau 3 cité en S13 n’est pas un éta
 - [[Personnages/PNJ/Fâris al-Darak|Fâris al-Darak]]
 - [[Personnages/PNJ/Le messager|Le messager]]
 - [[Lieux/Balise brisée|Balise brisée]]
-- [[Lore/Wyrda|Wyrda]]
-- [[Lore/Fragments résonants|Fragments résonants]]
+- [[Lore/Religions/Divinités/Wyrda|Wyrda]]
+- [[Objets/Fragments résonants|Fragments résonants]]
 - [[Factions/La Ruche|La Ruche]]
 - [[Personnages/PNJ/Le marchand de la Ruche|Le marchand de la Ruche]]
 - [[Personnages/PNJ/Torvald|Torvald]]
@@ -389,7 +389,7 @@ Les huit index ont été lus intégralement, leurs références explicites rappr
 Le [[Campagne/Contrôle détaillé des séances 6 à 10|bilan S6–S10]] donne les compléments des cinq séances et leurs rectifications. L’[[Lieux/Arsenal naval d’Alençon|arsenal]], le [[Lieux/Marché flottant d’Alençon|marché flottant]], le [[Lieux/Pont principal d’Alençon|pont principal]] et les [[Lieux/Campements hors les murs d’Alençon|campements hors les murs]] ont leurs fiches descriptives françaises avec alias anglais. **Sept recaps restent à confronter : S11 à S17**, en plus des contrôles séparés du journal télépathique et de l’ancienne fiche mécanique.
 
 ## Ajouts après contrôle détaillé S11–S15
-Le [[Campagne/Contrôle détaillé des séances 11 à 15|bilan S11–S15]] donne les compléments des cinq séances et leurs rectifications. [[Lore/Veritacis|Veritacis]] dispose d’une fiche de mention liée aux ossements du contrat Montferrand. **Deux recaps restent à confronter : S16 et S17**, en plus des contrôles séparés du journal télépathique et de l’ancienne fiche mécanique. Les précédents nombres d’attente sont les états datés des lots déjà passés.
+Le [[Campagne/Contrôle détaillé des séances 11 à 15|bilan S11–S15]] donne les compléments des cinq séances et leurs rectifications. [[Lore/Religions/Divinités/Veritacis|Veritacis]] dispose d’une fiche de mention liée aux ossements du contrat Montferrand. **Deux recaps restent à confronter : S16 et S17**, en plus des contrôles séparés du journal télépathique et de l’ancienne fiche mécanique. Les précédents nombres d’attente sont les états datés des lots déjà passés.
 
 ## Apport postérieur à l’export : S18
 [[Campagne/Séances/Séance 18|Séance 18]], [[Campagne/Suivi des apports ultérieurs du wiki joueur|sources supplémentaires]], [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|Fagon]], [[Personnages/PNJ/Thomas — Enfant de la Butte aux Morts|le jeune Thomas]] et [[Personnages/PNJ/La tanneuse de Kyron|la tanneuse]]. Les contrôles détaillés restants de S16–S17 sont inchangés.
