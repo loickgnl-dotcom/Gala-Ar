@@ -34,6 +34,7 @@ Les PJ et PNJ possèdent une rubrique **Description physique**, même lorsqu'auc
 - [[Modèles/Fiche Objet|Objet ou matériau]]
 - [[Modèles/Fiche Document|Document en jeu]]
 - [[Modèles/Fiche Divinité|Divinité]]
+- [[Modèles/Fiche Prochaine séance|Prochaine séance — conduite de partie]]
 
 ## Propriétés communes
 | Propriété | Usage |
@@ -58,3 +59,8 @@ Les récits, événements, concepts, comptes rendus, index et documents de prép
 
 ## Entretien
 Utiliser une fiche de référence par entité. Lors d'un déplacement, actualiser les liens vers la destination au lieu de créer une fiche de renvoi. Les anciennes copies du wiki joueur ne sont pas recréées.
+
+## Préparer une fiche à dérouler pendant la partie
+Créer une note pour la séance à venir et insérer [[Modèles/Fiche Prochaine séance|le modèle Prochaine séance]]. Il est organisé dans l’ordre d’utilisation : point de reprise, ouverture, scènes possibles, références rapides, indices et mouvements du monde, notes pendant la partie, puis clôture. Les cartes de scènes se dupliquent ou se retirent selon les besoins. Les liens en haut de la fiche permettent d’atteindre directement les scènes, les repères ou les notes.
+
+La note [[Prochaine séance|Prochaine séance]] contient toujours les éléments de préparation déjà rassemblés pour la campagne. L’ajout de ce modèle ne fixe pas les réponses des PNJ, les indices à découvrir ou les événements de la prochaine partie.

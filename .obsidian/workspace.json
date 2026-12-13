@@ -11,10 +11,14 @@
             "id": "902c7bd7eab61499",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vue graphique"
+              "type": "markdown",
+              "state": {
+                "file": "Modèles/Fiche Prochaine séance.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fiche Prochaine séance"
             }
           }
         ]
@@ -197,11 +201,14 @@
   },
   "active": "902c7bd7eab61499",
   "lastOpenFiles": [
-    "Campagne/Administration/Guide des fiches.md",
+    "Prochaine séance.md",
+    "Modèles/Fiche Prochaine séance.md",
     "Modèles/Fiche PJ.md",
+    "Modèles/Fiche Lieu.md",
+    "Personnages/PNJ/Le capitaine Gauthier Renault.md",
+    "Campagne/Administration/Guide des fiches.md",
     "Modèles/Fiche PNJ.md",
     "Modèles/Fiche Objet.md",
-    "Modèles/Fiche Lieu.md",
     "Modèles/Fiche Faction.md",
     "Modèles/Fiche Document.md",
     "Modèles/Fiche Divinité.md",
@@ -218,15 +225,12 @@
     "Lore/Religions/Divinités/Ealdwyn.md",
     "Lore/Religions/Divinités",
     "Lore/Religions/Mythes nordiens/Le Filet des premières eaux.md",
-    "Prochaine séance.md",
     "Lore/Religions/Mythes nordiens/La nuit où les portes tinrent.md",
     "Lore/Religions/Mythes nordiens",
     "Maintenance Wiki.md",
     "Lore/Cosmologie/Primordiaux.md",
     "Intrigues actives.md",
     "À confirmer avec le MJ.md",
-    "Glossaire français-anglais.md",
-    "Conventions du coffre.md",
     "Lore/Religions",
     "Lore/Cosmologie",
     "Sources et archives/Extraits du wiki joueur/People/NPCs",
