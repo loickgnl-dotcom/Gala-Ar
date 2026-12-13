@@ -127,3 +127,8 @@ Les religions peuvent remanier cette histoire. L’origine humaine des Ascendant
 Le panthéon nordien des **Aesgrir** est suivi dans les territoires des anciens Royaumes du Nord : [[Lieux/République d’Alençon|République d’Alençon]], [[Lieux/Duché d’Aubragnac|Duché d’Aubragnac]] et [[Lieux/Confédération de Mauban|Confédération de Mauban]].
 
 Le MJ valide les dix autres mythes proposés, en plus de celui d’Ælfwyn déjà accepté. Les onze récits sont désormais conservés dans [[Lore/Religions/Panthéon nordien — Les Aesgrir|la fiche du panthéon]]. Cette décision remplace leur ancien statut de propositions. Leur validation est religieuse et ne prouve pas l’historicité des événements racontés. Les rites préparatoires extérieurs aux récits, les clergés et la cosmogonie nordienne restent à développer.
+
+## 13 décembre 2026 — Les Primordiaux et les premiers interlocuteurs humains
+**Yehovah, Kal’Ah et Tohuw** sont désignés comme les [[Lore/Cosmologie/Primordiaux|Primordiaux]] dans le wiki. Les humains sont très étrangers à ces êtres ; ils n’ont eu de relations qu’avec les Tsowphiym. Cette précision ne donne pas aux religions une connaissance de la cosmogonie réelle.
+
+Pour le panthéon nordien, le MJ accepte d’explorer un récit où les Aesgrir auraient obtenu une place durable pour l’humanité face aux anciennes puissances. Il s’agit d’une orientation de rédaction ; aucun nouveau récit complet n’est encore validé.

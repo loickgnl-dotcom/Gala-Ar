@@ -22,3 +22,6 @@ La quantité prélevable, les conséquences sur la matière ou le vivant et le s
 
 ## Source de canon
 Précisions du MJ et consolidation du 12 décembre 2026 ; [[Campagne/Décisions de canon|registre des décisions]]. Le niveau de connaissance des peuples et des praticiens reste distinct de cette réalité MJ.
+
+## Catégorie cosmologique — canon MJ du 13 décembre 2026
+Yehovah, Kal’Ah et Tohuw sont les [[Lore/Cosmologie/Primordiaux|Primordiaux]]. Les humains n’ont eu de relations qu’avec les Tsowphiym et sont très étrangers à ces trois êtres. Cette distinction ne crée pas de culte humain à Yehovah.

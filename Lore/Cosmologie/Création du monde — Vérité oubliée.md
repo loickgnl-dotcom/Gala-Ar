@@ -9,6 +9,9 @@ langue: fr
 ## Statut et transmission
 Cette histoire décrit les événements réellement survenus. Elle est depuis longtemps oubliée. Les religions possèdent leurs propres cosmogonies, inspirées de ces événements mais pouvant les remanier entièrement. Aucun personnage ni culte n'acquiert automatiquement ce savoir.
 
+## Primordiaux et mémoire humaine — canon MJ
+**Yehovah, Kal’Ah et Tohuw** sont appelés les [[Lore/Cosmologie/Primordiaux|Primordiaux]] dans le wiki. Les humains leur sont très étrangers : ils n’ont eu de relations qu’avec les Tsowphiym. La cosmogonie réelle ne constitue donc pas une histoire directement transmise aux humains par les Primordiaux.
+
 ## Origine et premier chant
 Yehovah est l'[[Lore/Magie/Être Originel|Être Originel]], source première de la puissance créatrice. Son apparition met fin à l'Absence ; le Vide, Tohuw, apparaît, puis le Temps. La solitude fait découvrir à Yehovah les émotions. Son expression devient parole et chant : l'[[Lore/Magie/Huyedah|Huyedah]], chant de la Création.
 

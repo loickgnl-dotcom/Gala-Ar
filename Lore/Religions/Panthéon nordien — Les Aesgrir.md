@@ -123,3 +123,8 @@ Les prêtres de Wyrda interrogent les osselets sur le passé et les chemins poss
 Les onze mythes sont validés en tant que récits religieux, avec les usages qu'ils décrivent. Cela ne fixe pas la localisation de temples précis, la hiérarchie des clergés, une organisation commune aux trois États ou des bénéfices mécaniques pour les PJ. Les autres rites du tableau préparatoire et l'élargissement systématique des listes de fidèles restent à travailler.
 
 La cosmogonie propre au panthéon nordien reste à construire, en la distinguant de la [[Lore/Cosmologie/Création du monde — Vérité oubliée|vérité oubliée]].
+
+## Orientation du récit d’origine — travail en cours
+Le MJ accepte d’explorer un récit dans lequel les Aesgrir obtiennent pour l’humanité une place durable face à d’anciennes puissances. Ils y apparaîtraient déjà comme des dieux : leur véritable origine humaine demeure oubliée.
+
+Cette piste part de la mémoire transformée des relations humaines avec les Tsowphiym. Les [[Lore/Cosmologie/Primordiaux|Primordiaux]] n’ont pas été les interlocuteurs des humains. Les propositions antérieures reprenant l’Arbre, le premier feu, le Premier Serment ou le corps de Kal’Ah ne sont pas retenues comme récit nordien validé. La rédaction du nouveau récit et les détails de cette conquête restent à discuter.
