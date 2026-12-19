@@ -85,7 +85,7 @@ Kyron reproche à Aldan de s'inquiéter des Lucioles et non de Vaurenne. Aldan r
 
 ## Déclarations hors jeu à suivre
 - **23-B et Aldan** : Aldan reste enregistré comme commandant, et les PJ n'ont pas déchiffré les mots de commande. Mais son joueur considère que l'ordre « protéger l'escouade » inclut la protection contre Aldan : en cas de combat entre l'escouade et Aldan, 23-B tenterait de le tuer. La question du MJ (« Tu ne considères pas Aldan comme faisant partie de l'escouade ? ») reste en suspens.
-- Le joueur de 23-B suppose que Bousquet bluffait en S1 en prétendant pouvoir déclencher les tatouages. C'est une hypothèse de joueur.
+- Le joueur de 23-B suppose que Bousquet bluffait en S1 en prétendant pouvoir déclencher les tatouages. **Hypothèse fausse selon la décision MJ du 19 décembre** : les sergents peuvent suivre leur escouade et la sanctionner.
 - Le joueur de Monty demande de **ne pas tenir compte des théories de Monty en S18** (source d'énergie au bastion prétorien), jouées par le MJ en son absence.
 
 ## Points de cohérence à trancher
@@ -96,7 +96,7 @@ Ces points confrontent la séance au canon. Ils ne sont pas résolus ici.
 3. **Janira a-t-elle tendu un piège ?** La remarque de Kyron sur les vingt minutes n'est pas tranchée. Son soupir, le signe d'Aldan et sa demande de discrétion sont tous compatibles avec plusieurs lectures.
 4. **Aldan et les Lucioles.** Il a envoyé Janira à Fagon et lui fait un signe en partant : il connaît les Lucioles mieux que ce qui était établi, mais il les présente comme la menace principale. Son vrai rapport avec elles n'est fixé nulle part.
 5. **Aldan et le nom de Bousquet.** Il se présente sous le nom d'un agent de Vaurenne, devant les gardes de Vaurenne. Le motif (provocation, test, couverture) n'est pas défini.
-6. **Aldan et le suivi par tatouage.** Aldan n'est pas tatoué, n'a pas de mage prétorien et dit ne pas pouvoir activer les tatouages. Pourtant il dit avoir suivi l'escouade par ce moyen en S13. Qui a fait le suivi pour lui ? C'est une contradiction à résoudre.
+6. **Aldan et le suivi par tatouage.** Aldan n'est pas tatoué, n'a pas de mage prétorien et dit ne pas pouvoir activer les tatouages. Pourtant il dit avoir suivi l'escouade par ce moyen en S13. Qui a fait le suivi pour lui ? **Résolu le 19 décembre 2026** : en tant que sergent, Aldan a reçu des Prétoriens le pouvoir de suivre et de sanctionner son escouade ; ce qu'il ne peut pas faire, c'est désactiver les tatouages. Les PJ ont compris à tort qu'il ne pouvait pas les déclencher (voir [[Campagne/Décisions de canon|Décisions de canon]]). Les points 4 et 5 sont aussi éclairés par la ligne directrice d'[[Personnages/PNJ/Aldan|Aldan]].
 7. **Délai de contamination.** Monty dit maintenant « coma en trois jours » ; en S17, sa fiche notait quatre à cinq jours. Avec les loups (quelques jours) et Torvald (exposé environ un mois avant, malade depuis une semaine), il n'y a toujours pas de règle (voir la décision 3 du diagnostic des cristaux).
 8. **Exposition des PJ.** Kethren mordu et Thomas touché par la pulsation en S5, plus la poussière de Torvald. Le canon ne fixe aucune infection d'un PJ ; le MJ a dit « on verra ». Une décision est nécessaire avant le 10 janvier.
 9. **Marques noires.** Le patient agité porte des marques noires, sans poussière violette perceptible. En S13, les adversaires frappés par la scie de Monty « noircissent au cou » ; Torvald avait les mains sombres. Est-ce la contamination cristalline, autre chose, ou un lien avec Monty ? À décider avec Jpats si Monty est concerné.

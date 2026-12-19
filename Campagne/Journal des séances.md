@@ -27,6 +27,7 @@ Les synthèses restituent les événements et les interprétations rapportés pa
 | [[Campagne/Séances/Séance 16\|16]] | Severin et les nouvelles directives de 23-B |
 | [[Campagne/Séances/Séance 17\|17]] | Torvald à la Butte aux Morts |
 | [[Campagne/Séances/Séance 18\|18]] | Fagon, contact de Janira, armure et confidences |
+| [[Campagne/Séances/Séance 19\|19]] | La visite de Dame Vaurenne |
 
 ## Repères pour préparer la suite
 - [[Campagne/Chronologie secrète des cristaux|Chronologie secrète des cristaux]] : vérité MJ sur le navire, Valmy, le messager et les loups.

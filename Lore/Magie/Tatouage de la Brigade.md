@@ -19,6 +19,26 @@ Des mots de contrainte sont transmis aux détenteurs de l’autorité. Bousquet 
 
 Thomas, Kyron et Kethren portent une marque. Monty est volontaire et n’en a pas ; Aldan a été exempté par le capitaine, selon le canon MJ. 23-B n’en porte pas dans la description de l’escouade et dispose d’un autre dispositif de contrôle. La notice S16 indique aussi que le capitaine et les autres sergents sont marqués ; le capitaine et la hiérarchie prétorienne figurent comme détenteurs présumés des mots, sans liste complète attestée.
 
+## Pouvoirs sur les tatouages — canon MJ du 19 décembre 2026
+Les pouvoirs sur les tatouages sont **délégués par les Prétoriens** à des personnes. Il n'est nécessaire d'être ni tatoué ni mage.
+
+| Détenteur | Suivre | Mesures disciplinaires (faire « attaquer » le porteur) | Désactiver |
+|---|---|---|---|
+| Mages prétoriens | Oui | Oui (Severin fait souffrir la marque de Thomas en S16) | Oui, présumé : ils gèrent les tatouages |
+| Capitaine [[Personnages/PNJ/Le capitaine Gauthier Renault\|Renault]] | **Tous** les tatouages | Oui, sur tous, pour maintenir la discipline | Non établi |
+| Sergents | Les tatouages de **leur escouade** | Oui, sur leur escouade | Non |
+
+- Le suivi est actif : il faut le consulter.
+- [[Personnages/PNJ/Aldan|Aldan]] a reçu ces pouvoirs des Prétoriens. Comme sergent de l'escouade 7, il peut la suivre et la sanctionner ; c'est ainsi qu'il l'a retrouvée en S13. En S19, il voulait dire qu'il **ne peut pas désactiver** les tatouages. Il n'a pas menti.
+- **Malentendu en jeu :** la table, et 23-B, ont compris en S19 qu'Aldan ne pouvait pas les *déclencher*, et 23-B s'est détendu pour cette raison. Les PJ ont donc une fausse croyance, née d'une ambiguïté et non d'un mensonge.
+- Bousquet, comme sergent, pouvait réellement suivre et sanctionner l'escouade : sa menace de S1 n'était pas un bluff, contrairement à l'hypothèse du joueur de 23-B. L'identification d'Aldan par 23-B en S16 comme détenteur des mots est exacte.
+- Restent à définir : le déclenchement létal (qui le peut ?), la personne qui peut désactiver ou retirer les tatouages, et si d'autres que les Prétoriens, Renault et le sergent peuvent suivre l'escouade.
+
+## Précisions de S19
+- Selon Aldan, les recrues sont marquées aux **quartiers prétoriens**, et non à la caserne. Les mages prétoriens gèrent les tatouages.
+- Le MJ situe le tatouage **au cou**.
+- Jet d’Arcanes de Thomas (15) : un « parasite » qui puise la vitalité du porteur pour **entretenir** le sort, ce que l’Ordo devrait considérer comme de la Magia Vitae alors que les tatouages ne sont pas secrets. C’est la lecture de Thomas ; le mécanisme réel n’est pas validé.
+
 ## Retrait envisagé en S16
 Selon Aldan, les tatouages constituent un moyen de contrôle de la Basse Ville par la Haute Ville. Un mage prétorien pourrait les détecter lors d’une entrée en Haute Ville. Le dispositif permettant leur retrait se trouverait au quartier général de la Garde Prétorienne ; ce renseignement ne donne pas une méthode déjà éprouvée ni un accès acquis.
 

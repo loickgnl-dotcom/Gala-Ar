@@ -26,5 +26,18 @@ Mis à jour avec l’apport S18 du 13 décembre 2026, en conservant les vérité
 
 La transmission par inhalation est une conclusion de Monty ; les règles générales ne sont pas fixées. La fuite par l’apprenti reste une possibilité, pas un événement accompli.
 
+## Apport S19 — 19 décembre 2026
+Ces lignes complètent le tableau ci-dessus pour [[Campagne/Séances/Séance 19|S19]].
+
+| Fil | Vérité MJ établie | Informations rapportées aux PJ | Suite à décider |
+|---|---|---|---|
+| Aldan | Ligne directrice validée le 19 décembre : réformateur clandestin, réseau hérité de sa femme, fin visée par le contre-chantage de Vaurenne, avec le remède comme ligne rouge. Voir [[Personnages/PNJ/Aldan\|Aldan]]. | Il connaît les Lucioles et a envoyé Janira à Fagon. Il se fait appeler « Bousquet » devant Vaurenne. Priorité annoncée : récupérer les cristaux. | Ce qu'il fait pendant le combat de S20 ; ce qu'il révèle de son réseau. |
+| Lucioles | Deux branches en lutte (inchangé). | Janira les aide sans en être ; son fils Tarek est soigné par Tyron, leur médecin principal. Elles devaient venir armées à l'hospice du Bourbier. | Tyron est-il le médecin du canon ? Les lanceurs de la fumée sont-ils des Lucioles, et de quelle branche ? Janira a-t-elle prévenu quelqu'un ? |
+| Navire et contamination | Inchangée. | Patient aux marques noires et à la force anormale à l'hospice. Monty : transmission aérienne, coma en trois jours environ. Expositions de Kethren et Thomas en S5 rappelées. | Règle de contamination ; infection éventuelle de PJ avant le 10 janvier ; lien entre les marques noires et les cristaux. |
+| Vaurenne à l'hospice | Non fixée. | Dame Vaurenne visite la salle avec une escorte. Selon Aldan, la maison emmène des pauvres se faire soigner en Haute Ville. | Motif réel de la visite ; rapport avec les trois comparses de Torvald et le laboratoire de Valmy. |
+| Tatouages | Renault suit et sanctionne tous les porteurs ; les sergents, leur escouade. Aldan peut suivre et sanctionner, pas désactiver (décision du 19 décembre). | Marquage aux quartiers prétoriens, au cou ; lecture « parasite de vitalité » par Thomas. | Malentendu de S19 : les PJ croient qu'Aldan ne peut pas les déclencher. Qui peut tuer ou désactiver. |
+
 ## Nouveau point de reprise
+**Après S19 :** voir [[Campagne/Séances/Séance 19|S19]] et [[Prochaine séance|Prochaine séance]]. Le paragraphe suivant décrit l'état historique après S18.
+
 Voir [[Campagne/Séances/Séance 18|S18]] pour la garde des fioles par 23-B, les confidences des PJ, le témoignage sur Torvald et les limites des propos de Monty joué par le MJ. Aucune infection des PJ, source des tatouages localisée ou réaction de Janira n’est déjà acquise.

@@ -39,6 +39,9 @@ Le résumé S17 rapporte l’intention des PJ d’y chercher d’autres cas de c
 
 Le groupe parle des hospices mais ne visite pas l’établissement. La localisation près d’un temple est **mal entendue** dans la source (« Maya », éventuellement une autre désignation) et n’est pas fixée au Bourbier ou au temple de Wyrda. Le jugement de Fagon sur le risque de signalement sanitaire reste son témoignage ; il ne transforme pas le réseau en organisation exécutant systématiquement les malades. Le combat préparé évoqué hors jeu n’est ni joué ni connu des PJ. Voir [[Campagne/Séances/Séance 18|S18]].
 
+### S19 — l'hospice principal du Bourbier
+Janira envoie l'escouade à « l'hospice principal du Bourbier ». Il est décrit dans [[Lieux/Le Bourbier|la fiche du Bourbier]] : présence de Dame Vaurenne, d'un patient aux marques noires, combat à venir. **Il reste à confirmer que c'est bien cet hôpital**, l'établissement principal du réseau. Si c'est le cas, déplacer la description ici. Voir [[Campagne/Séances/Séance 19|S19]].
+
 ## Secrets et informations des PJ
 
 *Non renseigné.*

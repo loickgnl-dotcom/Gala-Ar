@@ -19,11 +19,58 @@ Sergent de l’escouade 7 depuis S8, en remplacement de Bousquet, et interlocute
 
 Derniers déplacements annoncés : se rendre chez Makel pour chercher une autorisation de guilde et s’occuper du prisonnier de S13. Leur réalisation complète et sa position exacte à la fin de S17 restent à confirmer.
 
+## Ligne directrice — canon validé le 19 décembre 2026
+
+> Fiche de jeu à garder sous les yeux. Elle prime sur les intentions ponctuelles listées plus bas. Décisions du MJ du 19 décembre 2026, voir [[Campagne/Décisions de canon|Décisions de canon]].
+
+### Ce qu'il veut
+**Tenir la promesse faite à sa femme** : abandonner son cynisme et changer les choses dans la Basse Ville, comme elle le faisait. Concrètement, il veut briser l'emprise de la Haute Ville sur la Brigade (le chantage sur Renault, les tatouages, la Brigade utilisée comme chien de chasse). Renault est un levier, pas une fin.
+
+**Fin visée pour les cristaux : le contre-chantage.** Il ne veut pas détruire Vaurenne, il veut la tenir. Avec le navire, le laboratoire et l'épidémie cachée, il pourra exiger que la maison libère Renault et protège réellement la Basse Ville. Les cristaux sont donc une preuve et un levier à **garder**, pas à détruire.
+
+**Sa ligne rouge :** si l'épidémie frappe vraiment la Basse Ville, il lâche le levier et donne la priorité au remède. C'est le moyen dont disposent les PJ pour le faire basculer.
+
+### Son conflit intérieur
+Pour tenir une promesse d'abandonner le cynisme, il emploie la méthode la plus cynique : le chantage, le mensonge, le meurtre utile. Il le sait. Si on le lui renvoie en face, il encaisse sans se justifier.
+
+### Ce qu'il craint
+- **La branche activiste des [[Factions/Les Lucioles|Lucioles]]** : un attentat aux cristaux en Haute Ville provoquerait une répression qui écraserait la Basse Ville et ruinerait ce que sa femme avait construit. C'est pourquoi il les classe au-dessus de Vaurenne dans la liste des dangers.
+- Que l'escouade apprenne trop tôt ce qu'il prépare et agisse seule.
+- Son passé dans la Main Noire, qu'il ne mentionne jamais.
+
+### Son réseau
+**Il dirige un réseau personnel dans la Basse Ville, hérité de sa femme**, qui y faisait de l'humanitaire : [[Personnages/PNJ/Janira|Janira]], [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|Fagon]] et des informateurs qui surveillent la Ruche. Ce sont les gens qu'elle aidait. L'espion de la Main Noire les a repris pour tenir sa promesse. Par sa femme, il connaît des membres de la branche pacifique des Lucioles. Le signe du doigt qui roule fait à Janira en S19 est une consigne de ce réseau. L'identité de chaque membre et ce qu'il sait restent à préciser.
+
+### Sa faille : il protège en mentant
+Il cloisonne même avec ceux qu'il veut sauver. Ce qu'il cache ou déguise :
+- Son réseau : il dit « on m'a rapporté » et ne nomme jamais ses sources.
+- Ses buts : il annonce « récupérer les cristaux et chercher un remède », mais garde pour lui le contre-chantage.
+- Son nom : il se présente comme **« le sergent Bousquet »** devant Vaurenne (S19). C'est un test, pour voir qui, dans la maison, réagit au nom de leur agent mort.
+- Son passé : la Main Noire, sa mort simulée. Il ne parle de sa femme que par un chagrin visible.
+
+Il ne ment pas sur les tatouages : il peut suivre et sanctionner l'escouade, pas désactiver les marques. Les PJ croient à tort qu'il ne peut pas les déclencher (malentendu de S19). Voir [[Lore/Magie/Tatouage de la Brigade|les pouvoirs sur les tatouages]].
+
+### Ce qu'il ne fera pas
+- Livrer l'escouade à la Haute Ville.
+- Faire du mal aux innocents de la Basse Ville pour garder un levier.
+- Décider seul d'éliminer les personnes exposées : « Je ne prendrai pas cette décision. »
+
+### Voix
+Calme, phrases courtes, jurons secs. Il donne des ordres brefs et répond souvent à une question par une autre question. Il ne se justifie jamais deux fois. Exemples : « On la joue en douceur. » ; « Notre priorité : récupérer les cristaux. »
+
+### Priorités pour l'ouverture de S20 (combat de l'hospice)
+1. Que personne ne tue Dame Vaurenne : ce serait une catastrophe politique.
+2. Récupérer les cristaux.
+3. Épargner les Lucioles si possible. C'est un premier indice possible de son réseau pour les PJ.
+
+### Point de vigilance
+Le joueur de 23-B considère que l'ordre « protéger l'escouade » inclut la protection contre Aldan (S19, hors jeu). Aldan ignore la remise à zéro de S16 et le lien télépathique de 23-B.
+
 ## Identité et situation
 
 ### Moyens et autorité rapportés
 - Connaît la séquence de commande de 23-B et l’a utilisée en S5. Thomas n’en a alors entendu que deux mots : « Seventeen » et « Return ».
-- 23-B le considère capable d’activer les tatouages de l’escouade ; les modalités réelles de cette autorité restent à préciser.
+- 23-B le considère capable d’activer les tatouages de l’escouade. **Canon MJ du 19 décembre 2026** : en tant que sergent, il a reçu des Prétoriens le pouvoir de **suivre** les tatouages de l’escouade 7 et de **lancer des mesures disciplinaires**, mais pas de les **désactiver**. C’est ce qu’il voulait dire en S19 ; la table a compris qu’il ne pouvait pas les déclencher. C’est grâce au suivi qu’il a retrouvé l’escouade en S13.
 - Dispose de contacts, de moyens de surveillance et a pu mobiliser trois brigadiers en S8.
 - Présente « Severin », nom d’emprunt d’un mage de la Garde prétorienne. Il indique que cet homme coopère pour ne pas perdre quelque chose ; la nature du levier reste inconnue.
 - Combattant très supérieur aux PJ lors du combat de S8. Le wiki rapporte une épée courte, plusieurs attaques, une attaque sournoise et un effet de poison de 7d6. L’estimation FP 7–8 est celle des joueurs, pas une fiche de caractéristiques validée.
@@ -126,7 +173,9 @@ Confirmation du MJ, 13 novembre 2026. La connaissance de cette raison par les PJ
 #### Sa femme et sa promesse
 Il a rencontré sa femme à Alençon. Elle est morte récemment, après plus de quinze ans de vie commune. Fatigué de la corruption de la Brigade, **il lui avait promis d’y mettre fin**.
 
-La cause de sa mort, son identité et la chronologie précise ne sont pas encore définies. Aucun lien entre son décès et la corruption n’est établi. La promesse éclaire son engagement contre la corruption ; la raison précise de son attachement personnel aux membres de l’escouade reste ouverte.
+**Précision MJ du 19 décembre 2026 :** sa femme faisait de l’humanitaire dans la Basse Ville. Sa mort est **naturelle**. Aldan lui a juré d’abandonner son cynisme et d’essayer de changer les choses, comme elle. Cette formulation élargit la promesse ; la corruption de la Brigade reste sa cible principale. Son réseau personnel vient d’elle (voir la ligne directrice).
+
+Son identité et la chronologie précise ne sont pas encore définies. Sa mort n’est pas liée à la corruption. La promesse éclaire son engagement contre la corruption ; la raison précise de son attachement personnel aux membres de l’escouade reste ouverte.
 
 #### Connaissance des personnages
 Ces éléments sont des secrets MJ confirmés dans ce chat le 13 novembre 2026. **Renault connaît seulement les compétences d’Aldan et ignore son passé dans la Main Noire** (confirmation du MJ, 13 novembre 2026). La connaissance de ce passé par les PJ, Monty et ses autres contacts reste à définir. Son statut de chef d’unité dans l’Empire ne signifie pas qu’il avait déjà commandé une escouade de la Brigade : les deux parcours doivent être distingués.
@@ -151,6 +200,8 @@ Les PJ restent méfiants : Thomas le décrit comme un homme prêt à les échang
 ## À compléter
 
 ### Secrets MJ à reconstruire en priorité
+> La ligne directrice du 19 décembre 2026 répond en partie aux questions 1, 4 et 6 : sa promesse, son réseau, sa fin visée et ses limites. Restent ouverts : Renault, Monty, Severin et le détail de ce qu’il sait.
+
 1. Pourquoi s’attache-t-il précisément à cette escouade, au-delà de sa promesse de lutter contre la corruption ?
 2. Que représente Renault pour lui, au-delà des ordres ?
 3. Passé partagé avec Monty : **à définir avec Jpats, son joueur**. Rencontre, nature du lien et connaissance éventuelle des secrets d’Aldan restent ouverts.

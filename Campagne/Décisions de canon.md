@@ -137,3 +137,13 @@ Pour le panthéon nordien, le MJ accepte d’explorer un récit où les Aesgrir 
 Le MJ valide [[Lore/Religions/Mythes nordiens/Le Filet des premières eaux|Le Filet des premières eaux]] comme récit de création nordien. Le paragraphe du grand feu est remplacé exactement par : « Ils y suspendirent un grand feu pour sécher et réchauffer leur ouvrage. Sa chaleur traversait le monde, et chaque terre en bénéficiait. »
 
 La validation porte sur le récit religieux, pas sur l’historicité des événements racontés. Le récit de libération La nuit où les portes tinrent reste retenu, avec son style à reprendre.
+
+## 19 décembre 2026 — Ligne directrice d'Aldan et suivi des tatouages
+| Sujet | Décision du MJ | Fiches concernées |
+|---|---|---|
+| Ligne directrice d'Aldan | Le réformateur clandestin : il veut briser l'emprise de la Haute Ville sur la Brigade (chantage, tatouages). Renault est un levier. Les autres versions proposées (fidèle de Renault, passé de la Main Noire) sont écartées. | [[Personnages/PNJ/Aldan\|Aldan]] |
+| Fin visée pour les cristaux | Contre-chantage de Vaurenne, pour obtenir la libération de Renault et une protection réelle de la Basse Ville. Les cristaux sont un levier à garder. Ligne rouge : si l'épidémie frappe la Basse Ville, il donne la priorité au remède. | [[Personnages/PNJ/Aldan\|Aldan]], [[Factions/Maison Vaurenne\|Maison Vaurenne]] |
+| Réseau d'Aldan | Réseau personnel dans la Basse Ville, hérité de sa femme : Janira, Fagon, informateurs. Il connaît la branche pacifique des Lucioles et craint la branche activiste. | [[Personnages/PNJ/Aldan\|Aldan]], [[Factions/Les Lucioles\|Les Lucioles]] |
+| Faux nom « Bousquet » | En S19, Aldan se présente comme Bousquet devant Vaurenne pour tester qui réagit au nom de leur agent mort. Sa faille : il protège en mentant. | [[Campagne/Séances/Séance 19\|S19]], [[Personnages/PNJ/Aldan\|Aldan]] |
+| Femme d'Aldan | Elle faisait de l'humanitaire dans la Basse Ville. Sa mort est naturelle. Aldan lui a juré d'abandonner son cynisme et d'essayer de changer les choses. Cette formulation élargit la promesse ; la corruption de la Brigade reste sa cible principale. | [[Personnages/PNJ/Aldan\|Aldan]] |
+| Pouvoirs sur les tatouages | Les Prétoriens délèguent ces pouvoirs, sans qu'il faille être tatoué ni mage. Renault peut suivre tous les tatouages et faire « attaquer » les porteurs pour maintenir la discipline. Les sergents peuvent suivre leur escouade et lui appliquer des mesures disciplinaires. Aldan ne peut pas les désactiver : c'est le sens de sa réponse en S19, qu'il ne faut pas lire comme « je ne peux pas les déclencher ». | [[Lore/Magie/Tatouage de la Brigade\|Tatouage de la Brigade]] |

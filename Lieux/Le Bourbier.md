@@ -25,6 +25,13 @@ Quartier des bateaux et voies d’eau de la Basse Ville, sur l’[[Lieux/Atropé
 
 Le registre caché de Balar mentionne des icônes livrées dans le quartier le 3 M−1 et trois volumes déposés à l’auberge le 27 M−1. **Certaines écritures ont été falsifiées par les Porteurs pour fabriquer l’ancienneté des rapports avec G ; les lignes authentiques ne sont pas encore départagées.** Ces mentions sont des indices documentaires, pas une chronologie MJ validée de chaque livraison.
 
+### Hospice principal — S19
+Au milieu du quartier, à une vingtaine de minutes des Petits Doigts : un **grand bâtiment de plain-pied** dans une petite rue, à côté d'un **temple ouvert à tout le panthéon nordien** et d'un **cimetière**. Des malades attendent dehors ; la rue est plus vide qu'ailleurs et les passants pressent le pas. À l'intérieur se trouvent un petit accueil, une salle d'attente, un couloir menant à la salle des malades (presque tous les lits occupés) et une cour à murets dont les portes sont fermées à clé. Le personnel connaît Monty, qu'il appelle « Docteur » ; la réceptionniste a été nommée « Julie » par le joueur de Monty. Voir [[Campagne/Séances/Séance 19|S19]].
+
+À décider :
+- S'agit-il de l'[[Lieux/Hôpital de la Basse Ville|Hôpital de la Basse Ville]], l'établissement principal du réseau ?
+- Le temple nordien est-il le temple de Wyrda mentionné ci-dessus, ou un autre ?
+
 L’auberge de dépôt n’est pas identifiée aux Petits Doigts. Le temple et le dépôt restent deux pistes distinctes, sans réseau commun inventé.
 
 ## Occupants et pouvoir

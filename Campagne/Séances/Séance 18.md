@@ -89,4 +89,4 @@ Le projet n’est plus seulement une proposition hors jeu à présenter. Il n’
 
 La session privée hors jeu sur 23-B du 10 décembre ne devient pas cette séance 18 : les deux sources sont distinctes. Les liens anglais et références audio des originaux ne prouvent pas que des fichiers audio aient été fournis.
 
-[[Campagne/Séances/Séance 17|Séance précédente]] · [[Campagne/Journal des séances|Journal des séances]]
+[[Campagne/Séances/Séance 17|Séance précédente]] · [[Campagne/Journal des séances|Journal des séances]] · [[Campagne/Séances/Séance 19|Séance suivante]]

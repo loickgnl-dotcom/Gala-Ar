@@ -1,7 +1,7 @@
 # Gala’Ar — Accueil MJ
 
 ## Pour préparer la partie
-- [[Campagne/Journal des séances|Journal des séances 1 à 18]]
+- [[Campagne/Journal des séances|Journal des séances 1 à 19]]
 - [[Campagne/Suivi de la migration du wiki joueur|Suivi de la migration du wiki joueur]]
 - [[Prochaine séance|Prochaine séance]]
 - [[Campagne/Intrigues actives|Intrigues actives]]
@@ -9,8 +9,13 @@
 - [[Conventions du coffre|Conventions du coffre]]
 - [[Glossaire français-anglais|Glossaire français-anglais]]
 
-## Point de reprise documentaire
-La **séance 18 est le dernier apport joué fourni par le MJ**, reçu le 13 décembre 2026 ; les fichiers datent son enregistrement du **30 novembre 2026**. Elle était absente de l’export initial. Les recaps S1 à S17 sont désormais tous confrontés ; le journal écrit et le PDF historique ont également leur reprise complète, sans certification d’un inventaire contemporain.
+## Point de reprise — après S19
+**[[Campagne/Séances/Séance 19|S19]] est la dernière séance jouée** (enregistrée le 13 décembre 2026, fiche rédigée le 19 décembre). En jeu, c'est le 19 M au début de l'après-midi, à l'hospice du Bourbier. Une bombe fumigène vient d'éclater aux pieds de 23-B dans la cour. Thomas est dans la salle des malades, déguisé en réceptionniste, près de [[Personnages/PNJ/Dame Vaurenne|Dame Vaurenne]]. Le combat à trois camps (escouade, gardes de Vaurenne, lanceurs de la fumée) ouvre **S20, le dimanche 10 janvier 2027**.
+
+Pour jouer Aldan, voir sa **ligne directrice** dans [[Personnages/PNJ/Aldan|sa fiche]] (décisions du 19 décembre 2026).
+
+## Point de reprise documentaire — historique S18
+La **séance 18 était le dernier apport joué fourni par le MJ**, reçu le 13 décembre 2026 ; les fichiers datent son enregistrement du **30 novembre 2026**. Elle était absente de l’export initial. Les recaps S1 à S17 sont désormais tous confrontés ; le journal écrit et le PDF historique ont également leur reprise complète, sans certification d’un inventaire contemporain.
 
 À la clôture de [[Campagne/Séances/Séance 18|S18]], le groupe est réuni aux Petits Doigts, Aldan absent. [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|Fagon]] a donné Janira comme contact des Lucioles, mais la phrase n’a pas encore été utilisée. 23-B porte les pierres des cendres et les trois fioles remises par Monty ; Kyron a récupéré son armure. Les confidences des PJ et le projet de modules sont repris sans révéler leurs secrets MJ.
 

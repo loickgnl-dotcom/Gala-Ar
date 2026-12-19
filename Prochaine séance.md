@@ -2,7 +2,19 @@
 
 État : préparation à compléter par le MJ.
 
-## Situation de départ
+## Situation de départ — S20, dimanche 10 janvier 2027
+Reprise après [[Campagne/Séances/Séance 19|S19]], **en plein début de combat** à l'hospice du [[Lieux/Le Bourbier|Bourbier]], le 19 M au début de l'après-midi :
+- Une bombe fumigène lancée depuis la rue vient d'éclater aux pieds de 23-B dans la cour. Des silhouettes encapuchonnées approchent (des Lucioles, selon l'avertissement de Janira, sans confirmation).
+- Aldan, 23-B, Kyron, Kethren et Monty sont dans la cour. Thomas est dans la salle des malades, déguisé en réceptionniste, à quelques pas de [[Personnages/PNJ/Dame Vaurenne|Dame Vaurenne]], d'un homme d'âge mûr et d'un vieil homme du personnel.
+- Des gardes de Vaurenne tiennent le couloir, avec leur capitaine.
+- Monty a le registre des admissions des dernières 24 heures. 23-B porte tous les échantillons.
+- Montée de niveau promise après le combat.
+
+**Aldan dans ce combat :** voir sa ligne directrice dans [[Personnages/PNJ/Aldan|sa fiche]]. Ses priorités, dans l'ordre : Dame Vaurenne vivante, les cristaux récupérés, les Lucioles épargnées si possible.
+
+**À décider avant de jouer :** qui a lancé la fumée et dans quel but ; ce que veut Dame Vaurenne ; l'effectif et la tactique de chaque camp ; ce que deviennent Thomas et le patient aux marques noires ; l'infection éventuelle de Kethren ou de Thomas (voir les points de cohérence de [[Campagne/Séances/Séance 19|S19]]). Le contrat Vaurenne du 20 M (registre généalogique) tombe le lendemain.
+
+## Situation de départ — historique après S18
 Reprise après [[Campagne/Séances/Séance 18|S18]], dernier apport joué fourni : **midi le 19 M, aux Petits Doigts**. Le groupe est réuni, Aldan n’est pas encore arrivé et la phrase de Fagon à Janira n’a pas été utilisée. Voir [[Accueil MJ|Accueil MJ]].
 
 ## Intentions rapportées après S17 — historique
