@@ -11,10 +11,14 @@
             "id": "aa1fec0374a29aed",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vue graphique"
+              "type": "markdown",
+              "state": {
+                "file": "Prochaine séance.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Prochaine séance"
             }
           }
         ]
@@ -197,9 +201,16 @@
   },
   "active": "aa1fec0374a29aed",
   "lastOpenFiles": [
+    "Modèles/Fiche PNJ.md",
+    "Campagne/Administration/Suivi du wiki joueurs.md",
+    "Personnages/PJ/Préparation/23-B — Ancienne fiche mécanique, niveau 1.md",
+    "Campagne/À confirmer avec le MJ.md",
+    "Campagne/Bilan de cohérence du coffre.md",
+    "Campagne/Contrôle détaillé des séances 1 à 5.md",
+    "Campagne/Suivi de la migration du wiki joueur.md",
+    "Campagne/Suivi des apports ultérieurs du wiki joueur.md",
     "Campagne/Magie et institutions.md",
     "Campagne/Contrôle des religions et institutions.md",
-    "Campagne/Suivi de la migration du wiki joueur.md",
     "Lieux/Hôpital de la Basse Ville.md",
     "Lieux/Le Bourbier.md",
     "Prochaine séance.md",
@@ -219,20 +230,13 @@
     "Campagne/Séances/Séance 18.md.tmp.27328.ece350f34dca",
     "Personnages/PNJ/Dame Vaurenne.md",
     "Personnages/PNJ/Tyron.md.tmp.27328.2b1ae489582a",
-    "Campagne/Bilan de cohérence du coffre.md",
     "Campagne/Séances/Séance 19.md.tmp.27328.b4101cb97d2e",
     "Personnages/PNJ/Aldan.md.tmp.27328.0070034cb84d",
     "Campagne/Séances/Séance 19.md",
     "Campagne/Séances/Séance 18.md",
     "Campagne/Préparations/Seance-19-2026-12-13.md",
-    "Campagne/Suivi du wiki joueurs.md",
     "Campagne/Intrigues actives.md",
     "Campagne/Chronologie secrète du meurtre de Balar.md",
-    "Campagne/Bilan de migration du 7 décembre 2026.md",
-    "Campagne/Bilan de reprise de l’export joueur — 13 décembre 2026.md",
-    "Campagne/Contrôle détaillé des séances 11 à 15.md",
-    "Modèles/Fiche Prochaine séance.md",
-    "Modèles/Fiche PJ.md",
     "Pièces jointes/Cartes/Gala’Ar.webp",
     "Sans titre 1.canvas",
     "Sans titre.canvas"

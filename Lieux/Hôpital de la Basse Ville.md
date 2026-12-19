@@ -58,7 +58,7 @@ Janira envoie l'escouade à « l'hospice principal du Bourbier ». Il est décri
 ## Secrets et informations des PJ
 
 ### Secret MJ — décisions du 19 décembre 2026
-- **Deux des trois comparses de [[Personnages/PNJ/Torvald|Torvald]] y sont soignés** le 19 M, dont le patient aux marques noires (stade final). Le troisième est déjà passé par le programme de santé de Vaurenne et se trouve au [[Lieux/Laboratoire de la Maison Vaurenne|laboratoire]].
+- **Deux des trois comparses de [[Personnages/PNJ/Torvald|Torvald]] y sont soignés** le 19 M : **Savin**, lucide, et **Ruel**, le patient aux marques noires (stade final). Le troisième, **Garrin**, est déjà passé par le programme de santé de Vaurenne et se trouve au [[Lieux/Laboratoire de la Maison Vaurenne|laboratoire]].
 - **Le programme de santé Vaurenne** y choisit des malades à faire soigner en Haute Ville. [[Personnages/PNJ/Dame Vaurenne|Dame Vaurenne]] y croit sincèrement ; le médecin qui la suit, au service de son frère, y glisse les infectés des cristaux pour les envoyer au laboratoire.
 - **Les deux factions des [[Factions/Les Lucioles|Lucioles]]** veulent les deux infectés.
 - Les infectés expirent de la poussière : l'hospice est un foyer de contagion (voir [[Campagne/Bible des cristaux|la bible des cristaux]]).

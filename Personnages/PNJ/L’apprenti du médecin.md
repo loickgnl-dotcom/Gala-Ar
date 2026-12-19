@@ -1,6 +1,7 @@
 ---
 type: pnj
-aliases: []
+aliases:
+  - Aubin
 statut_canon: partiellement_valide
 visibilite: mj
 langue: fr
@@ -11,7 +12,7 @@ modele: pnj
 
 ## En bref
 
-> Titre de travail : nom à définir. Éléments établis par le MJ, distincts d’une évolution possible de l’intrigue.
+> **Il s'appelle Aubin** (nom validé par le MJ le 19 décembre 2026). Son maître est [[Personnages/PNJ/Tyron|Tyron]]. Éléments établis par le MJ, distincts d’une évolution possible de l’intrigue.
 
 ### Situation — canon MJ
 Apprenti du [[Personnages/PNJ/Tyron|médecin des Lucioles]]. Il connaît l’injustice faite à son maître : une faute médicale sur un enfant noble lui a été faussement attribuée. L’enfant a survécu.
@@ -49,7 +50,7 @@ La connaissance par les PJ de son existence, de ses motivations ou de ce rôle p
 ## À compléter
 
 ### À reconstruire
-- Nom, âge, origine et compétences médicales.
+- Âge, origine et compétences médicales.
 - Comment il a connu son maître et appris l’injustice.
 - Nature de leurs échanges sur la Haute Ville et les Lucioles.
 - Accès éventuel aux prélèvements et relations avec les activistes.

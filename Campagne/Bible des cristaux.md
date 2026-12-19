@@ -51,13 +51,13 @@ Toujours ouvert : **l'origine du navire** (d'où il venait, ce qui est arrivé �
 | Pierres des cendres de Torvald | Portées par 23-B | L'escouade |
 | Trois fioles de Monty (Torvald) | Portées par 23-B | L'escouade |
 | Prélèvements de Fagon | Envoyés aux Lucioles, pour [[Personnages/PNJ/Tyron|Tyron]] | Fagon, Lucioles |
-| Troisième comparse de Torvald | Déjà pris dans le convoi du programme de santé, au laboratoire | Le médecin du frère, le frère, le patriarche |
-| Deux comparses de Torvald | Hospice du [[Lieux/Le Bourbier|Bourbier]], le 19 M | Les Lucioles, le médecin du frère |
+| Troisième comparse de Torvald, Garrin | Déjà pris dans le convoi du programme de santé, au laboratoire | Le médecin du frère, le frère, le patriarche |
+| Deux comparses de Torvald, Savin et Ruel | [[Lieux/Hôpital de la Basse Ville|Hôpital de la Basse Ville]] (hospice du Bourbier), le 19 M | Les Lucioles, le médecin du frère |
 
 ## Qui sait quoi
 - **Le patriarche et son fils** : tout, sauf peut-être l'ampleur de l'épidémie. Ils utilisent le programme de santé pour fournir des sujets au laboratoire.
-- **Dame Vaurenne** : rien des cristaux. Elle croit au programme.
-- **Le médecin qui la suit** : travaille pour le frère ; trie les infectés et les dirige vers le laboratoire.
+- **Dame Isaure de Vaurenne** : rien des cristaux. Elle croit au programme.
+- **Coudray, le médecin qui la suit** : travaille pour le frère ; trie les infectés et les dirige vers le laboratoire.
 - **Valmy** : connaît le danger, confiné, contraint de poursuivre.
 - **Les Lucioles** : connaissent la maladie par Fagon. Les pacifistes veulent un remède, les activistes une arme contre la Haute Ville ; le conseil est divisé.
 - **Aldan** : sait que les cristaux sont dangereux et veut les garder comme levier ; ligne rouge, le remède si l'épidémie frappe la Basse Ville ([[Personnages/PNJ/Aldan|Aldan]]).

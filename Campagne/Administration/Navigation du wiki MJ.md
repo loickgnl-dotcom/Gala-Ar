@@ -15,13 +15,13 @@ L’ancien accueil annonce tantôt quatorze séances, tantôt S14. La référenc
 
 - [[Lieux/Alençon|Alençon]]
 - [[Factions/Brigade civile|Brigade civile]]
-- [[Campagne/Navigation du wiki MJ#Personnages|Personnages]]
-- [[Campagne/Navigation du wiki MJ#Lieux et géographie|Lieux et géographie]]
-- [[Campagne/Navigation du wiki MJ#Factions et institutions|Factions et institutions]]
-- [[Campagne/Navigation du wiki MJ#Lore, magie et histoire|Lore, magie et histoire]]
+- [[Navigation du wiki MJ#Personnages|Personnages]]
+- [[Navigation du wiki MJ#Lieux et géographie|Lieux et géographie]]
+- [[Navigation du wiki MJ#Factions et institutions|Factions et institutions]]
+- [[Navigation du wiki MJ#Lore, magie et histoire|Lore, magie et histoire]]
 - [[Campagne/Journal des séances|Journal des séances]]
-- [[Campagne/Navigation du wiki MJ#Documents en jeu|Documents en jeu]]
-- [[Campagne/Navigation du wiki MJ#Documents de référence et documents privés|Documents de référence et documents privés]]
+- [[Navigation du wiki MJ#Documents en jeu|Documents en jeu]]
+- [[Navigation du wiki MJ#Documents de référence et documents privés|Documents de référence et documents privés]]
 - [[Campagne/Ouverture de la campagne|Ouverture de la campagne]]
 - [[Sources et archives/Registre des sources|Registre des sources]] — clés de provenance du joueur, sans garantie d’accès aux enregistrements externes.
 - [[Modèles/Fiche PNJ|Fiche PNJ]] — modèle français disponible ; les anciens modèles restent archivés.
@@ -55,7 +55,7 @@ Les pistes de cet accueil ancien sont à consulter dans [[Campagne/Intrigues act
 
 Les textes en jeu restent séparés de la préparation privée. La lettre à Makel ne prouve pas qu’il connaît le meurtre, les 80 PO sont mensongères, la carte contient des tirages et les comptes sont partiellement falsifiés. La récupération en jeu de la lettre de Casius à Nero reste distincte de sa disponibilité documentaire. Le dossier opérationnel de 23-B n’est pas déclaré lu par l’escouade.
 
-- [[Campagne/Navigation du wiki MJ#Documents de référence et documents privés|Documents de référence et documents privés]]
+- [[Navigation du wiki MJ#Documents de référence et documents privés|Documents de référence et documents privés]]
 - [[Documents en jeu/Lettre de Valmy à Cathegus|Lettre de Valmy à Cathegus]]
 - [[Personnages/PNJ/Edras Valmy|Edras Valmy]]
 - [[Personnages/PNJ/Cathegus|Cathegus]]
@@ -95,7 +95,7 @@ Les textes en jeu restent séparés de la préparation privée. La lettre à Mak
 
 Le pitch et le panorama GALA’AR sont exclus du canon. SPECTER est un brouillon obsolète. La présentation PDF est reprise, mais l’ancienne fiche mécanique demeure examinée partiellement. Les documents privés, les mots et les notes de 23-B ne deviennent pas des connaissances collectives. Les textes sources ne sont pas déclarés actuels parce que leur ancien index les qualifie de canoniques.
 
-- [[Campagne/Navigation du wiki MJ#Documents en jeu|Documents en jeu]]
+- [[Navigation du wiki MJ#Documents en jeu|Documents en jeu]]
 - Campaign Pitch (source joueur retirée du coffre) — archive exclue du canon.
 - GALA’AR (source joueur retirée du coffre) — archive exclue du canon.
 - [[Campagne/Géographie et nations|Géographie et nations]]

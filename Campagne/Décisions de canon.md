@@ -164,3 +164,17 @@ Décisions du MJ prises pour préparer la séance 20, après [[Campagne/Séances
 | Lots de cristaux | Le cristal de Casius vient de la poche volée au messager : un lot circule aux quais. La poche de Severin contient le fragment de l'alpha remis à Aldan. Le troisième comparse de Torvald est déjà passé par le programme de soins et se trouve au laboratoire. | [[Campagne/Bible des cristaux\|Bible des cristaux]] |
 | Brume de S9 et cous noircis de S13 | Ce sont des effets d'un sort de Monty, qui est druide. Aucun lien avec les cristaux. | [[Personnages/PJ/Monty\|Monty]], [[Campagne/Séances/Séance 09\|S9]], [[Campagne/Séances/Séance 13\|S13]] |
 | 23-B | Le MJ penche pour un vrai lien : le noyau de 23-B serait une proie pour les cristaux. Les implications restent à étudier ; statut Proposition. | [[Personnages/PJ/Whisperframe 23-B\|Whisperframe 23-B]] |
+
+## 19 décembre 2026 — Noms validés pour la séance 20
+Le MJ valide les noms proposés dans [[Campagne/Préparations/Seance-20-2027-01-10|la préparation S20]]. Seuls les noms sont validés ; les rôles et répliques de la préparation restent des propositions tant qu'ils ne sont pas joués.
+
+| Nom | Personne | Fiches concernées |
+|---|---|---|
+| Isaure | Dame Vaurenne, fille du patriarche | [[Personnages/PNJ/Dame Vaurenne\|Dame Vaurenne]] |
+| Coudray | Le médecin qui suit Dame Vaurenne, au service de son frère | [[Personnages/PNJ/Dame Vaurenne\|Dame Vaurenne]] |
+| Hesdin | Le capitaine de l'escorte de Dame Vaurenne | [[Factions/Maison Vaurenne\|Maison Vaurenne]] |
+| Aubin | L'apprenti de Tyron | [[Personnages/PNJ/L’apprenti du médecin\|L'apprenti du médecin]] |
+| Brune | Une cheffe d'équipe des Lucioles | [[Factions/Les Lucioles\|Les Lucioles]] |
+| Savin, Ruel, Garrin | Les trois comparses de Torvald (Savin et Ruel à l'hôpital, Garrin au laboratoire) | [[Lieux/Hôpital de la Basse Ville\|Hôpital de la Basse Ville]], [[Personnages/PNJ/Torvald\|Torvald]] |
+
+Le prénom du frère de Dame Vaurenne et le nom du directeur de l'hôpital restent à fixer.

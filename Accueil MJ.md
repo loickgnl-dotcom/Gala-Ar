@@ -100,7 +100,7 @@ Les lieux portent un titre français ; leur nom anglais reste dans les propriét
 [[Lore/Magie/Système magique|Source — Élan — Forme]] : maîtrise des courants, origine créatrice, Elementia et Vitae, coût des dépassements, composantes, focaliseurs et parchemins. [[Lore/Magie/Classes et trois piliers|Applications aux classes]] distingue confirmations et propositions ; [[Campagne/La magie — explication aux joueurs|explication à présenter aux joueurs]].
 
 ## Navigation contrôlée
-[[Campagne/Navigation du wiki MJ|Personnages, lieux, factions, lore et documents]] : navigation française rapprochée des huit anciens index ; [[Campagne/Ouverture de la campagne|texte d’ouverture historique]] et [[Documents en jeu/23-B — Anciennes notes opérationnelles|notes anciennes de 23-B]] repris avec leurs limites de version.
+[[Navigation du wiki MJ|Personnages, lieux, factions, lore et documents]] : navigation française rapprochée des huit anciens index ; [[Campagne/Ouverture de la campagne|texte d’ouverture historique]] et [[Documents en jeu/23-B — Anciennes notes opérationnelles|notes anciennes de 23-B]] repris avec leurs limites de version.
 
 ## Nouvel apport S18
 [[Campagne/Suivi des apports ultérieurs du wiki joueur|Sources postérieures à l’export initial]] : deux fichiers S18 préservés intégralement, fiche française et mise à jour des personnes, objets et intentions.

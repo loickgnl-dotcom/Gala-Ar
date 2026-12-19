@@ -40,7 +40,7 @@ Il a accepté sa déchéance : elle appartient à son passé. Son travail avec l
 ## Liens et affiliations
 
 - [[Factions/Les Lucioles|Les Lucioles]] : leur médecin principal. Sa position précise entre les deux factions et les limites de son engagement restent à définir ; ne pas le rattacher automatiquement aux pacifistes.
-- [[Personnages/PNJ/L’apprenti du médecin|Son apprenti]] : connaît l'injustice faite à son maître et en garde de la rancœur envers la Haute Ville. Si les prélèvements de Torvald fuient vers les activistes, cela passe par lui (possibilité d'intrigue).
+- [[Personnages/PNJ/L’apprenti du médecin|Son apprenti, Aubin]] : connaît l'injustice faite à son maître et en garde de la rancœur envers la Haute Ville. Si les prélèvements de Torvald fuient vers les activistes, cela passe par lui (possibilité d'intrigue).
 - [[Personnages/PNJ/Janira|Janira]] et [[Personnages/PNJ/Tarek|Tarek]] : il soigne l'enfant.
 - [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|Fagon]] : connaît la collaboration et lui a fait parvenir les prélèvements de Torvald.
 
@@ -64,7 +64,7 @@ Les PJ connaissent son nom et son rôle de médecin principal, selon Janira. Ils
 - Ce qu'il a tiré des prélèvements de Fagon.
 - Ce qu'il soigne chez Tarek.
 - Famille noble concernée par la fausse accusation, nature de la faute et origine de l'accusation.
-- Conditions d'exercice, matériel, lieu de soins, nom de son apprenti et éventuels autres assistants.
+- Conditions d'exercice, matériel, lieu de soins et éventuels autres assistants.
 
 ## Sources
 

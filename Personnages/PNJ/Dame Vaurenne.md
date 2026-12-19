@@ -7,6 +7,8 @@ visibilite: mj
 langue: fr
 aliases:
   - Lady Vaurenne
+  - Isaure de Vaurenne
+  - Isaure
 ---
 # Dame Vaurenne
 
@@ -22,7 +24,7 @@ Membre de la [[Factions/Maison Vaurenne|Maison Vaurenne]], vue en [[Campagne/Sé
 - **L'homme d'âge mûr** qui l'accompagne est le médecin qui la suit. Il travaille pour le frère : il veille à ce que les infectés des cristaux soient dans le convoi vers la Haute Ville, puis les envoie discrètement au [[Lieux/Laboratoire de la Maison Vaurenne|laboratoire]].
 - Le programme existe donc vraiment : ce qu'Aldan en dit en S19 est exact dans sa partie publique.
 
-Prénoms et noms du frère et du médecin : voir les propositions de [[Campagne/Préparations/Seance-20-2027-01-10|la préparation S20]] (non validés).
+**Noms validés le 19 décembre 2026** : elle s'appelle **Isaure** ; le médecin qui la suit s'appelle **Coudray** ; le capitaine de son escorte s'appelle **Hesdin**. Le prénom de son frère reste à fixer.
 
 ## Identité et situation
 
