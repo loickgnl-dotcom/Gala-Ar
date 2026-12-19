@@ -28,5 +28,17 @@ L’allégeance de Bousquet est une vérité MJ, mais un soupçon du capitaine a
 ## Rapport avec l’affaire Balar
 [[Personnages/PNJ/Balar|Balar]] intervient dans deux transports distincts : les échantillons destinés à Cathegus, puis l’[[Objets/Artefact du sacrifice|Artefact du sacrifice]] dont le transport conduit à son meurtre. Voir [[Campagne/Chronologie secrète du meurtre de Balar|Chronologie secrète du meurtre de Balar]]. Leurs dates précises restent à établir ; aucune identité entre les deux cargaisons n’est présumée.
 
+## Dates et compléments — décisions du MJ du 19 décembre 2026
+- **Début M−1** : le navire est retrouvé à la dérive et ramené. Le « un mois » de Fagon en S17 est approximatif. Débarquement du corps par Torvald et ses trois comparses, qui inhalent de la poussière.
+- **Environ dix jours** : étude au laboratoire, aide des Porteurs, découverte du danger, refus du patriarche.
+- **18 et 24 M−1** : Valmy paie Balar (acompte puis solde, voir [[Documents en jeu/Registre caché de Balar|le registre caché]]). Le colis passe au marchand de la Ruche.
+- **Environ trois semaines** : le colis attend la prochaine tournée du messager vers Corcéfine, liée à l'affaire du cinabre.
+- **Vers le 8 M** : premiers malaises de Torvald (environ cinq semaines d'incubation, conforme à la règle de contamination).
+- **Vers le 13 M** : départ du messager, deux jours avant S1. **Vers le 17 M** : la mine (S5) ; Kethren est mordu.
+- **Avant le 19 M** : le troisième comparse est pris dans le convoi du programme de santé Vaurenne et envoyé au laboratoire. Les deux autres sont à l'hospice du Bourbier le 19 M.
+- **Lot perdu** : la poche volée au messager reste aux mains des bandits ; un fragment part avec Casius vers les quais d'Alençon (voir [[Documents en jeu/Lettre de Casius à Nero|la lettre à Nero]]).
+
+Voir [[Campagne/Bible des cristaux|la bible des cristaux]] pour la nature, la contamination et l'inventaire complet.
+
 ## Sources
 Précisions du MJ dans ce chat ; [[Campagne/Décisions de canon|Décisions de canon]].

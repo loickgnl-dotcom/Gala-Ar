@@ -2,7 +2,7 @@
 type: pnj
 categorie: personnage
 modele: pnj
-statut_canon: a_valider
+statut_canon: partiellement_valide
 visibilite: mj
 langue: fr
 aliases:
@@ -13,6 +13,16 @@ aliases:
 ## En bref
 
 Membre de la [[Factions/Maison Vaurenne|Maison Vaurenne]], vue en [[Campagne/Séances/Séance 19|S19]] dans la salle des malades de l'hospice du [[Lieux/Le Bourbier|Bourbier]]. Elle ne parle pas. Son prénom et son rang dans la famille ne sont pas fixés.
+
+## Canon MJ — décisions du 19 décembre 2026
+- **Fille du patriarche** de la [[Factions/Maison Vaurenne|Maison Vaurenne]].
+- **Tête d'affiche du programme de santé** de la maison, qui fait soigner des pauvres de la Basse Ville en Haute Ville. Elle le dirige avec **son frère**.
+- **Elle ne sait rien des cristaux.** Elle croit sincèrement œuvrer pour le bien de la Basse Ville.
+- Son frère et le patriarche sont au courant des cristaux.
+- **L'homme d'âge mûr** qui l'accompagne est le médecin qui la suit. Il travaille pour le frère : il veille à ce que les infectés des cristaux soient dans le convoi vers la Haute Ville, puis les envoie discrètement au [[Lieux/Laboratoire de la Maison Vaurenne|laboratoire]].
+- Le programme existe donc vraiment : ce qu'Aldan en dit en S19 est exact dans sa partie publique.
+
+Prénoms et noms du frère et du médecin : voir les propositions de [[Campagne/Préparations/Seance-20-2027-01-10|la préparation S20]] (non validés).
 
 ## Identité et situation
 

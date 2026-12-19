@@ -64,6 +64,9 @@ Des loups mangent le corps et se contaminent avec la poussière. Ils deviennent 
 Les cristaux sont distincts du [[Objets/Cinabre|Cinabre]] de Corcéfine et de l’[[Objets/Artefact du sacrifice|Artefact du sacrifice]]. [[Personnages/PNJ/Cathegus|Cathegus]] n’en a jamais reçu.
 
 
+### Canon MJ — nature et contamination (19 décembre 2026)
+Les cristaux sont un **agent dévorant** : ils poussent en dévorant la force vitale de leur hôte, dont ils tirent de la Vitae brute. La contamination est lente et dépend de la dose : 3 à 5 semaines d'incubation par inhalation, quelques jours pour une dose massive ou directe dans le sang. Le stade final laisse des marques noires. Détails, inventaire des lots et savoir de chaque acteur : voir [[Campagne/Bible des cristaux|la bible des cristaux]].
+
 ## À compléter
 
 ### À préciser

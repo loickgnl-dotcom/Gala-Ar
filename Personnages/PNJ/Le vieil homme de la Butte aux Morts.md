@@ -81,7 +81,7 @@ Confirmation du MJ, 13 novembre 2026. Cette vérité ne signifie pas automatique
 ### Secret MJ validé — pourquoi il a envoyé les prélèvements
 Il cherche à sauver Torvald. Prévenir les autorités lui semble susceptible de conduire à la mort du malade, voire de toutes les personnes entrées en contact avec lui. C’est sa crainte ; la réaction réelle des autorités n’est pas établie.
 
-Il sait que les Lucioles travaillent avec [[Personnages/PNJ/Le médecin des Lucioles|un médecin déchu de la Haute Ville]]. Il leur a transmis les prélèvements dans l’espoir d’obtenir un remède ou de l’aide de ce médecin.
+Il sait que les Lucioles travaillent avec [[Personnages/PNJ/Tyron|un médecin déchu de la Haute Ville]]. Il leur a transmis les prélèvements dans l’espoir d’obtenir un remède ou de l’aide de ce médecin.
 
 La connaissance de ces motivations par les PJ n’est pas établie. Rien ne fixe encore sa connaissance de la lutte interne des Lucioles ni de [[Personnages/PNJ/L’apprenti du médecin|l’apprenti]] et de son ressentiment.
 

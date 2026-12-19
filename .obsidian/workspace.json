@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personnages/PNJ/Aldan.md",
+                "file": "Personnages/PNJ/Tyron.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Aldan"
+              "title": "Tyron"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "carte",
+                "query": "médecin",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -201,6 +201,13 @@
   },
   "active": "aa1fec0374a29aed",
   "lastOpenFiles": [
+    "Personnages/PNJ/Le médecin des Lucioles.md",
+    "Personnages/PNJ/Tyron.md",
+    "Personnages/PNJ/L’apprenti du médecin.md",
+    "Accueil MJ.md",
+    "Campagne/Préparations/Seance-20-2027-01-10.md",
+    "Campagne/Bible des cristaux.md",
+    "Personnages/PNJ/Aldan.md",
     "Lieux/Hôpital de la Basse Ville.md.tmp.27328.8821f39e1c87",
     "Lieux/Le Bourbier.md.tmp.27328.86550976dda9",
     "Prochaine séance.md.tmp.27328.a8908441bf7b",
@@ -209,12 +216,10 @@
     "Campagne/Journal des séances.md.tmp.27328.b49715850d87",
     "Campagne/Séances/Séance 18.md.tmp.27328.ece350f34dca",
     "Personnages/PNJ/Dame Vaurenne.md",
-    "Personnages/PNJ/Tyron.md",
     "Personnages/PNJ/Tyron.md.tmp.27328.2b1ae489582a",
     "Campagne/Bilan de cohérence du coffre.md",
     "Campagne/Séances/Séance 19.md.tmp.27328.b4101cb97d2e",
     "Personnages/PNJ/Aldan.md.tmp.27328.0070034cb84d",
-    "Personnages/PNJ/Aldan.md.tmp.27328.d7e2292b7638",
     "Campagne/Séances/Séance 19.md",
     "Campagne/Séances/Séance 18.md",
     "Campagne/Préparations/Seance-19-2026-12-13.md",
@@ -232,11 +237,6 @@
     "Campagne/Administration/Guide des fiches.md",
     "Modèles/Fiche PNJ.md",
     "Modèles/Fiche Objet.md",
-    "Modèles/Fiche Faction.md",
-    "Modèles/Fiche Document.md",
-    "Modèles/Fiche Divinité.md",
-    "Campagne/Administration/Maintenance du wiki.md",
-    "Campagne/À confirmer avec le MJ.md",
     "Pièces jointes/Cartes/Gala’Ar.webp",
     "Sans titre 1.canvas",
     "Sans titre.canvas"

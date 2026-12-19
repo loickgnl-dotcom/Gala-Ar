@@ -16,7 +16,7 @@ Personnes à retrouver avant une scène de quartier, de commerce ou d’enquête
 | [[Lieux/L’Auge\|Place à l’arbre mort]] | [[Personnages/PNJ/Julian\|Julian]] | Boulanger et logeur coopératif ; chambre fouillée. |
 | [[Lieux/Le Paon rouge\|Le Paon rouge]] | [[Personnages/PNJ/William\|William]], [[Personnages/PNJ/Balar\|Balar]] | Témoin non corroboré ; Balar mort ; employée disparue. |
 | [[Lieux/La Butte aux Morts\|Butte aux Morts]] | [[Personnages/PNJ/Le vieil homme de la Butte aux Morts\|Vieil homme]], [[Personnages/PNJ/Torvald\|Torvald]] | Contact d’Aldan, soins et pickpockets ; Torvald mort en S17. |
-| Lucioles et hospices | [[Personnages/PNJ/Le médecin des Lucioles\|Médecin]], [[Personnages/PNJ/L’apprenti du médecin\|apprenti]], [[Personnages/PNJ/Le prisonnier des quais\|prisonnier]] | Échantillons transmis ; éventuelle fuite par l’apprenti encore future ; arrivée du prisonnier à l’hôpital non jouée. |
+| Lucioles et hospices | [[Personnages/PNJ/Tyron\|Médecin]], [[Personnages/PNJ/L’apprenti du médecin\|apprenti]], [[Personnages/PNJ/Le prisonnier des quais\|prisonnier]] | Échantillons transmis ; éventuelle fuite par l’apprenti encore future ; arrivée du prisonnier à l’hôpital non jouée. |
 
 ## Renseignements à garder séparés
 Les faux G et la lettre des 80 PO ne certifient ni la culpabilité de Gérald, ni un supplément réellement réclamé par Balar. Les tueurs de Balar sont les Porteurs. Le comportement suspect de William ne tranche pas son rôle. Aldric n’a aucun lien établi avec le vieil homme ou Aldric Sorn.

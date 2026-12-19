@@ -316,7 +316,7 @@ Les cinq PJ ont leur index actuel ; le niveau 3 cité en S13 n’est pas un éta
 - [[Documents en jeu/Fausses lettres de G|Fausses lettres de G]]
 - [[Sources et archives/Registre des sources|Registre des sources]] — clés de provenance du joueur, sans garantie d’accès aux enregistrements externes.
 
-Accès de travail : [[Personnages/PJ/Index des PJ|cinq PJ]], [[Campagne/PNJ des lieux d’Alençon|contacts d’Alençon]], [[Personnages/PNJ/Le médecin des Lucioles|médecin des Lucioles]] et [[Personnages/PNJ/L’apprenti du médecin|son apprenti]]. G et les visiteurs restent traités dans [[Campagne/Chronologie secrète du meurtre de Balar|la chronologie du meurtre]].
+Accès de travail : [[Personnages/PJ/Index des PJ|cinq PJ]], [[Campagne/PNJ des lieux d’Alençon|contacts d’Alençon]], [[Personnages/PNJ/Tyron|médecin des Lucioles]] et [[Personnages/PNJ/L’apprenti du médecin|son apprenti]]. G et les visiteurs restent traités dans [[Campagne/Chronologie secrète du meurtre de Balar|la chronologie du meurtre]].
 
 ## Lieux et géographie
 

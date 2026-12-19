@@ -45,7 +45,7 @@ Les dossiers Personnages, Lieux, Factions, Lore et Objets accueillent les fiches
 - [[Personnages/PNJ/Gérald|Gérald]]
 - [[Personnages/PNJ/Aldan|Aldan]]
 - [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|Le vieil homme de la Butte aux Morts]]
-- [[Personnages/PNJ/Le médecin des Lucioles|Le médecin des Lucioles]]
+- [[Personnages/PNJ/Tyron|Tyron]]
 - [[Personnages/PNJ/L’apprenti du médecin|L’apprenti du médecin]]
 
 ## Dossiers MJ consolidés

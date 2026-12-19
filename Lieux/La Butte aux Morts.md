@@ -63,7 +63,7 @@ Le protocole annoncé par Aldan en S16 évoque deux PO et une formule de salut. 
 
 Le vieil homme cherche à obtenir de l’aide pour Torvald. Il évite de prévenir les autorités : il craint qu’elles ne fassent tuer le malade, voire toutes les personnes ayant été en contact avec lui. Cette crainte motive sa décision ; la réaction réelle des autorités n’est pas fixée par cette information.
 
-Il sait que les [[Factions/Les Lucioles|Lucioles]] travaillent avec un [[Personnages/PNJ/Le médecin des Lucioles|médecin déchu de la Haute Ville]]. Il leur envoie les prélèvements dans l’espoir que ce médecin puisse trouver un remède ou apporter son aide.
+Il sait que les [[Factions/Les Lucioles|Lucioles]] travaillent avec un [[Personnages/PNJ/Tyron|médecin déchu de la Haute Ville]]. Il leur envoie les prélèvements dans l’espoir que ce médecin puisse trouver un remède ou apporter son aide.
 
 La connaissance de ces motivations par les PJ n’est pas établie. Le fait que le vieil homme connaisse le médecin ne permet pas de conclure qu’il connaît la lutte interne des Lucioles.
 
@@ -79,7 +79,7 @@ Source : précisions du MJ dans ce chat, 12 novembre 2026.
 
 ### Vérité MJ à compléter
 
-Passé du [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|vieil homme]] (aucun nom donné), nature exacte de la contamination, sécurité des lieux et fonctionnement du réseau des enfants. Nom et conditions d’exercice du [[Personnages/PNJ/Le médecin des Lucioles|médecin]], destinataire précis des échantillons et résultats de leur examen à définir.
+Passé du [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|vieil homme]] (aucun nom donné), nature exacte de la contamination, sécurité des lieux et fonctionnement du réseau des enfants. Nom et conditions d’exercice du [[Personnages/PNJ/Tyron|médecin]], destinataire précis des échantillons et résultats de leur examen à définir.
 
 ## Sources
 

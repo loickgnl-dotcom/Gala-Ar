@@ -42,7 +42,7 @@ L’[[Lieux/Hôpital de la Basse Ville|Hôpital de la Basse Ville]] est l’éta
 ## PNJ et lieux à préparer
 - [[Lieux/Hôpital de la Basse Ville|Hôpital de la Basse Ville]] et [[Lieux/Réseau des hospices des pauvres|Réseau des hospices des pauvres]] : trois comparses accueillis dans le réseau ; noms, lieux exacts, états et personnel référent encore à décider.
 - [[Personnages/PNJ/Le vieil homme de la Butte aux Morts|Le vieil homme de la Butte aux Morts]] : interlocuteur connu des PJ ; désormais nommé Fagon ; contact Janira révélé en S18, pierres des cendres ramassées et confiées à 23-B.
-- [[Personnages/PNJ/Le médecin des Lucioles|Le médecin des Lucioles]] et [[Personnages/PNJ/L’apprenti du médecin|L’apprenti du médecin]] : réception des prélèvements et modalités d’une rencontre éventuelle encore ouvertes.
+- [[Personnages/PNJ/Tyron|Tyron]] et [[Personnages/PNJ/L’apprenti du médecin|L’apprenti du médecin]] : réception des prélèvements et modalités d’une rencontre éventuelle encore ouvertes.
 - [[Personnages/PNJ/Edras Valmy|Edras Valmy]] : confiné, doit continuer les recherches ; accès au laboratoire et rencontre éventuelle restent à préparer, sans imposer ce détour aux PJ.
 
 ## Pistes de découverte à préparer — propositions, pas faits accomplis

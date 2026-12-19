@@ -14,7 +14,7 @@ modele: pnj
 > Titre de travail : nom à définir. Éléments établis par le MJ, distincts d’une évolution possible de l’intrigue.
 
 ### Situation — canon MJ
-Apprenti du [[Personnages/PNJ/Le médecin des Lucioles|médecin des Lucioles]]. Il connaît l’injustice faite à son maître : une faute médicale sur un enfant noble lui a été faussement attribuée. L’enfant a survécu.
+Apprenti du [[Personnages/PNJ/Tyron|médecin des Lucioles]]. Il connaît l’injustice faite à son maître : une faute médicale sur un enfant noble lui a été faussement attribuée. L’enfant a survécu.
 
 ## Identité et situation
 

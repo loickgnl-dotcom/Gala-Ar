@@ -59,7 +59,7 @@ Ces désignations décrivent leurs orientations ; leurs noms officiels, responsa
 
 ### Secret MJ validé — le médecin et les échantillons
 
-Les Lucioles travaillent avec un [[Personnages/PNJ/Le médecin des Lucioles|médecin déchu de la Haute Ville]]. Le vieil homme de [[Lieux/La Butte aux Morts|La Butte aux Morts]] connaît cette collaboration et leur envoie les échantillons de Torvald pour solliciter un remède ou de l’aide auprès de ce médecin.
+Les Lucioles travaillent avec un [[Personnages/PNJ/Tyron|médecin déchu de la Haute Ville]]. Le vieil homme de [[Lieux/La Butte aux Morts|La Butte aux Morts]] connaît cette collaboration et leur envoie les échantillons de Torvald pour solliciter un remède ou de l’aide auprès de ce médecin.
 
 Il craint qu’alerter les autorités n’entraîne la mort de Torvald, voire celle de toutes les personnes ayant eu un contact avec lui. Il s’agit de sa crainte, pas d’une réaction des autorités déjà décidée.
 
@@ -71,7 +71,7 @@ Source : précisions du MJ dans ce chat, 12 novembre 2026.
 
 Une faute médicale sur un enfant noble lui a été faussement attribuée ; l’enfant a survécu. Le médecin a accepté sa déchéance et compris, au contact des Lucioles, la gravité de la situation en Basse Ville. Il est heureux d’y exercer là où les besoins sont les plus grands.
 
-Il soigne aussi les agents des Lucioles. Convaincu que la Haute Ville est responsable de la situation de la Basse Ville, il est prêt à aider l’organisation dans ses plans. Sa position dans le conflit des deux branches et les limites de son engagement restent à définir. Voir [[Personnages/PNJ/Le médecin des Lucioles|Le médecin des Lucioles]].
+Il soigne aussi les agents des Lucioles. Convaincu que la Haute Ville est responsable de la situation de la Basse Ville, il est prêt à aider l’organisation dans ses plans. Sa position dans le conflit des deux branches et les limites de son engagement restent à définir. Voir [[Personnages/PNJ/Tyron|Tyron]].
 
 ### Possibilité d’intrigue — l’apprenti et les échantillons
 
@@ -88,6 +88,15 @@ La notice laisse encore ouverte la relation avec la Ruche alors qu’elle rappor
 ### Informations nouvelles pour les PJ — S18
 
 Fagon indique que les deux réputations du mouvement coexistent et qu’il n’est pas entièrement uni, sans détailler toute la lutte interne. Il donne **Janira aux Petits Doigts** comme contact, avec une phrase encore non utilisée. Les PJ n’ont pas rencontré le médecin par cette seule révélation ; réception des échantillons, branche concernée et rôle de l’apprenti restent à suivre. Voir [[Campagne/Séances/Séance 18|S18]].
+
+### Secret MJ validé — l'hospice du Bourbier et le conseil (19 décembre 2026)
+Les deux factions veulent les deux infectés de l'hospice du [[Lieux/Le Bourbier|Bourbier]], collègues de [[Personnages/PNJ/Torvald|Torvald]] :
+- **Les pacifistes** veulent étudier la maladie pour anticiper un remède.
+- **Les activistes** veulent développer une arme biologique contre la Haute Ville.
+
+Elles agissent de concert, mais la tension se fait sentir **au conseil des Lucioles** : chaque camp essaie de le faire pencher en sa faveur. [[Personnages/PNJ/Tyron|Tyron]], leur médecin, n'est pas présent à l'hospice.
+
+**Tyron est le médecin des Lucioles** du canon : l'ancienne fiche « Le médecin des Lucioles » est fusionnée dans [[Personnages/PNJ/Tyron|Tyron]].
 
 ## À compléter
 

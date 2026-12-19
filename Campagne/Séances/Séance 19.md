@@ -91,7 +91,7 @@ Kyron reproche à Aldan de s'inquiéter des Lucioles et non de Vaurenne. Aldan r
 ## Points de cohérence à trancher
 Ces points confrontent la séance au canon. Ils ne sont pas résolus ici.
 
-1. **Tyron et le médecin des Lucioles.** Le canon a un [[Personnages/PNJ/Le médecin des Lucioles|médecin des Lucioles]] sans nom (médecin déchu de la Haute Ville). Tyron, « médecin principal », est-il cette personne ? Pourquoi l'hospice nie-t-il le connaître : il n'y travaille pas, ou on le protège ?
+1. **Tyron et le médecin des Lucioles.** Le canon a un [[Personnages/PNJ/Tyron|médecin des Lucioles]] sans nom (médecin déchu de la Haute Ville). Tyron, « médecin principal », est-il cette personne ? Pourquoi l'hospice nie-t-il le connaître : il n'y travaille pas, ou on le protège ?
 2. **Tarek malade.** S18 notait que la phrase de Fagon ne prouvait pas une maladie. Janira l'affirme désormais ; le MJ décrit un problème de peau ancien. Est-ce lié aux cristaux ? Le canon ne dit rien.
 3. **Janira a-t-elle tendu un piège ?** La remarque de Kyron sur les vingt minutes n'est pas tranchée. Son soupir, le signe d'Aldan et sa demande de discrétion sont tous compatibles avec plusieurs lectures.
 4. **Aldan et les Lucioles.** Il a envoyé Janira à Fagon et lui fait un signe en partant : il connaît les Lucioles mieux que ce qui était établi, mais il les présente comme la menace principale. Son vrai rapport avec elles n'est fixé nulle part.

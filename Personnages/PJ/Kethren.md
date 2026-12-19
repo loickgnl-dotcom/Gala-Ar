@@ -100,6 +100,11 @@ Kethren tente d’abord de dissimuler ses sorts : flammes présentées comme pro
 
 Le sceau de praticien autorisé, qu’il n’a pas reçu, est distinct du [[Lore/Magie/Tatouage de la Brigade|tatouage de contrainte]] des brigadiers. Le remaniement en artificier ne lui donne pas rétroactivement une autorisation de l’Ordo.
 
+### Secret MJ — contamination cristalline (décision du 19 décembre 2026)
+Kethren est **infecté** par la morsure du loup cristallin en [[Campagne/Séances/Séance 05|S5]], vers le 17 M. La morsure compte comme une **dose directe dans le sang** : l'incubation est courte, et un premier signe discret apparaît dans les jours qui suivent. Selon la [[Campagne/Bible des cristaux|règle de contamination]], le mal dévore sa force vitale.
+
+Ni Kethren ni les autres PJ ne le savent. Les signes, leur rythme et leur lien éventuel avec son feu sont **à valider avec Matt** avant d'être joués. Proposition de premier signe : un liseré violet sous un ongle, visible après un usage du feu.
+
 ## À compléter
 
 ### Points restant ouverts
