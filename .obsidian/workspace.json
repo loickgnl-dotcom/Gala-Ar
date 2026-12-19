@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campagne/Préparations/Seance-19-2026-12-13.md",
+                "file": "Campagne/Séances/Séance 19.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Seance-19-2026-12-13"
+              "title": "Séance 19"
             }
           }
         ]
@@ -201,12 +201,15 @@
   },
   "active": "aa1fec0374a29aed",
   "lastOpenFiles": [
+    "Campagne/Séances/Séance 19.md",
+    "Campagne/Séances/Séance 19.md.tmp.27328.8e6e8ecfddf5",
+    "Campagne/Séances/Séance 18.md",
+    "Campagne/Préparations/Seance-19-2026-12-13.md",
     "Campagne/Suivi du wiki joueurs.md",
     "Campagne/Intrigues actives.md",
     "Campagne/Chronologie secrète du meurtre de Balar.md",
     "Campagne/Bilan de migration du 7 décembre 2026.md",
     "Campagne/Bilan de reprise de l’export joueur — 13 décembre 2026.md",
-    "Campagne/Préparations/Seance-19-2026-12-13.md",
     "Prochaine séance.md",
     "Campagne/Contrôle détaillé des séances 11 à 15.md",
     "Modèles/Fiche Prochaine séance.md",
@@ -227,8 +230,6 @@
     "Objets/Fragments résonants.md",
     "Lore/Religions/Divinités/Veritacis.md",
     "Lore/Religions/Divinités/Ælfwyn.md",
-    "Lore/Religions/Divinités/Wyrda.md",
-    "Lore/Religions/Divinités/Ealdwyn.md",
     "Lore/Religions/Divinités",
     "Lore/Religions/Mythes nordiens",
     "Lore/Religions",
@@ -236,7 +237,6 @@
     "Sources et archives/Extraits du wiki joueur/People/NPCs",
     "Sources et archives/Extraits du wiki joueur/People",
     "Sources et archives/Extraits du wiki joueur/Places",
-    "Sources et archives/Extraits du wiki joueur/Lore/History",
     "Pièces jointes/Cartes/Gala’Ar.webp",
     "Sans titre 1.canvas",
     "Sans titre.canvas"
