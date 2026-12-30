@@ -10,15 +10,16 @@ modele: objet
 
 ## En bref
 
-*Non renseigné.*
+**Pierre réceptacle** du rituel préparé à Alençon : elle garde les âmes moissonnées. Canon MJ, 29 décembre 2026.
 
 ## Description et propriétés
 
-*Non renseigné.*
+### Canon MJ — rôle dans le rituel
+Les [[Objets/Fragments résonants|cristaux violets]] placés dans le cercle absorbent les âmes, puis celles-ci passent dans la pierre. **La pierre et les cristaux sont deux objets distincts.** L'art de retenir une âme dans un contenant vient des anciennes Maisons du Savoir, notamment [[Factions/Institutions magiques/Maison Kharon|Kharon]].
 
 ## Provenance et détenteurs
 
-*Non renseigné.*
+Emportée par [[Personnages/PNJ/Ysolde|Ysolde]] après la mort de Balar. Lieu actuel à définir.
 
 ## Utilisation et événements
 
@@ -44,3 +45,6 @@ Après le meurtre, un Porteur emporte l’artefact avec le reliquaire brisé pou
 ## Sources
 
 Récit du MJ fourni le 17 novembre 2026, conservé dans `Sources et archives/Précisions MJ/2026-11-17 - Meurtre de Balar.txt`. Voir [[Campagne/Décisions de canon|Décisions de canon]] et [[Campagne/Chronologie secrète du meurtre de Balar|Chronologie secrète du meurtre de Balar]].
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

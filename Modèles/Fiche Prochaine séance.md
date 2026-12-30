@@ -12,6 +12,8 @@ etat_preparation: a_completer
 
 [[#Scènes possibles|Scènes]] · [[#Références rapides|Repères]] · [[#Notes pendant la partie|Notes de jeu]]
 
+<!-- LANGUE : les joueurs sont anglophones. Tout ce qui doit être lu ou dit aux joueurs est écrit en anglais dans la fiche : texte d'ouverture à lire, descriptions à voix haute, répliques des PNJ, documents ou messages remis aux joueurs, rappel en trois phrases. Les noms suivent le Glossaire français-anglais. Les notes MJ, consignes et analyses restent en français. -->
+
 <!-- Préparer avant la partie, puis suivre les rubriques au fil du jeu. Adapter le nombre et l'ordre des scènes aux décisions des joueurs. Les intitulés et les champs vides ne créent aucun fait dans le monde. -->
 
 ## Point de reprise
@@ -22,14 +24,14 @@ etat_preparation: a_completer
 - **Intentions annoncées par les joueurs :**
 - **Détail important à garder en tête :**
 
-**Rappel en trois phrases :**
+**Rappel en trois phrases (en anglais, à lire aux joueurs) :**
 1.
 2.
 3.
 
 ## Ouverture
 
-**À décrire aux joueurs :**
+**À décrire aux joueurs (en anglais) :**
 > …
 
 - **Situation immédiate / élément qui attire l'attention :**

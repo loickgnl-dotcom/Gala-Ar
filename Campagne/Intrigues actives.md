@@ -37,6 +37,15 @@ Ces lignes complètent le tableau ci-dessus pour [[Campagne/Séances/Séance 19|
 | Vaurenne à l'hospice | Non fixée. | Dame Vaurenne visite la salle avec une escorte. Selon Aldan, la maison emmène des pauvres se faire soigner en Haute Ville. | Motif réel de la visite ; rapport avec les trois comparses de Torvald et le laboratoire de Valmy. |
 | Tatouages | Renault suit et sanctionne tous les porteurs ; les sergents, leur escouade. Aldan peut suivre et sanctionner, pas désactiver (décision du 19 décembre). | Marquage aux quartiers prétoriens, au cou ; lecture « parasite de vitalité » par Thomas. | Malentendu de S19 : les PJ croient qu'Aldan ne peut pas les déclencher. Qui peut tuer ou désactiver. |
 
+## Apport du 29 décembre 2026 — Porteurs de Vérité
+Secrets MJ, inconnus des PJ. Détails dans [[Factions/Les Porteurs de Vérité|la fiche de la faction]].
+
+| Fil | Vérité MJ établie | Informations rapportées aux PJ | Suite à décider |
+|---|---|---|---|
+| Porteurs et sacrifice | [[Personnages/PNJ/Aurelius Varrus|Aurelius Varrus]] est vivant et dirige cinq seconds. [[Personnages/PNJ/Adrien Valens|Adrien Valens]] prépare le sacrifice d'Alençon. Cristaux violets et pierre réceptacle servent ensemble au rituel. | Rien. | Lieu du cercle, nombre de cristaux, calendrier. |
+| Mort de Balar | [[Personnages/PNJ/Ysolde|Ysolde]] et [[Personnages/PNJ/Maxence|Maxence]] sont les deux encapuchonnés. | Un homme et une femme encapuchonnés, une personne repartie vite (S10). | Comment les PJ peuvent remonter jusqu'à eux. |
+| Navire | Cargaison des Porteurs, jetée à la mer. Ils veulent que Vaurenne garde les corps contaminés. | Navire de Vaurenne en quarantaine. | Papiers du navire et nom du client, [[Personnages/PNJ/Corvin|Corvin]]. |
+
 ## Nouveau point de reprise
 **Après S19 :** voir [[Campagne/Séances/Séance 19|S19]] et [[Prochaine séance|Prochaine séance]]. Le paragraphe suivant décrit l'état historique après S18.
 

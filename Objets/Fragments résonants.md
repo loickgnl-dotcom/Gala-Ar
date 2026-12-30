@@ -67,6 +67,11 @@ Les cristaux sont distincts du [[Objets/Cinabre|Cinabre]] de Corcéfine et de l�
 ### Canon MJ — nature et contamination (19 décembre 2026)
 Les cristaux sont un **agent dévorant** : ils poussent en dévorant la force vitale de leur hôte, dont ils tirent de la Vitae brute. La contamination est lente et dépend de la dose : 3 à 5 semaines d'incubation par inhalation, quelques jours pour une dose massive ou directe dans le sang. Le stade final laisse des marques noires. Détails, inventaire des lots et savoir de chaque acteur : voir [[Campagne/Bible des cristaux|la bible des cristaux]].
 
+### Canon MJ — origine et usage par les Porteurs (29 décembre 2026)
+Les cristaux violets **naissent de la corruption qui se répand dans Gala'Ar**. Les [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]] ne les ont pas créés : ils les détournent. Dans le cercle sacrificiel, ils servent de **points d'absorption** des âmes, qui passent ensuite dans la pierre réceptacle, l'[[Objets/Artefact du sacrifice|Artefact du sacrifice]]. Ils restent un agent dévorant et un objet distinct de la pierre.
+
+Une cargaison des Porteurs se trouvait sur le navire de Vaurenne. L'équipage l'a jetée à la mer avant de s'entretuer. Les corps contaminés sont depuis leur seule culture de cristaux.
+
 ## À compléter
 
 ### À préciser
@@ -83,3 +88,6 @@ Précisions du MJ, 13 novembre 2026 ; fiche anglaise des fragments (source joueu
 - Lore/Resonant fragments.md (source joueur retirée du coffre).
 
 La comparaison conserve les décisions MJ déjà présentes ; reprendre une source ne valide pas ses variantes contradictoires.
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

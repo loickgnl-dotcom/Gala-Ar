@@ -10,7 +10,7 @@ modele: pnj
 
 ## En bref
 
-*Non renseigné.*
+Archimage impérial, promoteur de l'[[Factions/Institutions magiques/Ordo Arcae|Ordo Arcae]], tenu pour mort à la bataille du Voile. **Secret MJ : il est vivant** et a fondé les [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]].
 
 ## Identité et situation
 
@@ -22,11 +22,15 @@ Nom retenu le 17 novembre 2026 pour le promoteur historique de l’Ordo Arcae, p
 
 ## Personnalité et motivations
 
-*Non renseigné.*
+### Propositions
+- Les âmes le maintiennent en vie depuis la guerre. Chaque année gagnée lui coûte un peu de lui-même.
+- Il parle parfois avec les mots d'un mort, ou pleure un enfant qu'il n'a jamais eu. Chaque matin, il récite les noms qu'il connaît pour vérifier lequel est le sien.
+- Il devra mourir devant le sceau pour libérer les âmes qu'il porte. Il le sait.
+- Voix : *“I do not ask you to forgive me. I ask you to count.”* (« Je ne vous demande pas de me pardonner. Je vous demande de compter. »)
 
 ## Liens et affiliations
 
-*Non renseigné.*
+Ses cinq seconds : [[Personnages/PNJ/Adrien Valens|Adrien Valens]], [[Personnages/PNJ/Osmond|Osmond]], [[Personnages/PNJ/Théodora Valcourt|Théodora Valcourt]], [[Personnages/PNJ/Émile et Bastien|les Frères]] et [[Personnages/PNJ/Octave de Marsan|Octave de Marsan]].
 
 ## Histoire et rôle en campagne
 
@@ -37,14 +41,25 @@ Le wiki rapporte sa mort à la bataille du Voile. Le détail des dates, de ses f
 
 ## Secrets et informations des PJ
 
-*Non renseigné.*
+### Secret MJ (29 décembre 2026)
+- Il a découvert la vérité sur l'origine des dieux et sur la corruption qui se répand dans Gala'Ar. Il a simulé sa mort pour chercher comment sauver le monde.
+- Il a conclu qu'il fallait libérer Ga'Avah, et que seules les âmes pouvaient briser le sceau. Cette conclusion l'a horrifié.
+- Il a d'abord moissonné seul, en absorbant les âmes en lui. Elles le corrompent, il le sait, et il tient encore.
+- Il ne peut pas les transférer. S'il succombe, elles sont perdues : il est pressé. Il a donc fondé les Porteurs.
+- Il sait que les âmes seront détruites et le cache à [[Personnages/PNJ/Osmond|Osmond]].
+- Un corps qui porte des âmes ne peut pas être téléporté.
+
+Les PJ ne savent rien de sa survie.
 
 ## À compléter
 
-*Non renseigné.*
+Circonstances de sa mort simulée à la bataille du Voile ; ce qu'il a découvert précisément sur les dieux et la corruption.
 
 ## Sources
 
 - Nom et devenir des Maisons : décisions du MJ, 17 novembre 2026.
 - Récit anglais du concile (source joueur retirée du coffre) et récit de la guerre (source joueur retirée du coffre), sous l’ancien nom.
 - Voir [[Campagne/Décisions de canon|Décisions de canon]].
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

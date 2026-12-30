@@ -60,7 +60,7 @@ Confirmation du MJ, 17 novembre 2026. La responsabilité de chaque membre dans C
 
 ## Secrets et informations des PJ
 
-*Non renseigné.*
+**Secret MJ (29 décembre 2026) :** [[Personnages/PNJ/Osmond|Osmond]], dernier héritier de la Maison resté hors du Diwan, a gardé l'art des réceptacles. Il sert les [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]].
 
 ## À compléter
 

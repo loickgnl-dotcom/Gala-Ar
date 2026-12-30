@@ -19,6 +19,8 @@ Les cristaux sont un **agent dévorant** : ils poussent dans un corps vivant en 
 - Ils se nourrissent de la **force vitale** de leur hôte et la convertissent en **Vitae brute**, arrachée et non mise en forme. C'est pour cela que Kethren a lu en S17 une magie « ni Vitae ni Elementia » : c'est de la Vitae sans forme.
 - Cette Vitae brute fait leur **potentiel de catalyseur** : c'est ce que Valmy a montré au patriarche, et ce que Vaurenne veut pour ses mages navigateurs ([[Factions/Maison Vaurenne|Maison Vaurenne]]).
 - Ils **survivent à leur hôte**, même à la crémation : ce sont les pierres des cendres de Torvald.
+- **Origine (29 décembre 2026)** : ils naissent de la corruption qui se répand dans Gala'Ar. Les Porteurs ne les ont pas créés.
+- **Usage dans le sacrifice (29 décembre 2026)** : ils sont les points d'absorption du cercle ; les âmes passent ensuite dans la [[Objets/Artefact du sacrifice|pierre réceptacle]], objet distinct. Cela nuance la décision du 19 décembre.
 - Les lectures « matière du sacrifice des Porteurs » et « présence consciente » ne sont pas retenues. L'impression de « présence » décrite par Casius reste une impression de PNJ.
 
 ## Règle de contamination — canon validé
@@ -39,7 +41,7 @@ Les « trois jours » annoncés par Monty en S19 sont une estimation de PJ, faus
 ## Chronologie — canon validé
 Voir [[Campagne/Chronologie secrète des cristaux|la chronologie secrète]]. Repères : navire début M−1 ; paiements à Balar les 18 et 24 M−1 ; trois semaines d'attente du messager ; malaises de Torvald vers le 8 M ; mine et morsure de Kethren vers le 17 M ; hospice du Bourbier le 19 M.
 
-Toujours ouvert : **l'origine du navire** (d'où il venait, ce qui est arrivé à l'équipage) et le motif des Porteurs pour aider Valmy.
+**Réglé le 29 décembre 2026** : le navire portait des cristaux des [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]]. L'équipage s'est entretué et la cargaison a été jetée à la mer. Les Porteurs ont poussé Vaurenne à sortir le corps pour que les cristaux y poussent. Toujours ouvert : le port de départ et la provenance de ces cristaux.
 
 ## Inventaire des lots — canon validé
 | Lot | Où il est | Qui le sait |
@@ -55,6 +57,7 @@ Toujours ouvert : **l'origine du navire** (d'où il venait, ce qui est arrivé �
 | Deux comparses de Torvald, Savin et Ruel | [[Lieux/Hôpital de la Basse Ville|Hôpital de la Basse Ville]] (hospice du Bourbier), le 19 M | Les Lucioles, le médecin du frère |
 
 ## Qui sait quoi
+- **Les Porteurs** : le danger et l'usage rituel. Ils veulent que Vaurenne garde tous les corps contaminés (corps du navire, Torvald, Savin, Ruel, Garrin). Équipe sur place : celle de [[Personnages/PNJ/Adrien Valens|Adrien Valens]].
 - **Le patriarche et son fils** : tout, sauf peut-être l'ampleur de l'épidémie. Ils utilisent le programme de santé pour fournir des sujets au laboratoire.
 - **Dame Isaure de Vaurenne** : rien des cristaux. Elle croit au programme.
 - **Coudray, le médecin qui la suit** : travaille pour le frère ; trie les infectés et les dirige vers le laboratoire.
@@ -72,3 +75,5 @@ Le MJ penche pour un vrai lien, implications à étudier. Proposition : le noyau
 
 ## Sources
 Décisions du MJ du 19 décembre 2026 dans le fil de préparation de la séance 20 ; [[Objets/Fragments résonants|Fragments résonants]] ; comptes rendus [[Campagne/Séances/Séance 17|S17]] et [[Campagne/Séances/Séance 19|S19]].
+
+Complément : décisions du MJ du 29 décembre 2026, voir [[Campagne/Décisions de canon|Décisions de canon]].

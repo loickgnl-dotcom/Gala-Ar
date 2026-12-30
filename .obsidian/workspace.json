@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prochaine séance.md",
+                "file": "Campagne/Préparations/Seance-20-2027-01-10 (test modèle A).md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Prochaine séance"
+              "title": "Seance-20-2027-01-10 (test modèle A)"
             }
           }
         ]
@@ -83,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 425.5
+    "width": 258.5
   },
   "right": {
     "id": "3ea51f98dc055b18",
@@ -201,6 +204,24 @@
   },
   "active": "aa1fec0374a29aed",
   "lastOpenFiles": [
+    "Personnages/PNJ/Émile et Bastien.md",
+    "Personnages/PNJ/Ysolde.md",
+    "Personnages/PNJ/Théodora Valcourt.md",
+    "Personnages/PNJ/Osmond.md",
+    "Personnages/PNJ/Octave de Marsan.md",
+    "Personnages/PNJ/Maxence.md",
+    "Personnages/PNJ/Corvin.md",
+    "Personnages/PNJ/Anselme.md",
+    "Campagne/Préparations/Final de l'Arc I — L'ancien protégé d'Aldan.md",
+    "Personnages/PNJ/Adrien Valens.md",
+    "Campagne/Préparations/Seance-20-2027-01-10.md",
+    "Campagne/Préparations/Seance-20-2027-01-10 (test modèle A).md",
+    "Campagne/Préparations/Seance-19-2026-12-13.md",
+    "Modèles/Fiche Prochaine séance.md",
+    "Campagne/Journal des séances.md",
+    "Prochaine séance.md",
+    "Personnages/PNJ/Le vieil homme de la Butte aux Morts.md",
+    "Accueil MJ.md",
     "Modèles/Fiche PNJ.md",
     "Campagne/Administration/Suivi du wiki joueurs.md",
     "Personnages/PJ/Préparation/23-B — Ancienne fiche mécanique, niveau 1.md",
@@ -209,18 +230,6 @@
     "Campagne/Contrôle détaillé des séances 1 à 5.md",
     "Campagne/Suivi de la migration du wiki joueur.md",
     "Campagne/Suivi des apports ultérieurs du wiki joueur.md",
-    "Campagne/Magie et institutions.md",
-    "Campagne/Contrôle des religions et institutions.md",
-    "Lieux/Hôpital de la Basse Ville.md",
-    "Lieux/Le Bourbier.md",
-    "Prochaine séance.md",
-    "Personnages/PNJ/Tyron.md",
-    "Personnages/PNJ/Le médecin des Lucioles.md",
-    "Personnages/PNJ/L’apprenti du médecin.md",
-    "Accueil MJ.md",
-    "Campagne/Préparations/Seance-20-2027-01-10.md",
-    "Campagne/Bible des cristaux.md",
-    "Personnages/PNJ/Aldan.md",
     "Lieux/Hôpital de la Basse Ville.md.tmp.27328.8821f39e1c87",
     "Lieux/Le Bourbier.md.tmp.27328.86550976dda9",
     "Prochaine séance.md.tmp.27328.a8908441bf7b",
@@ -228,15 +237,9 @@
     "Accueil MJ.md.tmp.27328.dd3f7292ff36",
     "Campagne/Journal des séances.md.tmp.27328.b49715850d87",
     "Campagne/Séances/Séance 18.md.tmp.27328.ece350f34dca",
-    "Personnages/PNJ/Dame Vaurenne.md",
     "Personnages/PNJ/Tyron.md.tmp.27328.2b1ae489582a",
     "Campagne/Séances/Séance 19.md.tmp.27328.b4101cb97d2e",
     "Personnages/PNJ/Aldan.md.tmp.27328.0070034cb84d",
-    "Campagne/Séances/Séance 19.md",
-    "Campagne/Séances/Séance 18.md",
-    "Campagne/Préparations/Seance-19-2026-12-13.md",
-    "Campagne/Intrigues actives.md",
-    "Campagne/Chronologie secrète du meurtre de Balar.md",
     "Pièces jointes/Cartes/Gala’Ar.webp",
     "Sans titre 1.canvas",
     "Sans titre.canvas"

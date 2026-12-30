@@ -396,3 +396,15 @@ Le [[Campagne/Contrôle détaillé des séances 11 à 15|bilan S11–S15]] donne
 
 ## État final du contrôle documentaire
 Les [[Campagne/Séances/Séance 16|S16]], [[Campagne/Séances/Séance 17|S17]], le [[Campagne/Séances/Journal télépathique de S16|journal télépathique]] et l’[[Personnages/PJ/Préparation/23-B — Ancienne fiche mécanique, niveau 1|ancienne fiche mécanique]] sont contrôlés. Le [[Campagne/Bilan de reprise de l’export joueur — 13 décembre 2026|bilan final]] remplace les nombres d’attente des lots historiques précédents. Les deux archives LegendKeeper demeurent séparées.
+
+## Ajouts du 30 décembre 2026 — Porteurs de Vérité
+- [[Personnages/PNJ/Adrien Valens|Adrien Valens]]
+- [[Personnages/PNJ/Osmond|Osmond]]
+- [[Personnages/PNJ/Théodora Valcourt|Théodora Valcourt]]
+- [[Personnages/PNJ/Émile et Bastien|Émile et Bastien]]
+- [[Personnages/PNJ/Octave de Marsan|Octave de Marsan]]
+- [[Personnages/PNJ/Ysolde|Ysolde]]
+- [[Personnages/PNJ/Maxence|Maxence]]
+- [[Personnages/PNJ/Corvin|Corvin]]
+- [[Personnages/PNJ/Anselme|Anselme]]
+- [[Campagne/Préparations/Final de l'Arc I — L'ancien protégé d'Aldan|Final de l'Arc I]]

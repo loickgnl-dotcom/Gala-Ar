@@ -1,6 +1,8 @@
 ---
 type: faction
-aliases: []
+aliases:
+  - Manus Tacita
+  - The Silent Hand
 statut_canon: partiellement_valide
 visibilite: mj
 langue: fr
@@ -19,11 +21,11 @@ Service d’opérations spéciales de l’**Empire Témorien**, chargé des miss
 
 ## Identité et implantation
 
-*Non renseigné.*
+**Canon MJ (29 décembre 2026) :** le nom officiel du service est **Manus Tacita**. « Main Noire » est le surnom que lui donnent les autres.
 
 ## Organisation et membres
 
-*Non renseigné.*
+[[Personnages/PNJ/Adrien Valens|Adrien Valens]], ancien protégé d'[[Personnages/PNJ/Aldan|Aldan]], en faisait partie avant de rejoindre les [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]]. Voir [[Campagne/Préparations/Final de l'Arc I — L'ancien protégé d'Aldan|le document du MJ]] pour le crédo *Omnia pro Imperio* et ses deux sens.
 
 ## Objectifs et moyens
 
@@ -61,6 +63,11 @@ Le capitaine Gauthier Renault connaît les compétences d’[[Personnages/PNJ/Al
 - Circonstances de son départ et traces laissées.
 - Connaissance de la Main Noire et du passé d’Aldan par les PJ et ses autres contacts ; l’ignorance de Renault est établie.
 
+- Grade d'Aldan : chef d'unité ici, lieutenant dans le document du MJ. Compatible si le lieutenant commande une escouade ; à confirmer.
+
 ## Sources
 
 Précisions du MJ dans ce chat, 13 novembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

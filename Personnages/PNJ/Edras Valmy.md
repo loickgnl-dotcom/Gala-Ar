@@ -66,6 +66,9 @@ Le capitaine soupçonne Bousquet de servir la maison. Sur le conseil d’[[Perso
 ### Complément MJ — intervention des Porteurs
 [[Factions/Les Porteurs de Vérité|Les Porteurs de Vérité]] ont aidé Valmy et Vaurenne à découvrir le potentiel des cristaux sans révéler leur dangerosité. Cela complète son travail d’étude du corps ; l’étendue exacte de leur aide reste à définir. Le fait que la maison ignore leur objectif ultime est établi ; la connaissance personnelle de Valmy sur l’organisation reste ouverte.
 
+### Canon MJ — motif des Porteurs (29 décembre 2026)
+Leur aide était un argument de vente unique, pour que la maison récupère le corps et cultive les cristaux. Ils ne le conseillent pas. **Proposition :** le patriarche savait déjà que le corps contenait des cristaux et ne l'a pas dit à Valmy.
+
 ### Ce que les PJ savent jusqu’à S17
 Valmy n’a pas été rencontré. Son nom apparaît en S2 dans la [[Documents en jeu/Lettre de Valmy à Cathegus|lettre à Cathegus]], dont Thomas lit une grande partie devant Aron. Il y décrit une résonance, une impression de présence et d’intention encore inexpliquée ; il demande un examen sous confinement et une confidentialité à l’égard des familles, cercles et autorités. Le messager, dit-il, ignore la nature du contenu.
 
@@ -105,3 +108,6 @@ Précisions du MJ dans ce chat, 13 et 17 novembre 2026. Voir [[Campagne/Décisio
 ### Sources du contrôle documentaire
 - Notice de Valmy (source joueur retirée du coffre), S2–S17.
 - Lettre et correction de possession (source joueur retirée du coffre), briefing et correction d’Aldan (source joueur retirée du coffre).
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

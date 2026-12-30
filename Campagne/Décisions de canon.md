@@ -178,3 +178,19 @@ Le MJ valide les noms proposés dans [[Campagne/Préparations/Seance-20-2027-01-
 | Savin, Ruel, Garrin | Les trois comparses de Torvald (Savin et Ruel à l'hôpital, Garrin au laboratoire) | [[Lieux/Hôpital de la Basse Ville\|Hôpital de la Basse Ville]], [[Personnages/PNJ/Torvald\|Torvald]] |
 
 Le prénom du frère de Dame Vaurenne et le nom du directeur de l'hôpital restent à fixer.
+
+## 29 décembre 2026 — Les Porteurs de Vérité et leurs antagonistes
+Décisions du MJ. Dans les fiches, les portraits et répliques marqués **Proposition** ne sont pas validés, sauf ceux d'Osmond.
+
+| Sujet | Décision du MJ | Fiches concernées |
+|---|---|---|
+| Fondateur des Porteurs | Aurelius Varrus a simulé sa mort. Il veut libérer Ga'Avah en brisant son sceau avec des âmes, et a à moitié raison. Il porte des âmes qui le corrompent et qu'il ne peut pas transférer. | [[Personnages/PNJ/Aurelius Varrus\|Aurelius Varrus]] |
+| Sort des âmes | Elles sont détruites quand le sceau se brise. Un corps qui porte des âmes ne peut pas être téléporté. | [[Factions/Les Porteurs de Vérité\|Porteurs de Vérité]] |
+| Cinq seconds | L'Exécuteur Adrien Valens, le mage Osmond, une archéologue, le contrebandier Émile et sa personnalité Bastien (pas une âme), le diplomate Octave, qui croit Aldan mort. Seule l'équipe de l'Exécuteur est à Alençon. | [[Personnages/PNJ/Adrien Valens\|Adrien Valens]], [[Personnages/PNJ/Osmond\|Osmond]], [[Personnages/PNJ/Théodora Valcourt\|Théodora Valcourt]], [[Personnages/PNJ/Émile et Bastien\|les Frères]], [[Personnages/PNJ/Octave de Marsan\|Octave de Marsan]] |
+| Équipe d'Alençon | Ysolde, Maxence, Corvin et Anselme, le roublard. Les deux premiers sont les encapuchonnés et les tueurs de Balar ; toute l'équipe a pensé la mise en scène. | [[Personnages/PNJ/Ysolde\|Ysolde]], [[Personnages/PNJ/Maxence\|Maxence]], [[Personnages/PNJ/Corvin\|Corvin]], [[Personnages/PNJ/Anselme\|Anselme]] |
+| Rôle des cristaux violets | Nés de la corruption, ils sont les points d'absorption du cercle ; la pierre réceptacle garde les âmes. **Nuance la décision du 19 décembre** : ils restent un agent dévorant et deviennent un instrument du sacrifice. | [[Campagne/Bible des cristaux\|Bible des cristaux]], [[Objets/Artefact du sacrifice\|Artefact du sacrifice]] |
+| Navire de Vaurenne | Il transportait des cristaux des Porteurs, clients anonymes. Équipage entretué, cargaison jetée à la mer, un seul corps. Les Porteurs ont poussé Vaurenne à le sortir pour cultiver les cristaux, et n'aident pas plus que nécessaire. | [[Lieux/Navire en quarantaine\|Navire en quarantaine]], [[Factions/Maison Vaurenne\|Maison Vaurenne]] |
+| Unité d'Aldan | Manus Tacita est le nom officiel, Main Noire le surnom. | [[Factions/La Main Noire\|La Main Noire]] |
+| Enseignement de Ga'Avah | Ga'Avah a enseigné la **Magia Elementia** aux humains. Corrige la cosmogonie validée le 13 décembre, qui nommait la Vitae. Décision du 30 décembre 2026. | [[Lore/Cosmologie/Création du monde — Vérité oubliée\|Vérité oubliée de la création]] |
+| Octave | Ancien conseiller de l'empereur Claudius VII, mort récemment. Il entretient la crise de succession. Décision du 30 décembre 2026. | [[Personnages/PNJ/Octave de Marsan\|Octave de Marsan]] |
+| Femme d'Aldan | Elle l'a convaincu de s'investir sur la voie du changement. | [[Personnages/PNJ/Aldan\|Aldan]] |

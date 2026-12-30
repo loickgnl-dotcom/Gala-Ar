@@ -106,6 +106,13 @@ En punition de son initiative, Vaurenne **confine Valmy dans son laboratoire** e
 
 Elle apprend leur besoin d’acheminer une cargaison sous confinement magique et les met en relation avec Makel et Balar, dont elle connaît l’usage d’un reliquaire hermétique. Voir [[Campagne/Chronologie secrète du meurtre de Balar|Chronologie secrète du meurtre de Balar]].
 
+### Canon MJ — les clients du navire (29 décembre 2026)
+La cargaison du navire appartenait aux Porteurs, clients ordinaires en apparence, représentés par [[Personnages/PNJ/Corvin|Corvin]]. Elle contenait des cristaux violets, dont ils ont tu le danger. L'équipage a été corrompu et s'est entretué ; la cargaison a été jetée à la mer.
+
+La maison voulait comprendre ce qui était arrivé, et les Porteurs l'ont aussi poussée à sortir le corps, en promettant que les cristaux décuplent la puissance de ses mages navigateurs. Leur vrai but est que les cristaux poussent dans les corps contaminés. **Leur aide se limite à cela.**
+
+**Proposition :** le patriarche a caché à Valmy ce que les clients lui avaient dit, ce qui laisse à Valmy sa découverte.
+
 ### Surveillance et navire — informations des personnages
 
 Severin dit surveiller la propriété pour Aldan depuis une semaine : Valmy n’a pas été vu, alors que des fournitures alchimiques continuent d’arriver. Cela suggère une activité et éventuellement une rétention, sans lui donner connaissance du confinement confirmé côté MJ.
@@ -134,3 +141,6 @@ Précisions du MJ dans ce chat, 13 et 17 novembre 2026. Voir [[Campagne/Décisio
 
 - Notice de la maison (source joueur retirée du coffre), S12–S17 et interlude S15.5.
 - [[Documents en jeu/Registre des livraisons de Makel|Commandes et objets]], [[Lieux/Navire en quarantaine|navire]] et [[Campagne/Maisons de Haute Ville|synthèse des maisons]].
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

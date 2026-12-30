@@ -28,7 +28,9 @@ Influencé par Tohuw, Ga’Avah vole et sacrifie Da’At, Sephirot de la Connais
 Cette limite se transmet aux humains. La recherche et l'expérience permettent de progresser, mais la puissance peut dépasser la compréhension. Toute création n'est pas condamnée à l'échec ; les conséquences peuvent n'apparaître qu'après le franchissement d'une limite. Ce principe n'impose aucune nouvelle règle mécanique aux classes ou aux sorts.
 
 ## Gala’Ar, rébellion et Ascendants
-Les Tsowphiym créent Gala’Ar et la peuplent. Ga’Avah crée les humains. Ceux-ci cherchent à leur tour le pouvoir de créer. Les Tsowphiym les jugent dangereux et veulent les effacer ; Ga’Avah les protège en leur enseignant à mobiliser le fragment de puissance créatrice contenu dans chaque chose, fondement de la [[Lore/Magie/Magia Vitae|Vitae]].
+Les Tsowphiym créent Gala’Ar et la peuplent. Ga’Avah crée les humains. Ceux-ci cherchent à leur tour le pouvoir de créer. Les Tsowphiym les jugent dangereux et veulent les effacer ; Ga’Avah les protège en leur enseignant la [[Lore/Magie/Magia Elementia|Magia Elementia]].
+
+> Correction du MJ du 30 décembre 2026 : cette phrase rattachait auparavant l'enseignement de Ga’Avah à la Vitae. Le récit préparatoire ci-dessous garde son texte d'origine.
 
 Les humains se rebellent et tuent les Tsowphiym. Ceux qui s'approprient leurs fragments de puissance deviennent les [[Lore/Religions/Ascendants — Identités et panthéons|Ascendants]]. Ga’Avah tente de les isoler sur Ginnah pour préserver Gala’Ar. La séparation reste inachevée : les Ascendants l'enchaînent et l'enferment dans un royaume sans retour.
 

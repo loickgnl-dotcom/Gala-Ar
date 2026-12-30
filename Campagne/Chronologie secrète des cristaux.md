@@ -2,6 +2,8 @@
 
 > Canon MJ relu et consolidé le 17 novembre 2026. Séquence relative, dates précises à établir. Les PJ ne connaissent pas automatiquement ces faits.
 
+> **Avant cette séquence (canon MJ, 29 décembre 2026).** Les [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]], clients ordinaires en apparence, expédient des cristaux violets à Alençon sur un navire de Vaurenne, sans parler du danger. L'équipage est corrompu et s'entretue, la cargaison est jetée à la mer, il reste un corps. Le navire est retrouvé à la dérive et mis sous confinement. Les Porteurs poussent alors la maison à sortir le corps, pour que les cristaux y poussent.
+
 1. Vaurenne fait décharger le corps de son navire sous quarantaine par [[Personnages/PNJ/Torvald|Torvald]] et trois recrues déguisées en brigadiers. Tous quatre sont contaminés.
 2. Le corps passe par la [[Lieux/Grue du Trésor|Grue du Trésor]], reste dans l’entrepôt jusqu’au lendemain à minuit, puis rejoint le [[Lieux/Laboratoire de la Maison Vaurenne|Laboratoire de la Maison Vaurenne]].
 3. Le [[Personnages/PNJ/Edras Valmy|Magister Edras Valmy]] découvre les cristaux et en étudie le potentiel avec l’aide des [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]], qui ne parlent pas de leur dangerosité. Valmy présente ce potentiel au patriarche, qui envisage un gain pour sa flotte commerciale.
@@ -42,3 +44,6 @@ Voir [[Campagne/Bible des cristaux|la bible des cristaux]] pour la nature, la co
 
 ## Sources
 Précisions du MJ dans ce chat ; [[Campagne/Décisions de canon|Décisions de canon]].
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

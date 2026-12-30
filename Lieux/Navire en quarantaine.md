@@ -29,6 +29,9 @@ Navire amarré aux quais d’[[Lieux/Alençon|Alençon]], surnommé « navire fa
 
 ## Histoire et événements
 
+### Désastre en mer — canon MJ (29 décembre 2026)
+Le navire transportait des **cristaux violets** pour les [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]], clients ordinaires en apparence, qui n'avaient rien dit du danger. Les cristaux ont corrompu l'équipage, qui s'est entretué. La cargaison a été jetée à la mer et il n'est resté qu'un corps. Le navire a été retrouvé à la dérive, ramené à Alençon et mis sous confinement. Secret MJ.
+
 ### Débarquement — canon MJ
 
 La Maison Vaurenne, propriétaire du navire, veut comprendre ce qui lui est arrivé. Elle recrute **Torvald et trois comparses**, pas nécessairement tous dockers, pour revêtir des tenues de brigadiers et débarquer **un seul corps contaminé**. Le reste de l’équipage a disparu en mer : aucune autre dépouille n’est établie à bord.
@@ -60,3 +63,6 @@ Voir [[Campagne/Chronologie secrète des cristaux|la chronologie des cristaux]] 
 ## Sources
 
 - Fiche originale conservée (source joueur retirée du coffre).
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

@@ -13,6 +13,8 @@ aliases:
 ## Récit du wiki
 Conflit entre l’Ordo sous mandat impérial et les Maisons dissidentes. La tentative d’ouverture de la Garenne orientale provoque une corruption et déclenche les combats, selon le wiki. Victoire impériale, scellement, mort d’[[Personnages/PNJ/Aurelius Varrus|Aurelius Varrus]], promoteur de l’Ordo, répression des Maisons dissidentes et exil de survivants vers le sud, à l’origine du Diwan selon le wiki. La séquence générale est confirmée ci-dessous ; les dates absolues restent ouvertes.
 
+> **Secret MJ (29 décembre 2026)** : la mort de [[Personnages/PNJ/Aurelius Varrus|Aurelius Varrus]] est une mise en scène. Il est vivant. Le récit ci-dessus reste la version connue de l'histoire.
+
 ## Conséquences institutionnelles — précision MJ
 Les Maisons opposées au promoteur de l’Ordo sont chassées ou détruites, pas toutes anéanties. Les exilées à l’origine du Diwan poursuivent leurs recherches hors du Foedus Sanctum en abandonnant leur ancienne identité pour celle du Diwan ; des reliquats de Maisons détruites qui exerçaient sur son territoire agissent dans l’ombre. Toutes les Maisons de ce territoire ont été démantelées et les collèges ont totalement disparu.
 

@@ -58,6 +58,8 @@ Le faux récit cherche à faire croire que Balar et G voulaient doubler Makel, q
 La signature ne prouve donc ni l’auteur réel ni la complicité de Gérald. Le [[Documents en jeu/Registre caché de Balar|Registre caché de Balar]] a également été falsifié en partie par le même Porteur, pour faire croire que G et Balar étaient en affaires depuis longtemps. Les lignes exactes restent à identifier. Ne pas étendre cette falsification à tous les autres documents sans confirmation.
 
 
+**Auteur — canon MJ (29 décembre 2026) :** [[Personnages/PNJ/Maxence|Maxence]], membre de l'équipe de [[Personnages/PNJ/Adrien Valens|Adrien Valens]].
+
 ## À compléter
 
 *Non renseigné.*
@@ -70,3 +72,6 @@ La signature ne prouve donc ni l’auteur réel ni la complicité de Gérald. Le
 - Découverte des deux notes, paraphrase de la seconde et hypothèses S10–S11 (source joueur retirée du coffre).
 
 Récit du MJ fourni le 17 novembre 2026, conservé dans `Sources et archives/Précisions MJ/2026-11-17 - Meurtre de Balar.txt`. Voir [[Campagne/Décisions de canon|Décisions de canon]] et [[Campagne/Chronologie secrète du meurtre de Balar|Chronologie secrète du meurtre de Balar]].
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+

@@ -160,6 +160,11 @@ Avant le départ de l’escouade, Aldan interroge Monty sur le prisonnier de S13
 Selon le résumé, **23-B surprend l’entretien**. Ne pas attribuer automatiquement ces informations aux autres PJ. Ni la nature du passé partagé ni le devenir du prisonnier ne sont établis ici.
 
 ### Secrets MJ validés — passé et promesse
+#### Son ancien protégé — secret MJ (29 décembre 2026)
+[[Personnages/PNJ/Adrien Valens|Adrien Valens]], qu'il a formé, est devenu l'Exécuteur des [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]] et prépare le sacrifice d'Alençon. Il croit Aldan mort. Leurs retrouvailles et la mort d'Aldan sont préparées dans [[Campagne/Préparations/Final de l'Arc I — L'ancien protégé d'Aldan|le final de l'Arc I]], non joué. Le nom officiel de la Main Noire est **Manus Tacita**.
+
+C'est sa femme qui l'a convaincu de s'investir sur la voie du changement.
+
 #### Ancien chef d’unité de la Main Noire
 Aldan est un ancien chef d’unité de [[Factions/La Main Noire|La Main Noire]], le service d’opérations spéciales de l’Empire Témorien chargé des missions les plus dangereuses et secrètes. Son habitude de compartimenter l’information vient de cette expérience.
 

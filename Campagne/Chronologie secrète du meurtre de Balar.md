@@ -27,6 +27,11 @@
 18. Après la visite à Gérald, les Porteurs envoient la [[Documents en jeu/Lettre des Porteurs à Makel|Lettre des Porteurs à Makel]]. Elle affirme que Balar a finalement livré l’artefact après avoir exigé 80 PO supplémentaires, somme qu’ils comptent retenir sur le prochain paiement à Makel. Ils maintiennent leur relation commerciale et annoncent de futures affaires. Ce faux récit vise à faire croire Balar vivant à leur départ et à lui attribuer une tentative de doubler G. Ce n’est pas un paiement réel confirmé.
 19. Plus tard dans la matinée, les PJ découvrent le corps. La date et l’heure de réception de la lettre par Makel, par rapport à cette découverte, ne sont pas précisées.
 
+## Identité des Porteurs — canon MJ (29 décembre 2026)
+- **Les deux visiteurs encapuchonnés sont les tueurs.** [[Personnages/PNJ/Ysolde|Ysolde]] tue Balar et part avec le reliquaire brisé et la pierre. [[Personnages/PNJ/Maxence|Maxence]] prend l'apparence de Balar, forge les lettres et le registre, tranche la gorge et sort par la fenêtre.
+- Ils appartiennent à l'équipe de [[Personnages/PNJ/Adrien Valens|Adrien Valens]]. **Toute l'équipe a pensé la mise en scène**, sur place ou à distance ; une seule personne l'a exécutée. Aucun autre second n'est intervenu.
+- L'artefact est la **pierre réceptacle** du rituel. Voir [[Objets/Artefact du sacrifice|sa fiche]].
+
 ## Ce que cette vérité corrige
 - La mort réelle précède la livraison du vin. La personne vue par l’employée est un tueur déguisé.
 - Le meurtre est causé par le sort visant les poumons ; la gorge est tranchée post mortem.
@@ -41,3 +46,6 @@ Identité des deux Porteurs, intermédiaire, famille impériale alliée ; nature
 
 ## Sources
 Récit du MJ fourni le 17 novembre 2026, conservé dans `Sources et archives/Précisions MJ/2026-11-17 - Meurtre de Balar.txt`. Voir [[Campagne/Décisions de canon|Décisions de canon]] ; compléments sur le registre et la lettre à Makel du 17 novembre 2026.
+
+- Décisions du MJ du 29 décembre 2026. Voir [[Campagne/Décisions de canon|Décisions de canon]].
+
