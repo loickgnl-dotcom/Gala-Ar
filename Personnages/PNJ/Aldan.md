@@ -10,6 +10,9 @@ modele: pnj
 ---
 # Aldan
 
+![[Aldan Icon 2.png]]
+![[Aldan Icon 3.png]]
+
 ## En bref
 
 > Synthèse du wiki joueur jusqu’à S17, complétée par les secrets MJ explicitement validés ci-dessous. Les déclarations et interprétations issues du wiki restent à distinguer du canon confirmé.

@@ -8,6 +8,8 @@ modele: pnj
 ---
 # Aurelius Varrus
 
+![[Portrait d’un mage âgé en robe médiévale.png]]
+![[Ancien guerrier scarifié en robe sombre.png]]
 ## En bref
 
 Archimage impérial, promoteur de l'[[Factions/Institutions magiques/Ordo Arcae|Ordo Arcae]], tenu pour mort à la bataille du Voile. **Secret MJ : il est vivant** et a fondé les [[Factions/Les Porteurs de Vérité|Porteurs de Vérité]].

@@ -11,6 +11,8 @@ modele: pnj
 ---
 # Bousquet
 
+![[Bousquet Icon.png]]
+
 ## En bref
 
 ### Éléments du wiki à distinguer

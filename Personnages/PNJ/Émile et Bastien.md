@@ -13,6 +13,10 @@ aliases:
 ---
 # Émile et Bastien
 
+![[Jeune voyageur médiéval au sourire timide.png]]
+
+![[Portrait du frère aîné menaçant.png]]
+
 ## En bref
 Second de [[Personnages/PNJ/Aurelius Varrus|Aurelius Varrus]]. Un seul adolescent, deux personnalités : Émile, doux et poli, et Bastien, le grand frère mort, vrai maître contrebandier.
 

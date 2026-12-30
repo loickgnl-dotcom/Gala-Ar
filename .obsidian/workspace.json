@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "162a425257960a84",
+        "id": "8c10d98cc4440208",
         "type": "tabs",
         "children": [
           {
-            "id": "aa1fec0374a29aed",
+            "id": "147042b4e6231751",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campagne/Préparations/Seance-20-2027-01-10 (test modèle A).md",
+                "file": "Personnages/PNJ/Aurelius Varrus.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Seance-20-2027-01-10 (test modèle A)"
+              "title": "Aurelius Varrus"
             }
           }
         ]
@@ -202,20 +202,36 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "aa1fec0374a29aed",
+  "active": "147042b4e6231751",
   "lastOpenFiles": [
+    "Personnages/PNJ/Aron.md",
+    "Personnages/PNJ/Anselme.md",
+    "Personnages/PNJ/Aldric.md",
+    "Personnages/PNJ/Aldan.md",
+    "Aldan Icon 3.png",
+    "Aldan Icon 2.png",
+    "Personnages/PNJ/Bousquet.md",
+    "Bousquet Icon.png",
+    "Personnages/PNJ/Aurelius Varrus.md",
+    "Ancien guerrier scarifié en robe sombre.png",
+    "Portrait d’un mage âgé en robe médiévale.png",
     "Personnages/PNJ/Émile et Bastien.md",
+    "Portrait du frère aîné menaçant.png",
+    "Jeune voyageur médiéval au sourire timide.png",
+    "Personnages/PNJ/Adrien Valens.md",
+    "Exécuteur casqué à l’épée runique 1.png",
+    "Exécuteur casqué à l’épée runique.png",
+    "Campagne/Préparations/Seance-20-2027-01-10 (test modèle A).md",
+    "Sources et archives/Registre des sources.md",
+    "Factions/Les Porteurs de Vérité.md",
     "Personnages/PNJ/Ysolde.md",
     "Personnages/PNJ/Théodora Valcourt.md",
     "Personnages/PNJ/Osmond.md",
     "Personnages/PNJ/Octave de Marsan.md",
     "Personnages/PNJ/Maxence.md",
     "Personnages/PNJ/Corvin.md",
-    "Personnages/PNJ/Anselme.md",
     "Campagne/Préparations/Final de l'Arc I — L'ancien protégé d'Aldan.md",
-    "Personnages/PNJ/Adrien Valens.md",
     "Campagne/Préparations/Seance-20-2027-01-10.md",
-    "Campagne/Préparations/Seance-20-2027-01-10 (test modèle A).md",
     "Campagne/Préparations/Seance-19-2026-12-13.md",
     "Modèles/Fiche Prochaine séance.md",
     "Campagne/Journal des séances.md",
@@ -223,13 +239,6 @@
     "Personnages/PNJ/Le vieil homme de la Butte aux Morts.md",
     "Accueil MJ.md",
     "Modèles/Fiche PNJ.md",
-    "Campagne/Administration/Suivi du wiki joueurs.md",
-    "Personnages/PJ/Préparation/23-B — Ancienne fiche mécanique, niveau 1.md",
-    "Campagne/À confirmer avec le MJ.md",
-    "Campagne/Bilan de cohérence du coffre.md",
-    "Campagne/Contrôle détaillé des séances 1 à 5.md",
-    "Campagne/Suivi de la migration du wiki joueur.md",
-    "Campagne/Suivi des apports ultérieurs du wiki joueur.md",
     "Lieux/Hôpital de la Basse Ville.md.tmp.27328.8821f39e1c87",
     "Lieux/Le Bourbier.md.tmp.27328.86550976dda9",
     "Prochaine séance.md.tmp.27328.a8908441bf7b",

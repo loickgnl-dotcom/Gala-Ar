@@ -12,6 +12,8 @@ aliases:
 ---
 # Adrien Valens
 
+![[Exécuteur casqué à l’épée runique 1.png]]
+
 > Synthèse de la fiche. Apparence, psychologie et scènes finales sont détaillées dans [[Campagne/Préparations/Final de l'Arc I — L'ancien protégé d'Aldan|le document du MJ sur le final de l'Arc I]].
 
 ## En bref
